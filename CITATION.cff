@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If you use this analysis artifact, please cite the AI-MicroBMT paper and the archived repository release."
+title: "AI-MicroBMT Analysis Artifact"
+type: software
+version: 1.0.0
+authors:
+  - family-names: Shin
+    given-names: Jonghyun
+  - family-names: Shin
+    given-names: Dongmyong
+  - family-names: Youn
+    given-names: Jeongnam
+  - family-names: Ryu
+    given-names: Soojung
+  - family-names: Nguyen
+    given-names: Xuan Truong
+  - family-names: Lee
+    given-names: Hyuk-Jae
+  - family-names: Kim
+    given-names: Dae-Hwan
+preferred-citation:
+  type: article
+  title: "AI-MicroBMT: A Unified Benchmark Tool for Deployment-Aware Performance Characterization of Diverse AI Accelerators"
+  authors:
+    - family-names: Shin
+      given-names: Jonghyun
+    - family-names: Shin
+      given-names: Dongmyong
+    - family-names: Youn
+      given-names: Jeongnam
+    - family-names: Ryu
+      given-names: Soojung
+    - family-names: Nguyen
+      given-names: Xuan Truong
+    - family-names: Lee
+      given-names: Hyuk-Jae
+    - family-names: Kim
+      given-names: Dae-Hwan
+  journal: "Journal of Parallel and Distributed Computing"
+  year: 2026

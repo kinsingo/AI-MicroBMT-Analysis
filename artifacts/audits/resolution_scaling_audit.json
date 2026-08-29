@@ -1,0 +1,37 @@
+{
+  "baseline_resolution": 224,
+  "formulae": {
+    "latency_scaling": "L(d,m,r) / L(d,m,224)",
+    "offline_to_single_stream_gain": "Q_offline(d,m,r) / (1000 / L_single_stream(d,m,r))"
+  },
+  "input_sha256": {
+    "data/classification/resolution/offline.csv": "ca9b5e4da2c92abb533df367f26bb997a37c1377db2d2f58c71cb9f9d5d7a921",
+    "data/classification/resolution/single_stream.csv": "f6c158269ebddfdd33c435103b399bfdea34feb03be4adfe20d22cd3b1e88c2b"
+  },
+  "matched_rows": 546,
+  "matrix": {
+    "deployment_stacks": 7,
+    "models": 3,
+    "resolutions": 26
+  },
+  "model_ranges": {
+    "MobileNetV2": {
+      "latency_scaling_max": 3.575215496917956,
+      "latency_scaling_min": 0.1565001061570997,
+      "offline_gain_max": 16.98885421252619,
+      "offline_gain_min": 0.8953022253485612
+    },
+    "ResNet-101": {
+      "latency_scaling_max": 4.907672056136585,
+      "latency_scaling_min": 0.09582706029067072,
+      "offline_gain_max": 29.426207455449262,
+      "offline_gain_min": 0.9861132628144814
+    },
+    "ResNet-50": {
+      "latency_scaling_max": 4.146199756431194,
+      "latency_scaling_min": 0.10729764801031527,
+      "offline_gain_max": 25.219655126269217,
+      "offline_gain_min": 0.9768728344603214
+    }
+  }
+}

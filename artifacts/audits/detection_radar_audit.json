@@ -1,0 +1,145 @@
+{
+  "figure": "artifacts/figures/combined_radar_chart_log10_single_column.png",
+  "figure_sha256": "12299e00ddefee197b4041e1acd8e0ede26beb91d330fec72c81918115638414",
+  "dimensions_px": [
+    4320,
+    2423
+  ],
+  "models": [
+    "yolo11m",
+    "yolo11n",
+    "yolo11s",
+    "yolo12m",
+    "yolo12n",
+    "yolo12s",
+    "yolov10m",
+    "yolov10n",
+    "yolov10s",
+    "yolov5mu",
+    "yolov5nu",
+    "yolov5su",
+    "yolov7",
+    "yolov7x",
+    "yolov8m",
+    "yolov8n",
+    "yolov8s",
+    "yolov9m",
+    "yolov9s",
+    "yolov9t"
+  ],
+  "devices": [
+    "Apple M4 CPU",
+    "Apple M4 ANE",
+    "Mobilint-ARIES",
+    "DeepX M1",
+    "Hailo-8",
+    "RTX PRO 6000 Max-Q"
+  ],
+  "scaling": "100 * log10(throughput + 1) / global_max_log10",
+  "missing_measurements": [
+    {
+      "scenario": "Single-Stream",
+      "accelerator": "Hailo-8",
+      "model": "yolo12m"
+    },
+    {
+      "scenario": "Single-Stream",
+      "accelerator": "Hailo-8",
+      "model": "yolo12n"
+    },
+    {
+      "scenario": "Single-Stream",
+      "accelerator": "Hailo-8",
+      "model": "yolo12s"
+    },
+    {
+      "scenario": "Offline",
+      "accelerator": "Hailo-8",
+      "model": "yolo12m"
+    },
+    {
+      "scenario": "Offline",
+      "accelerator": "Hailo-8",
+      "model": "yolo12n"
+    },
+    {
+      "scenario": "Offline",
+      "accelerator": "Hailo-8",
+      "model": "yolo12s"
+    }
+  ],
+  "missing_policy": "NA in numeric data; radial origin only in the visualization",
+  "offline_fallback_used": false,
+  "input_sources": [
+    {
+      "path": "data/detection/base/yolov5_single_stream.csv",
+      "rows": 18,
+      "sha256": "fd368776ac51a77b9a86b5d6f11479dce8c3f7068c8db3137cd1f3ea0f1e3195"
+    },
+    {
+      "path": "data/detection/base/yolov7_single_stream.csv",
+      "rows": 12,
+      "sha256": "3238fc289b376311a583d4d1c4d1f599df1e07a027721596d127bb1912be7279"
+    },
+    {
+      "path": "data/detection/base/yolov8_single_stream.csv",
+      "rows": 18,
+      "sha256": "4dc1d8c7cb9254428865c6bff261a23b0f25493d9500bbf68244d6ffa1528d50"
+    },
+    {
+      "path": "data/detection/base/yolov9_single_stream.csv",
+      "rows": 18,
+      "sha256": "6080d67b970317e9a1c0c49394ff6c24b375e3287ffef2054c3f7cb1f8f942ef"
+    },
+    {
+      "path": "data/detection/base/yolov10_single_stream.csv",
+      "rows": 18,
+      "sha256": "89e165e301260106c468d9c2ab50946ed4fd143046631e82c677681e31c60ba8"
+    },
+    {
+      "path": "data/detection/base/yolo11_single_stream.csv",
+      "rows": 18,
+      "sha256": "3f7c79b159fa9d46ead6917854e68f7f3bb174919ba14134e6fe1767b5380a86"
+    },
+    {
+      "path": "data/detection/base/yolo12_single_stream.csv",
+      "rows": 15,
+      "sha256": "414ac3de362d814326ef35aa754e3b21a1ff7b1e94993c591a36b6e2772e44b1"
+    },
+    {
+      "path": "data/detection/base/yolov5_offline.csv",
+      "rows": 18,
+      "sha256": "b040717feb35e1e94c9c7379c64e7a8f6b8a47f23560d780c4b525f07b0a0644"
+    },
+    {
+      "path": "data/detection/base/yolov7_offline.csv",
+      "rows": 12,
+      "sha256": "bc320400449c0519dd9cffe205585697afca5a2d1d0bd7ac94b945c8db52bd0a"
+    },
+    {
+      "path": "data/detection/base/yolov8_offline.csv",
+      "rows": 18,
+      "sha256": "74f8caf625e9b98296a97e4e92b3c9fda8c4fe19a2954a83240af43a615cf54a"
+    },
+    {
+      "path": "data/detection/base/yolov9_offline.csv",
+      "rows": 18,
+      "sha256": "80cb672c5d5e4d3c07d3df3a21586ecd7183fed21e0fa8c2b5590b5b71fbdd5d"
+    },
+    {
+      "path": "data/detection/base/yolov10_offline.csv",
+      "rows": 18,
+      "sha256": "0b2a52f1d21a9ab9d685c265322e1cd88642b36a76d4b9f0d661f07344f6fa43"
+    },
+    {
+      "path": "data/detection/base/yolo11_offline.csv",
+      "rows": 18,
+      "sha256": "2d375947adf96d5e71178c742766ad8631a574424115d73e51296546ba7b437d"
+    },
+    {
+      "path": "data/detection/base/yolo12_offline.csv",
+      "rows": 15,
+      "sha256": "ee2b14decdc8a68b1c2932c76d507ee6e46a82819ef02fbdf14aa8621a9b52e0"
+    }
+  ]
+}

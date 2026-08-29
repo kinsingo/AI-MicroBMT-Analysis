@@ -1,0 +1,68 @@
+task,scenario,accuracy,sample_latency_average,accelerator_type,benchmark_model
+Image Classification,Single-Stream,79.54,2.614390047,Hailo-8,regnet_x_1_6gf
+Image Classification,Single-Stream,81.82,4.341267412,Hailo-8,regnet_x_3_2gf
+Image Classification,Single-Stream,75.87,1.697907299,Hailo-8,regnet_x_400mf
+Image Classification,Single-Stream,78.03,1.744946209,Hailo-8,regnet_x_800mf
+Image Classification,Single-Stream,81.05,31.93828642,Hailo-8,regnet_x_8gf
+Image Classification,Single-Stream,82.37,21.08292308,Hailo-8,regnet_y_3_2gf
+Image Classification,Single-Stream,79.82,8.394876106,Hailo-8,regnet_y_800mf
+Image Classification,Single-Stream,79.75,2.86329746,Mobilint-ARIES,regnet_x_1_6gf
+Image Classification,Single-Stream,81.24,3.803237981,Mobilint-ARIES,regnet_x_3_2gf
+Image Classification,Single-Stream,82.51,8.421582613,Mobilint-ARIES,regnet_x_8gf
+Image Classification,Single-Stream,75.49,1.293855402,Mobilint-ARIES,regnet_x_400mf
+Image Classification,Single-Stream,78.28,1.7847629880000002,Mobilint-ARIES,regnet_x_800mf
+Image Classification,Single-Stream,81.86,4.165160141,Mobilint-ARIES,regnet_y_1_6gf
+Image Classification,Single-Stream,82.15,7.34609392,Mobilint-ARIES,regnet_y_3_2gf
+Image Classification,Single-Stream,83.52,14.67188183,Mobilint-ARIES,regnet_y_8gf
+Image Classification,Single-Stream,77.54,1.844341745,Mobilint-ARIES,regnet_y_400mf
+Image Classification,Single-Stream,79.67,2.381508656,Mobilint-ARIES,regnet_y_800mf
+Image Classification,Single-Stream,78.84,4.575054028,DeepX M1,regnet_x_1_6gf
+Image Classification,Single-Stream,80.99,5.721800768,DeepX M1,regnet_x_3_2gf
+Image Classification,Single-Stream,82.07,11.43434367,DeepX M1,regnet_x_8gf
+Image Classification,Single-Stream,75.98,2.388659332,DeepX M1,regnet_x_400mf
+Image Classification,Single-Stream,77.91,3.163603466,DeepX M1,regnet_x_800mf
+Image Classification,Single-Stream,81.97,4.934375383,DeepX M1,regnet_y_1_6gf
+Image Classification,Single-Stream,82.23,7.946354625,DeepX M1,regnet_y_3_2gf
+Image Classification,Single-Stream,83.72,13.75508003,DeepX M1,regnet_y_8gf
+Image Classification,Single-Stream,77.22,2.380334039,DeepX M1,regnet_y_400mf
+Image Classification,Single-Stream,79.13,3.150133224,DeepX M1,regnet_y_800mf
+Image Classification,Single-Stream,83.02,6.46033397,Qualcomm QCS6490,regnet_y_8gf
+Image Classification,Single-Stream,79.83,4.482526208,Qualcomm QCS6490,regnet_x_8gf
+Image Classification,Single-Stream,81.64,4.101941569,Qualcomm QCS6490,regnet_y_3_2gf
+Image Classification,Single-Stream,81.62,2.861909416,Qualcomm QCS6490,regnet_x_3_2gf
+Image Classification,Single-Stream,81.54,2.948639938,Qualcomm QCS6490,regnet_y_1_6gf
+Image Classification,Single-Stream,78.6,2.074029698,Qualcomm QCS6490,regnet_x_1_6gf
+Image Classification,Single-Stream,77.78,1.400555144,Qualcomm QCS6490,regnet_x_800mf
+Image Classification,Single-Stream,79.45,1.702030215,Qualcomm QCS6490,regnet_y_800mf
+Image Classification,Single-Stream,75.77,1.4061325269999998,Qualcomm QCS6490,regnet_x_400mf
+Image Classification,Single-Stream,77.56,1.941520516,Qualcomm QCS6490,regnet_y_400mf
+Image Classification,Single-Stream,80.29,0.474628011,Apple M4 ANE,regnet_y_800mf
+Image Classification,Single-Stream,77.72,0.382531692,Apple M4 ANE,regnet_y_400mf
+Image Classification,Single-Stream,83.79,2.1542311,Apple M4 ANE,regnet_y_8gf
+Image Classification,Single-Stream,82.58,0.954542228,Apple M4 ANE,regnet_y_3_2gf
+Image Classification,Single-Stream,82.17,0.620376525,Apple M4 ANE,regnet_y_1_6gf
+Image Classification,Single-Stream,78.55,0.478972286,Apple M4 ANE,regnet_x_800mf
+Image Classification,Single-Stream,76.4,0.37018319,Apple M4 ANE,regnet_x_400mf
+Image Classification,Single-Stream,82.58,1.659659421,Apple M4 ANE,regnet_x_8gf
+Image Classification,Single-Stream,81.84,0.867160733,Apple M4 ANE,regnet_x_3_2gf
+Image Classification,Single-Stream,80.42,0.57355349,Apple M4 ANE,regnet_x_1_6gf
+Image Classification,Single-Stream,80.32,13.8139209,Apple M4 CPU,regnet_y_800mf
+Image Classification,Single-Stream,77.7,7.274474042,Apple M4 CPU,regnet_y_400mf
+Image Classification,Single-Stream,83.8,87.76306612,Apple M4 CPU,regnet_y_8gf
+Image Classification,Single-Stream,82.56,36.56449678,Apple M4 CPU,regnet_y_3_2gf
+Image Classification,Single-Stream,82.18,20.78907768,Apple M4 CPU,regnet_y_1_6gf
+Image Classification,Single-Stream,78.55,10.95181375,Apple M4 CPU,regnet_x_800mf
+Image Classification,Single-Stream,76.34,6.558317315,Apple M4 CPU,regnet_x_400mf
+Image Classification,Single-Stream,82.56,81.48289616,Apple M4 CPU,regnet_x_8gf
+Image Classification,Single-Stream,81.82,35.50264245,Apple M4 CPU,regnet_x_3_2gf
+Image Classification,Single-Stream,80.43,19.33186034,Apple M4 CPU,regnet_x_1_6gf
+Image Classification,Single-Stream,80.32,1.586866231,RTX PRO 6000 Max-Q,regnet_y_800mf
+Image Classification,Single-Stream,77.7,1.7131001119999998,RTX PRO 6000 Max-Q,regnet_y_400mf
+Image Classification,Single-Stream,83.8,4.068486731,RTX PRO 6000 Max-Q,regnet_y_8gf
+Image Classification,Single-Stream,82.56,2.827367226,RTX PRO 6000 Max-Q,regnet_y_3_2gf
+Image Classification,Single-Stream,82.18,3.0711419660000003,RTX PRO 6000 Max-Q,regnet_y_1_6gf
+Image Classification,Single-Stream,78.55,1.2984024509999998,RTX PRO 6000 Max-Q,regnet_x_800mf
+Image Classification,Single-Stream,76.34,1.668272777,RTX PRO 6000 Max-Q,regnet_x_400mf
+Image Classification,Single-Stream,82.56,4.272186835,RTX PRO 6000 Max-Q,regnet_x_8gf
+Image Classification,Single-Stream,81.82,2.643562776,RTX PRO 6000 Max-Q,regnet_x_3_2gf
+Image Classification,Single-Stream,80.43,1.702352884,RTX PRO 6000 Max-Q,regnet_x_1_6gf

@@ -1,0 +1,15 @@
+task,source,bytes,rows,ignored_empty_trailing_columns,sha256
+Object Detection broad suite,data/detection/base/yolov5_single_stream.csv,1472,18,0,fd368776ac51a77b9a86b5d6f11479dce8c3f7068c8db3137cd1f3ea0f1e3195
+Object Detection broad suite,data/detection/base/yolov5_offline.csv,1357,18,0,b040717feb35e1e94c9c7379c64e7a8f6b8a47f23560d780c4b525f07b0a0644
+Object Detection broad suite,data/detection/base/yolov7_single_stream.csv,989,12,0,3238fc289b376311a583d4d1c4d1f599df1e07a027721596d127bb1912be7279
+Object Detection broad suite,data/detection/base/yolov7_offline.csv,910,12,0,bc320400449c0519dd9cffe205585697afca5a2d1d0bd7ac94b945c8db52bd0a
+Object Detection broad suite,data/detection/base/yolov8_single_stream.csv,1456,18,0,4dc1d8c7cb9254428865c6bff261a23b0f25493d9500bbf68244d6ffa1528d50
+Object Detection broad suite,data/detection/base/yolov8_offline.csv,1342,18,0,74f8caf625e9b98296a97e4e92b3c9fda8c4fe19a2954a83240af43a615cf54a
+Object Detection broad suite,data/detection/base/yolov9_single_stream.csv,1456,18,0,6080d67b970317e9a1c0c49394ff6c24b375e3287ffef2054c3f7cb1f8f942ef
+Object Detection broad suite,data/detection/base/yolov9_offline.csv,1344,18,0,80cb672c5d5e4d3c07d3df3a21586ecd7183fed21e0fa8c2b5590b5b71fbdd5d
+Object Detection broad suite,data/detection/base/yolov10_single_stream.csv,1471,18,0,89e165e301260106c468d9c2ab50946ed4fd143046631e82c677681e31c60ba8
+Object Detection broad suite,data/detection/base/yolov10_offline.csv,1358,18,0,0b2a52f1d21a9ab9d685c265322e1cd88642b36a76d4b9f0d661f07344f6fa43
+Object Detection broad suite,data/detection/base/yolo11_single_stream.csv,1455,18,0,3f7c79b159fa9d46ead6917854e68f7f3bb174919ba14134e6fe1767b5380a86
+Object Detection broad suite,data/detection/base/yolo11_offline.csv,1341,18,0,2d375947adf96d5e71178c742766ad8631a574424115d73e51296546ba7b437d
+Object Detection broad suite,data/detection/base/yolo12_single_stream.csv,1226,15,0,414ac3de362d814326ef35aa754e3b21a1ff7b1e94993c591a36b6e2772e44b1
+Object Detection broad suite,data/detection/base/yolo12_offline.csv,1131,15,0,ee2b14decdc8a68b1c2932c76d507ee6e46a82819ef02fbdf14aa8621a9b52e0

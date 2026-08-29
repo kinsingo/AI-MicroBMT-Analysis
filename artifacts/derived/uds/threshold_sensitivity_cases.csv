@@ -1,0 +1,433 @@
+Profile,tau_acc_pct,theta,A_min,Is_canonical,Winner,Winner_score,Runner_up,Runner_up_score,Winner_retained,Top_two_set_retained
+Accuracy-first / Variable / Base,2.0,0.8,10.0,False,RTX PRO 6000 Max-Q,0.7466729943,Mobilint-ARIES,0.7274848228,False,False
+Accuracy-first / Variable / Extended,2.0,0.8,10.0,False,DeepX M1,0.7772539145,Mobilint-ARIES,0.7049254111,True,True
+Accuracy-first / Fixed / Base,2.0,0.8,10.0,False,RTX PRO 6000 Max-Q,0.8505866651,Mobilint-ARIES,0.6998292435,True,True
+Accuracy-first / Fixed / Extended,2.0,0.8,10.0,False,DeepX M1,0.7083741607,Mobilint-ARIES,0.6828009477,True,True
+Latency-first / Variable / Base,2.0,0.8,10.0,False,Mobilint-ARIES,0.6735132540,RTX PRO 6000 Max-Q,0.6621432655,True,True
+Latency-first / Variable / Extended,2.0,0.8,10.0,False,DeepX M1,0.7139459552,Mobilint-ARIES,0.6617481562,True,True
+Latency-first / Fixed / Base,2.0,0.8,10.0,False,RTX PRO 6000 Max-Q,0.7956682304,Mobilint-ARIES,0.6802837868,True,True
+Latency-first / Fixed / Extended,2.0,0.8,10.0,False,DeepX M1,0.6791935535,Mobilint-ARIES,0.6671645824,False,True
+Throughput-first / Variable / Base,2.0,0.8,10.0,False,Mobilint-ARIES,0.6788899526,RTX PRO 6000 Max-Q,0.6709276861,True,True
+Throughput-first / Variable / Extended,2.0,0.8,10.0,False,DeepX M1,0.7127488365,Mobilint-ARIES,0.6660495150,True,True
+Throughput-first / Fixed / Base,2.0,0.8,10.0,False,RTX PRO 6000 Max-Q,0.8044526510,Mobilint-ARIES,0.6856604853,True,True
+Throughput-first / Fixed / Extended,2.0,0.8,10.0,False,DeepX M1,0.6779964348,Mobilint-ARIES,0.6714659412,False,True
+Concurrency-first / Variable / Base,2.0,0.8,10.0,False,RTX PRO 6000 Max-Q,0.7031700356,Mobilint-ARIES,0.6697697508,True,True
+Concurrency-first / Variable / Extended,2.0,0.8,10.0,False,DeepX M1,0.7186137517,Mobilint-ARIES,0.6587533535,True,True
+Concurrency-first / Fixed / Base,2.0,0.8,10.0,False,RTX PRO 6000 Max-Q,0.8139563574,Mobilint-ARIES,0.6902859360,True,True
+Concurrency-first / Fixed / Extended,2.0,0.8,10.0,False,DeepX M1,0.6853480512,Mobilint-ARIES,0.6751663018,False,True
+Accuracy-first / Variable / Base,2.0,0.8,15.0,False,RTX PRO 6000 Max-Q,0.7466729943,Mobilint-ARIES,0.7274848228,False,False
+Accuracy-first / Variable / Extended,2.0,0.8,15.0,False,DeepX M1,0.7772539145,Mobilint-ARIES,0.7049254111,True,True
+Accuracy-first / Fixed / Base,2.0,0.8,15.0,False,RTX PRO 6000 Max-Q,0.8505866651,Mobilint-ARIES,0.6998292435,True,True
+Accuracy-first / Fixed / Extended,2.0,0.8,15.0,False,DeepX M1,0.7083741607,Mobilint-ARIES,0.6828009477,True,True
+Latency-first / Variable / Base,2.0,0.8,15.0,False,Mobilint-ARIES,0.6735132540,RTX PRO 6000 Max-Q,0.6621432655,True,True
+Latency-first / Variable / Extended,2.0,0.8,15.0,False,DeepX M1,0.7139459552,Mobilint-ARIES,0.6617481562,True,True
+Latency-first / Fixed / Base,2.0,0.8,15.0,False,RTX PRO 6000 Max-Q,0.7956682304,Mobilint-ARIES,0.6802837868,True,True
+Latency-first / Fixed / Extended,2.0,0.8,15.0,False,DeepX M1,0.6791935535,Mobilint-ARIES,0.6671645824,False,True
+Throughput-first / Variable / Base,2.0,0.8,15.0,False,Mobilint-ARIES,0.6788899526,RTX PRO 6000 Max-Q,0.6709276861,True,True
+Throughput-first / Variable / Extended,2.0,0.8,15.0,False,DeepX M1,0.7127488365,Mobilint-ARIES,0.6660495150,True,True
+Throughput-first / Fixed / Base,2.0,0.8,15.0,False,RTX PRO 6000 Max-Q,0.8044526510,Mobilint-ARIES,0.6856604853,True,True
+Throughput-first / Fixed / Extended,2.0,0.8,15.0,False,DeepX M1,0.6779964348,Mobilint-ARIES,0.6714659412,False,True
+Concurrency-first / Variable / Base,2.0,0.8,15.0,False,RTX PRO 6000 Max-Q,0.7031700356,Mobilint-ARIES,0.6697697508,True,True
+Concurrency-first / Variable / Extended,2.0,0.8,15.0,False,DeepX M1,0.7186137517,Mobilint-ARIES,0.6587533535,True,True
+Concurrency-first / Fixed / Base,2.0,0.8,15.0,False,RTX PRO 6000 Max-Q,0.8139563574,Mobilint-ARIES,0.6902859360,True,True
+Concurrency-first / Fixed / Extended,2.0,0.8,15.0,False,DeepX M1,0.6853480512,Mobilint-ARIES,0.6751663018,False,True
+Accuracy-first / Variable / Base,2.0,0.8,20.0,False,RTX PRO 6000 Max-Q,0.7466729943,Mobilint-ARIES,0.7274848228,False,False
+Accuracy-first / Variable / Extended,2.0,0.8,20.0,False,DeepX M1,0.7772539145,Mobilint-ARIES,0.7049254111,True,True
+Accuracy-first / Fixed / Base,2.0,0.8,20.0,False,RTX PRO 6000 Max-Q,0.8505866651,Mobilint-ARIES,0.6998292435,True,True
+Accuracy-first / Fixed / Extended,2.0,0.8,20.0,False,DeepX M1,0.7083741607,Mobilint-ARIES,0.6828009477,True,True
+Latency-first / Variable / Base,2.0,0.8,20.0,False,Mobilint-ARIES,0.6735132540,RTX PRO 6000 Max-Q,0.6621432655,True,True
+Latency-first / Variable / Extended,2.0,0.8,20.0,False,DeepX M1,0.7139459552,Mobilint-ARIES,0.6617481562,True,True
+Latency-first / Fixed / Base,2.0,0.8,20.0,False,RTX PRO 6000 Max-Q,0.7956682304,Mobilint-ARIES,0.6802837868,True,True
+Latency-first / Fixed / Extended,2.0,0.8,20.0,False,DeepX M1,0.6791935535,Mobilint-ARIES,0.6671645824,False,True
+Throughput-first / Variable / Base,2.0,0.8,20.0,False,Mobilint-ARIES,0.6788899526,RTX PRO 6000 Max-Q,0.6709276861,True,True
+Throughput-first / Variable / Extended,2.0,0.8,20.0,False,DeepX M1,0.7127488365,Mobilint-ARIES,0.6660495150,True,True
+Throughput-first / Fixed / Base,2.0,0.8,20.0,False,RTX PRO 6000 Max-Q,0.8044526510,Mobilint-ARIES,0.6856604853,True,True
+Throughput-first / Fixed / Extended,2.0,0.8,20.0,False,DeepX M1,0.6779964348,Mobilint-ARIES,0.6714659412,False,True
+Concurrency-first / Variable / Base,2.0,0.8,20.0,False,RTX PRO 6000 Max-Q,0.7031700356,Mobilint-ARIES,0.6697697508,True,True
+Concurrency-first / Variable / Extended,2.0,0.8,20.0,False,DeepX M1,0.7186137517,Mobilint-ARIES,0.6587533535,True,True
+Concurrency-first / Fixed / Base,2.0,0.8,20.0,False,RTX PRO 6000 Max-Q,0.8139563574,Mobilint-ARIES,0.6902859360,True,True
+Concurrency-first / Fixed / Extended,2.0,0.8,20.0,False,DeepX M1,0.6853480512,Mobilint-ARIES,0.6751663018,False,True
+Accuracy-first / Variable / Base,2.0,1.0,10.0,False,RTX PRO 6000 Max-Q,0.7445748288,Mobilint-ARIES,0.7252111646,False,False
+Accuracy-first / Variable / Extended,2.0,1.0,10.0,False,DeepX M1,0.7749802373,Mobilint-ARIES,0.7031064846,True,True
+Accuracy-first / Fixed / Base,2.0,1.0,10.0,False,RTX PRO 6000 Max-Q,0.8474394168,Mobilint-ARIES,0.6964187563,True,True
+Accuracy-first / Fixed / Extended,2.0,1.0,10.0,False,DeepX M1,0.7049636449,Mobilint-ARIES,0.6800725580,True,True
+Latency-first / Variable / Base,2.0,1.0,10.0,False,Mobilint-ARIES,0.6666922796,RTX PRO 6000 Max-Q,0.6558487690,True,True
+Latency-first / Variable / Extended,2.0,1.0,10.0,False,DeepX M1,0.7071249236,Mobilint-ARIES,0.6562913766,True,True
+Latency-first / Fixed / Base,2.0,1.0,10.0,False,RTX PRO 6000 Max-Q,0.7893737340,Mobilint-ARIES,0.6734628123,True,True
+Latency-first / Fixed / Extended,2.0,1.0,10.0,False,DeepX M1,0.6723725219,Mobilint-ARIES,0.6617078028,False,True
+Throughput-first / Variable / Base,2.0,1.0,10.0,False,Mobilint-ARIES,0.6754794653,RTX PRO 6000 Max-Q,0.6677804378,True,True
+Throughput-first / Variable / Extended,2.0,1.0,10.0,False,DeepX M1,0.7093383207,Mobilint-ARIES,0.6633211252,True,True
+Throughput-first / Fixed / Base,2.0,1.0,10.0,False,RTX PRO 6000 Max-Q,0.8013054028,Mobilint-ARIES,0.6822499981,True,True
+Throughput-first / Fixed / Extended,2.0,1.0,10.0,False,DeepX M1,0.6745859189,Mobilint-ARIES,0.6687375514,False,True
+Concurrency-first / Variable / Base,2.0,1.0,10.0,False,RTX PRO 6000 Max-Q,0.7010718702,Mobilint-ARIES,0.6674960926,True,True
+Concurrency-first / Variable / Extended,2.0,1.0,10.0,False,DeepX M1,0.7163400745,Mobilint-ARIES,0.6569344270,True,True
+Concurrency-first / Fixed / Base,2.0,1.0,10.0,False,RTX PRO 6000 Max-Q,0.8118581920,Mobilint-ARIES,0.6880122779,True,True
+Concurrency-first / Fixed / Extended,2.0,1.0,10.0,False,DeepX M1,0.6830743740,Mobilint-ARIES,0.6733473753,False,True
+Accuracy-first / Variable / Base,2.0,1.0,15.0,False,RTX PRO 6000 Max-Q,0.7445748288,Mobilint-ARIES,0.7252111646,False,False
+Accuracy-first / Variable / Extended,2.0,1.0,15.0,False,DeepX M1,0.7749802373,Mobilint-ARIES,0.7031064846,True,True
+Accuracy-first / Fixed / Base,2.0,1.0,15.0,False,RTX PRO 6000 Max-Q,0.8474394168,Mobilint-ARIES,0.6964187563,True,True
+Accuracy-first / Fixed / Extended,2.0,1.0,15.0,False,DeepX M1,0.7049636449,Mobilint-ARIES,0.6800725580,True,True
+Latency-first / Variable / Base,2.0,1.0,15.0,False,Mobilint-ARIES,0.6666922796,RTX PRO 6000 Max-Q,0.6558487690,True,True
+Latency-first / Variable / Extended,2.0,1.0,15.0,False,DeepX M1,0.7071249236,Mobilint-ARIES,0.6562913766,True,True
+Latency-first / Fixed / Base,2.0,1.0,15.0,False,RTX PRO 6000 Max-Q,0.7893737340,Mobilint-ARIES,0.6734628123,True,True
+Latency-first / Fixed / Extended,2.0,1.0,15.0,False,DeepX M1,0.6723725219,Mobilint-ARIES,0.6617078028,False,True
+Throughput-first / Variable / Base,2.0,1.0,15.0,False,Mobilint-ARIES,0.6754794653,RTX PRO 6000 Max-Q,0.6677804378,True,True
+Throughput-first / Variable / Extended,2.0,1.0,15.0,False,DeepX M1,0.7093383207,Mobilint-ARIES,0.6633211252,True,True
+Throughput-first / Fixed / Base,2.0,1.0,15.0,False,RTX PRO 6000 Max-Q,0.8013054028,Mobilint-ARIES,0.6822499981,True,True
+Throughput-first / Fixed / Extended,2.0,1.0,15.0,False,DeepX M1,0.6745859189,Mobilint-ARIES,0.6687375514,False,True
+Concurrency-first / Variable / Base,2.0,1.0,15.0,False,RTX PRO 6000 Max-Q,0.7010718702,Mobilint-ARIES,0.6674960926,True,True
+Concurrency-first / Variable / Extended,2.0,1.0,15.0,False,DeepX M1,0.7163400745,Mobilint-ARIES,0.6569344270,True,True
+Concurrency-first / Fixed / Base,2.0,1.0,15.0,False,RTX PRO 6000 Max-Q,0.8118581920,Mobilint-ARIES,0.6880122779,True,True
+Concurrency-first / Fixed / Extended,2.0,1.0,15.0,False,DeepX M1,0.6830743740,Mobilint-ARIES,0.6733473753,False,True
+Accuracy-first / Variable / Base,2.0,1.0,20.0,False,RTX PRO 6000 Max-Q,0.7445748288,Mobilint-ARIES,0.7252111646,False,False
+Accuracy-first / Variable / Extended,2.0,1.0,20.0,False,DeepX M1,0.7749802373,Mobilint-ARIES,0.7031064846,True,True
+Accuracy-first / Fixed / Base,2.0,1.0,20.0,False,RTX PRO 6000 Max-Q,0.8474394168,Mobilint-ARIES,0.6964187563,True,True
+Accuracy-first / Fixed / Extended,2.0,1.0,20.0,False,DeepX M1,0.7049636449,Mobilint-ARIES,0.6800725580,True,True
+Latency-first / Variable / Base,2.0,1.0,20.0,False,Mobilint-ARIES,0.6666922796,RTX PRO 6000 Max-Q,0.6558487690,True,True
+Latency-first / Variable / Extended,2.0,1.0,20.0,False,DeepX M1,0.7071249236,Mobilint-ARIES,0.6562913766,True,True
+Latency-first / Fixed / Base,2.0,1.0,20.0,False,RTX PRO 6000 Max-Q,0.7893737340,Mobilint-ARIES,0.6734628123,True,True
+Latency-first / Fixed / Extended,2.0,1.0,20.0,False,DeepX M1,0.6723725219,Mobilint-ARIES,0.6617078028,False,True
+Throughput-first / Variable / Base,2.0,1.0,20.0,False,Mobilint-ARIES,0.6754794653,RTX PRO 6000 Max-Q,0.6677804378,True,True
+Throughput-first / Variable / Extended,2.0,1.0,20.0,False,DeepX M1,0.7093383207,Mobilint-ARIES,0.6633211252,True,True
+Throughput-first / Fixed / Base,2.0,1.0,20.0,False,RTX PRO 6000 Max-Q,0.8013054028,Mobilint-ARIES,0.6822499981,True,True
+Throughput-first / Fixed / Extended,2.0,1.0,20.0,False,DeepX M1,0.6745859189,Mobilint-ARIES,0.6687375514,False,True
+Concurrency-first / Variable / Base,2.0,1.0,20.0,False,RTX PRO 6000 Max-Q,0.7010718702,Mobilint-ARIES,0.6674960926,True,True
+Concurrency-first / Variable / Extended,2.0,1.0,20.0,False,DeepX M1,0.7163400745,Mobilint-ARIES,0.6569344270,True,True
+Concurrency-first / Fixed / Base,2.0,1.0,20.0,False,RTX PRO 6000 Max-Q,0.8118581920,Mobilint-ARIES,0.6880122779,True,True
+Concurrency-first / Fixed / Extended,2.0,1.0,20.0,False,DeepX M1,0.6830743740,Mobilint-ARIES,0.6733473753,False,True
+Accuracy-first / Variable / Base,2.0,1.2,10.0,False,RTX PRO 6000 Max-Q,0.7426732181,Mobilint-ARIES,0.7231505013,False,False
+Accuracy-first / Variable / Extended,2.0,1.2,10.0,False,DeepX M1,0.7729195567,Mobilint-ARIES,0.7014579540,True,True
+Accuracy-first / Fixed / Base,2.0,1.2,10.0,False,RTX PRO 6000 Max-Q,0.8445870008,Mobilint-ARIES,0.6933277613,True,True
+Accuracy-first / Fixed / Extended,2.0,1.2,10.0,False,DeepX M1,0.7018726240,Mobilint-ARIES,0.6775997620,True,True
+Latency-first / Variable / Base,2.0,1.2,10.0,False,Mobilint-ARIES,0.6605102897,RTX PRO 6000 Max-Q,0.6501439370,True,True
+Latency-first / Variable / Extended,2.0,1.2,10.0,False,DeepX M1,0.7009428818,Mobilint-ARIES,0.6513457847,True,True
+Latency-first / Fixed / Base,2.0,1.2,10.0,False,RTX PRO 6000 Max-Q,0.7836689019,Mobilint-ARIES,0.6672808224,True,True
+Latency-first / Fixed / Extended,2.0,1.2,10.0,False,DeepX M1,0.6661904801,Mobilint-ARIES,0.6567622109,False,True
+Throughput-first / Variable / Base,2.0,1.2,10.0,False,Mobilint-ARIES,0.6723884704,RTX PRO 6000 Max-Q,0.6649280218,True,True
+Throughput-first / Variable / Extended,2.0,1.2,10.0,False,DeepX M1,0.7062472998,Mobilint-ARIES,0.6608483293,True,True
+Throughput-first / Fixed / Base,2.0,1.2,10.0,False,RTX PRO 6000 Max-Q,0.7984529868,Mobilint-ARIES,0.6791590031,True,True
+Throughput-first / Fixed / Extended,2.0,1.2,10.0,False,DeepX M1,0.6714948981,Mobilint-ARIES,0.6662647555,False,True
+Concurrency-first / Variable / Base,2.0,1.2,10.0,False,RTX PRO 6000 Max-Q,0.6991702595,Mobilint-ARIES,0.6654354293,True,True
+Concurrency-first / Variable / Extended,2.0,1.2,10.0,False,DeepX M1,0.7142793939,Mobilint-ARIES,0.6552858964,True,True
+Concurrency-first / Fixed / Base,2.0,1.2,10.0,False,RTX PRO 6000 Max-Q,0.8099565813,Mobilint-ARIES,0.6859516146,True,True
+Concurrency-first / Fixed / Extended,2.0,1.2,10.0,False,DeepX M1,0.6810136934,Mobilint-ARIES,0.6716988446,False,True
+Accuracy-first / Variable / Base,2.0,1.2,15.0,False,RTX PRO 6000 Max-Q,0.7426732181,Mobilint-ARIES,0.7231505013,False,False
+Accuracy-first / Variable / Extended,2.0,1.2,15.0,False,DeepX M1,0.7729195567,Mobilint-ARIES,0.7014579540,True,True
+Accuracy-first / Fixed / Base,2.0,1.2,15.0,False,RTX PRO 6000 Max-Q,0.8445870008,Mobilint-ARIES,0.6933277613,True,True
+Accuracy-first / Fixed / Extended,2.0,1.2,15.0,False,DeepX M1,0.7018726240,Mobilint-ARIES,0.6775997620,True,True
+Latency-first / Variable / Base,2.0,1.2,15.0,False,Mobilint-ARIES,0.6605102897,RTX PRO 6000 Max-Q,0.6501439370,True,True
+Latency-first / Variable / Extended,2.0,1.2,15.0,False,DeepX M1,0.7009428818,Mobilint-ARIES,0.6513457847,True,True
+Latency-first / Fixed / Base,2.0,1.2,15.0,False,RTX PRO 6000 Max-Q,0.7836689019,Mobilint-ARIES,0.6672808224,True,True
+Latency-first / Fixed / Extended,2.0,1.2,15.0,False,DeepX M1,0.6661904801,Mobilint-ARIES,0.6567622109,False,True
+Throughput-first / Variable / Base,2.0,1.2,15.0,False,Mobilint-ARIES,0.6723884704,RTX PRO 6000 Max-Q,0.6649280218,True,True
+Throughput-first / Variable / Extended,2.0,1.2,15.0,False,DeepX M1,0.7062472998,Mobilint-ARIES,0.6608483293,True,True
+Throughput-first / Fixed / Base,2.0,1.2,15.0,False,RTX PRO 6000 Max-Q,0.7984529868,Mobilint-ARIES,0.6791590031,True,True
+Throughput-first / Fixed / Extended,2.0,1.2,15.0,False,DeepX M1,0.6714948981,Mobilint-ARIES,0.6662647555,False,True
+Concurrency-first / Variable / Base,2.0,1.2,15.0,False,RTX PRO 6000 Max-Q,0.6991702595,Mobilint-ARIES,0.6654354293,True,True
+Concurrency-first / Variable / Extended,2.0,1.2,15.0,False,DeepX M1,0.7142793939,Mobilint-ARIES,0.6552858964,True,True
+Concurrency-first / Fixed / Base,2.0,1.2,15.0,False,RTX PRO 6000 Max-Q,0.8099565813,Mobilint-ARIES,0.6859516146,True,True
+Concurrency-first / Fixed / Extended,2.0,1.2,15.0,False,DeepX M1,0.6810136934,Mobilint-ARIES,0.6716988446,False,True
+Accuracy-first / Variable / Base,2.0,1.2,20.0,False,RTX PRO 6000 Max-Q,0.7426732181,Mobilint-ARIES,0.7231505013,False,False
+Accuracy-first / Variable / Extended,2.0,1.2,20.0,False,DeepX M1,0.7729195567,Mobilint-ARIES,0.7014579540,True,True
+Accuracy-first / Fixed / Base,2.0,1.2,20.0,False,RTX PRO 6000 Max-Q,0.8445870008,Mobilint-ARIES,0.6933277613,True,True
+Accuracy-first / Fixed / Extended,2.0,1.2,20.0,False,DeepX M1,0.7018726240,Mobilint-ARIES,0.6775997620,True,True
+Latency-first / Variable / Base,2.0,1.2,20.0,False,Mobilint-ARIES,0.6605102897,RTX PRO 6000 Max-Q,0.6501439370,True,True
+Latency-first / Variable / Extended,2.0,1.2,20.0,False,DeepX M1,0.7009428818,Mobilint-ARIES,0.6513457847,True,True
+Latency-first / Fixed / Base,2.0,1.2,20.0,False,RTX PRO 6000 Max-Q,0.7836689019,Mobilint-ARIES,0.6672808224,True,True
+Latency-first / Fixed / Extended,2.0,1.2,20.0,False,DeepX M1,0.6661904801,Mobilint-ARIES,0.6567622109,False,True
+Throughput-first / Variable / Base,2.0,1.2,20.0,False,Mobilint-ARIES,0.6723884704,RTX PRO 6000 Max-Q,0.6649280218,True,True
+Throughput-first / Variable / Extended,2.0,1.2,20.0,False,DeepX M1,0.7062472998,Mobilint-ARIES,0.6608483293,True,True
+Throughput-first / Fixed / Base,2.0,1.2,20.0,False,RTX PRO 6000 Max-Q,0.7984529868,Mobilint-ARIES,0.6791590031,True,True
+Throughput-first / Fixed / Extended,2.0,1.2,20.0,False,DeepX M1,0.6714948981,Mobilint-ARIES,0.6662647555,False,True
+Concurrency-first / Variable / Base,2.0,1.2,20.0,False,RTX PRO 6000 Max-Q,0.6991702595,Mobilint-ARIES,0.6654354293,True,True
+Concurrency-first / Variable / Extended,2.0,1.2,20.0,False,DeepX M1,0.7142793939,Mobilint-ARIES,0.6552858964,True,True
+Concurrency-first / Fixed / Base,2.0,1.2,20.0,False,RTX PRO 6000 Max-Q,0.8099565813,Mobilint-ARIES,0.6859516146,True,True
+Concurrency-first / Fixed / Extended,2.0,1.2,20.0,False,DeepX M1,0.6810136934,Mobilint-ARIES,0.6716988446,False,True
+Accuracy-first / Variable / Base,4.0,0.8,10.0,False,Mobilint-ARIES,0.7706240838,DeepX M1,0.7557351427,True,True
+Accuracy-first / Variable / Extended,4.0,0.8,10.0,False,DeepX M1,0.8045881127,Mobilint-ARIES,0.7455512744,True,True
+Accuracy-first / Fixed / Base,4.0,0.8,10.0,False,RTX PRO 6000 Max-Q,0.8478059074,Mobilint-ARIES,0.7430181120,True,True
+Accuracy-first / Fixed / Extended,4.0,0.8,10.0,False,DeepX M1,0.7347120816,Mobilint-ARIES,0.7234664969,True,True
+Latency-first / Variable / Base,4.0,0.8,10.0,False,Mobilint-ARIES,0.6922328230,RTX PRO 6000 Max-Q,0.6593625078,True,True
+Latency-first / Variable / Extended,4.0,0.8,10.0,False,DeepX M1,0.7225818289,Mobilint-ARIES,0.6828382658,True,True
+Latency-first / Fixed / Base,4.0,0.8,10.0,False,RTX PRO 6000 Max-Q,0.7928874727,Mobilint-ARIES,0.7110525912,True,True
+Latency-first / Fixed / Extended,4.0,0.8,10.0,False,Mobilint-ARIES,0.6978940803,DeepX M1,0.6940566383,True,True
+Throughput-first / Variable / Base,4.0,0.8,10.0,False,Mobilint-ARIES,0.6956745589,RTX PRO 6000 Max-Q,0.6653661706,True,True
+Throughput-first / Variable / Extended,4.0,0.8,10.0,False,DeepX M1,0.7198263672,Mobilint-ARIES,0.6855916544,True,True
+Throughput-first / Fixed / Base,4.0,0.8,10.0,False,RTX PRO 6000 Max-Q,0.7988911356,Mobilint-ARIES,0.7144943270,True,True
+Throughput-first / Fixed / Extended,4.0,0.8,10.0,False,Mobilint-ARIES,0.7006474690,DeepX M1,0.6913011766,True,True
+Concurrency-first / Variable / Base,4.0,0.8,10.0,False,RTX PRO 6000 Max-Q,0.6994623587,Mobilint-ARIES,0.6865047497,True,True
+Concurrency-first / Variable / Extended,4.0,0.8,10.0,False,DeepX M1,0.7266875597,Mobilint-ARIES,0.6782558071,True,True
+Concurrency-first / Fixed / Base,4.0,0.8,10.0,False,RTX PRO 6000 Max-Q,0.8093217613,Mobilint-ARIES,0.7180165048,True,True
+Concurrency-first / Fixed / Extended,4.0,0.8,10.0,False,Mobilint-ARIES,0.7034652112,DeepX M1,0.6964987071,True,True
+Accuracy-first / Variable / Base,4.0,0.8,15.0,False,Mobilint-ARIES,0.7706240838,DeepX M1,0.7557351427,True,True
+Accuracy-first / Variable / Extended,4.0,0.8,15.0,False,DeepX M1,0.8045881127,Mobilint-ARIES,0.7455512744,True,True
+Accuracy-first / Fixed / Base,4.0,0.8,15.0,False,RTX PRO 6000 Max-Q,0.8478059074,Mobilint-ARIES,0.7430181120,True,True
+Accuracy-first / Fixed / Extended,4.0,0.8,15.0,False,DeepX M1,0.7347120816,Mobilint-ARIES,0.7234664969,True,True
+Latency-first / Variable / Base,4.0,0.8,15.0,False,Mobilint-ARIES,0.6922328230,RTX PRO 6000 Max-Q,0.6593625078,True,True
+Latency-first / Variable / Extended,4.0,0.8,15.0,False,DeepX M1,0.7225818289,Mobilint-ARIES,0.6828382658,True,True
+Latency-first / Fixed / Base,4.0,0.8,15.0,False,RTX PRO 6000 Max-Q,0.7928874727,Mobilint-ARIES,0.7110525912,True,True
+Latency-first / Fixed / Extended,4.0,0.8,15.0,False,Mobilint-ARIES,0.6978940803,DeepX M1,0.6940566383,True,True
+Throughput-first / Variable / Base,4.0,0.8,15.0,False,Mobilint-ARIES,0.6956745589,RTX PRO 6000 Max-Q,0.6653661706,True,True
+Throughput-first / Variable / Extended,4.0,0.8,15.0,False,DeepX M1,0.7198263672,Mobilint-ARIES,0.6855916544,True,True
+Throughput-first / Fixed / Base,4.0,0.8,15.0,False,RTX PRO 6000 Max-Q,0.7988911356,Mobilint-ARIES,0.7144943270,True,True
+Throughput-first / Fixed / Extended,4.0,0.8,15.0,False,Mobilint-ARIES,0.7006474690,DeepX M1,0.6913011766,True,True
+Concurrency-first / Variable / Base,4.0,0.8,15.0,False,RTX PRO 6000 Max-Q,0.6994623587,Mobilint-ARIES,0.6865047497,True,True
+Concurrency-first / Variable / Extended,4.0,0.8,15.0,False,DeepX M1,0.7266875597,Mobilint-ARIES,0.6782558071,True,True
+Concurrency-first / Fixed / Base,4.0,0.8,15.0,False,RTX PRO 6000 Max-Q,0.8093217613,Mobilint-ARIES,0.7180165048,True,True
+Concurrency-first / Fixed / Extended,4.0,0.8,15.0,False,Mobilint-ARIES,0.7034652112,DeepX M1,0.6964987071,True,True
+Accuracy-first / Variable / Base,4.0,0.8,20.0,False,Mobilint-ARIES,0.7706240838,DeepX M1,0.7557351427,True,True
+Accuracy-first / Variable / Extended,4.0,0.8,20.0,False,DeepX M1,0.8045881127,Mobilint-ARIES,0.7455512744,True,True
+Accuracy-first / Fixed / Base,4.0,0.8,20.0,False,RTX PRO 6000 Max-Q,0.8478059074,Mobilint-ARIES,0.7430181120,True,True
+Accuracy-first / Fixed / Extended,4.0,0.8,20.0,False,DeepX M1,0.7347120816,Mobilint-ARIES,0.7234664969,True,True
+Latency-first / Variable / Base,4.0,0.8,20.0,False,Mobilint-ARIES,0.6922328230,RTX PRO 6000 Max-Q,0.6593625078,True,True
+Latency-first / Variable / Extended,4.0,0.8,20.0,False,DeepX M1,0.7225818289,Mobilint-ARIES,0.6828382658,True,True
+Latency-first / Fixed / Base,4.0,0.8,20.0,False,RTX PRO 6000 Max-Q,0.7928874727,Mobilint-ARIES,0.7110525912,True,True
+Latency-first / Fixed / Extended,4.0,0.8,20.0,False,Mobilint-ARIES,0.6978940803,DeepX M1,0.6940566383,True,True
+Throughput-first / Variable / Base,4.0,0.8,20.0,False,Mobilint-ARIES,0.6956745589,RTX PRO 6000 Max-Q,0.6653661706,True,True
+Throughput-first / Variable / Extended,4.0,0.8,20.0,False,DeepX M1,0.7198263672,Mobilint-ARIES,0.6855916544,True,True
+Throughput-first / Fixed / Base,4.0,0.8,20.0,False,RTX PRO 6000 Max-Q,0.7988911356,Mobilint-ARIES,0.7144943270,True,True
+Throughput-first / Fixed / Extended,4.0,0.8,20.0,False,Mobilint-ARIES,0.7006474690,DeepX M1,0.6913011766,True,True
+Concurrency-first / Variable / Base,4.0,0.8,20.0,False,RTX PRO 6000 Max-Q,0.6994623587,Mobilint-ARIES,0.6865047497,True,True
+Concurrency-first / Variable / Extended,4.0,0.8,20.0,False,DeepX M1,0.7266875597,Mobilint-ARIES,0.6782558071,True,True
+Concurrency-first / Fixed / Base,4.0,0.8,20.0,False,RTX PRO 6000 Max-Q,0.8093217613,Mobilint-ARIES,0.7180165048,True,True
+Concurrency-first / Fixed / Extended,4.0,0.8,20.0,False,Mobilint-ARIES,0.7034652112,DeepX M1,0.6964987071,True,True
+Accuracy-first / Variable / Base,4.0,1.0,10.0,False,Mobilint-ARIES,0.7684016046,DeepX M1,0.7528950815,True,True
+Accuracy-first / Variable / Extended,4.0,1.0,10.0,False,DeepX M1,0.8023160637,Mobilint-ARIES,0.7437732910,True,True
+Accuracy-first / Fixed / Base,4.0,1.0,10.0,False,RTX PRO 6000 Max-Q,0.8446586591,Mobilint-ARIES,0.7396843931,True,True
+Accuracy-first / Fixed / Extended,4.0,1.0,10.0,False,DeepX M1,0.7313040081,Mobilint-ARIES,0.7207995218,True,True
+Latency-first / Variable / Base,4.0,1.0,10.0,False,Mobilint-ARIES,0.6855653853,RTX PRO 6000 Max-Q,0.6530680113,True,True
+Latency-first / Variable / Extended,4.0,1.0,10.0,False,DeepX M1,0.7157656820,Mobilint-ARIES,0.6775043156,True,True
+Latency-first / Fixed / Base,4.0,1.0,10.0,False,RTX PRO 6000 Max-Q,0.7865929763,Mobilint-ARIES,0.7043851535,True,True
+Latency-first / Fixed / Extended,4.0,1.0,10.0,False,Mobilint-ARIES,0.6925601301,DeepX M1,0.6872404913,True,True
+Throughput-first / Variable / Base,4.0,1.0,10.0,False,Mobilint-ARIES,0.6923408400,RTX PRO 6000 Max-Q,0.6622189224,True,True
+Throughput-first / Variable / Extended,4.0,1.0,10.0,False,DeepX M1,0.7164182937,Mobilint-ARIES,0.6829246794,True,True
+Throughput-first / Fixed / Base,4.0,1.0,10.0,False,RTX PRO 6000 Max-Q,0.7957438874,Mobilint-ARIES,0.7111606082,True,True
+Throughput-first / Fixed / Extended,4.0,1.0,10.0,False,Mobilint-ARIES,0.6979804939,DeepX M1,0.6878931031,True,True
+Concurrency-first / Variable / Base,4.0,1.0,10.0,False,RTX PRO 6000 Max-Q,0.6973641932,Mobilint-ARIES,0.6842822705,True,True
+Concurrency-first / Variable / Extended,4.0,1.0,10.0,False,DeepX M1,0.7244155107,Mobilint-ARIES,0.6764778237,True,True
+Concurrency-first / Fixed / Base,4.0,1.0,10.0,False,RTX PRO 6000 Max-Q,0.8072235958,Mobilint-ARIES,0.7157940255,True,True
+Concurrency-first / Fixed / Extended,4.0,1.0,10.0,False,Mobilint-ARIES,0.7016872278,DeepX M1,0.6942266581,True,True
+Accuracy-first / Variable / Base,4.0,1.0,15.0,True,Mobilint-ARIES,0.7684016046,DeepX M1,0.7528950815,True,True
+Accuracy-first / Variable / Extended,4.0,1.0,15.0,True,DeepX M1,0.8023160637,Mobilint-ARIES,0.7437732910,True,True
+Accuracy-first / Fixed / Base,4.0,1.0,15.0,True,RTX PRO 6000 Max-Q,0.8446586591,Mobilint-ARIES,0.7396843931,True,True
+Accuracy-first / Fixed / Extended,4.0,1.0,15.0,True,DeepX M1,0.7313040081,Mobilint-ARIES,0.7207995218,True,True
+Latency-first / Variable / Base,4.0,1.0,15.0,True,Mobilint-ARIES,0.6855653853,RTX PRO 6000 Max-Q,0.6530680113,True,True
+Latency-first / Variable / Extended,4.0,1.0,15.0,True,DeepX M1,0.7157656820,Mobilint-ARIES,0.6775043156,True,True
+Latency-first / Fixed / Base,4.0,1.0,15.0,True,RTX PRO 6000 Max-Q,0.7865929763,Mobilint-ARIES,0.7043851535,True,True
+Latency-first / Fixed / Extended,4.0,1.0,15.0,True,Mobilint-ARIES,0.6925601301,DeepX M1,0.6872404913,True,True
+Throughput-first / Variable / Base,4.0,1.0,15.0,True,Mobilint-ARIES,0.6923408400,RTX PRO 6000 Max-Q,0.6622189224,True,True
+Throughput-first / Variable / Extended,4.0,1.0,15.0,True,DeepX M1,0.7164182937,Mobilint-ARIES,0.6829246794,True,True
+Throughput-first / Fixed / Base,4.0,1.0,15.0,True,RTX PRO 6000 Max-Q,0.7957438874,Mobilint-ARIES,0.7111606082,True,True
+Throughput-first / Fixed / Extended,4.0,1.0,15.0,True,Mobilint-ARIES,0.6979804939,DeepX M1,0.6878931031,True,True
+Concurrency-first / Variable / Base,4.0,1.0,15.0,True,RTX PRO 6000 Max-Q,0.6973641932,Mobilint-ARIES,0.6842822705,True,True
+Concurrency-first / Variable / Extended,4.0,1.0,15.0,True,DeepX M1,0.7244155107,Mobilint-ARIES,0.6764778237,True,True
+Concurrency-first / Fixed / Base,4.0,1.0,15.0,True,RTX PRO 6000 Max-Q,0.8072235958,Mobilint-ARIES,0.7157940255,True,True
+Concurrency-first / Fixed / Extended,4.0,1.0,15.0,True,Mobilint-ARIES,0.7016872278,DeepX M1,0.6942266581,True,True
+Accuracy-first / Variable / Base,4.0,1.0,20.0,False,Mobilint-ARIES,0.7684016046,DeepX M1,0.7528950815,True,True
+Accuracy-first / Variable / Extended,4.0,1.0,20.0,False,DeepX M1,0.8023160637,Mobilint-ARIES,0.7437732910,True,True
+Accuracy-first / Fixed / Base,4.0,1.0,20.0,False,RTX PRO 6000 Max-Q,0.8446586591,Mobilint-ARIES,0.7396843931,True,True
+Accuracy-first / Fixed / Extended,4.0,1.0,20.0,False,DeepX M1,0.7313040081,Mobilint-ARIES,0.7207995218,True,True
+Latency-first / Variable / Base,4.0,1.0,20.0,False,Mobilint-ARIES,0.6855653853,RTX PRO 6000 Max-Q,0.6530680113,True,True
+Latency-first / Variable / Extended,4.0,1.0,20.0,False,DeepX M1,0.7157656820,Mobilint-ARIES,0.6775043156,True,True
+Latency-first / Fixed / Base,4.0,1.0,20.0,False,RTX PRO 6000 Max-Q,0.7865929763,Mobilint-ARIES,0.7043851535,True,True
+Latency-first / Fixed / Extended,4.0,1.0,20.0,False,Mobilint-ARIES,0.6925601301,DeepX M1,0.6872404913,True,True
+Throughput-first / Variable / Base,4.0,1.0,20.0,False,Mobilint-ARIES,0.6923408400,RTX PRO 6000 Max-Q,0.6622189224,True,True
+Throughput-first / Variable / Extended,4.0,1.0,20.0,False,DeepX M1,0.7164182937,Mobilint-ARIES,0.6829246794,True,True
+Throughput-first / Fixed / Base,4.0,1.0,20.0,False,RTX PRO 6000 Max-Q,0.7957438874,Mobilint-ARIES,0.7111606082,True,True
+Throughput-first / Fixed / Extended,4.0,1.0,20.0,False,Mobilint-ARIES,0.6979804939,DeepX M1,0.6878931031,True,True
+Concurrency-first / Variable / Base,4.0,1.0,20.0,False,RTX PRO 6000 Max-Q,0.6973641932,Mobilint-ARIES,0.6842822705,True,True
+Concurrency-first / Variable / Extended,4.0,1.0,20.0,False,DeepX M1,0.7244155107,Mobilint-ARIES,0.6764778237,True,True
+Concurrency-first / Fixed / Base,4.0,1.0,20.0,False,RTX PRO 6000 Max-Q,0.8072235958,Mobilint-ARIES,0.7157940255,True,True
+Concurrency-first / Fixed / Extended,4.0,1.0,20.0,False,Mobilint-ARIES,0.7016872278,DeepX M1,0.6942266581,True,True
+Accuracy-first / Variable / Base,4.0,1.2,10.0,False,Mobilint-ARIES,0.7663873258,DeepX M1,0.7503210754,True,True
+Accuracy-first / Variable / Extended,4.0,1.2,10.0,False,DeepX M1,0.8002568588,Mobilint-ARIES,0.7421618680,True,True
+Accuracy-first / Fixed / Base,4.0,1.2,10.0,False,RTX PRO 6000 Max-Q,0.8418062431,Mobilint-ARIES,0.7366629749,True,True
+Accuracy-first / Fixed / Extended,4.0,1.2,10.0,False,DeepX M1,0.7282152008,Mobilint-ARIES,0.7183823873,True,True
+Latency-first / Variable / Base,4.0,1.2,10.0,False,Mobilint-ARIES,0.6795225489,RTX PRO 6000 Max-Q,0.6473631792,True,True
+Latency-first / Variable / Extended,4.0,1.2,10.0,False,DeepX M1,0.7095880673,Mobilint-ARIES,0.6726700465,True,True
+Latency-first / Fixed / Base,4.0,1.2,10.0,False,RTX PRO 6000 Max-Q,0.7808881442,Mobilint-ARIES,0.6983423171,True,True
+Latency-first / Fixed / Extended,4.0,1.2,10.0,False,Mobilint-ARIES,0.6877258610,DeepX M1,0.6810628767,True,True
+Throughput-first / Variable / Base,4.0,1.2,10.0,False,Mobilint-ARIES,0.6893194218,RTX PRO 6000 Max-Q,0.6593665064,True,True
+Throughput-first / Variable / Extended,4.0,1.2,10.0,False,DeepX M1,0.7133294864,Mobilint-ARIES,0.6805075448,True,True
+Throughput-first / Fixed / Base,4.0,1.2,10.0,False,RTX PRO 6000 Max-Q,0.7928914713,Mobilint-ARIES,0.7081391900,True,True
+Throughput-first / Fixed / Extended,4.0,1.2,10.0,False,Mobilint-ARIES,0.6955633593,DeepX M1,0.6848042958,True,True
+Concurrency-first / Variable / Base,4.0,1.2,10.0,False,RTX PRO 6000 Max-Q,0.6954625825,Mobilint-ARIES,0.6822679917,True,True
+Concurrency-first / Variable / Extended,4.0,1.2,10.0,False,DeepX M1,0.7223563058,Mobilint-ARIES,0.6748664007,True,True
+Concurrency-first / Fixed / Base,4.0,1.2,10.0,False,RTX PRO 6000 Max-Q,0.8053219851,Mobilint-ARIES,0.7137797467,True,True
+Concurrency-first / Fixed / Extended,4.0,1.2,10.0,False,Mobilint-ARIES,0.7000758047,DeepX M1,0.6921674533,True,True
+Accuracy-first / Variable / Base,4.0,1.2,15.0,False,Mobilint-ARIES,0.7663873258,DeepX M1,0.7503210754,True,True
+Accuracy-first / Variable / Extended,4.0,1.2,15.0,False,DeepX M1,0.8002568588,Mobilint-ARIES,0.7421618680,True,True
+Accuracy-first / Fixed / Base,4.0,1.2,15.0,False,RTX PRO 6000 Max-Q,0.8418062431,Mobilint-ARIES,0.7366629749,True,True
+Accuracy-first / Fixed / Extended,4.0,1.2,15.0,False,DeepX M1,0.7282152008,Mobilint-ARIES,0.7183823873,True,True
+Latency-first / Variable / Base,4.0,1.2,15.0,False,Mobilint-ARIES,0.6795225489,RTX PRO 6000 Max-Q,0.6473631792,True,True
+Latency-first / Variable / Extended,4.0,1.2,15.0,False,DeepX M1,0.7095880673,Mobilint-ARIES,0.6726700465,True,True
+Latency-first / Fixed / Base,4.0,1.2,15.0,False,RTX PRO 6000 Max-Q,0.7808881442,Mobilint-ARIES,0.6983423171,True,True
+Latency-first / Fixed / Extended,4.0,1.2,15.0,False,Mobilint-ARIES,0.6877258610,DeepX M1,0.6810628767,True,True
+Throughput-first / Variable / Base,4.0,1.2,15.0,False,Mobilint-ARIES,0.6893194218,RTX PRO 6000 Max-Q,0.6593665064,True,True
+Throughput-first / Variable / Extended,4.0,1.2,15.0,False,DeepX M1,0.7133294864,Mobilint-ARIES,0.6805075448,True,True
+Throughput-first / Fixed / Base,4.0,1.2,15.0,False,RTX PRO 6000 Max-Q,0.7928914713,Mobilint-ARIES,0.7081391900,True,True
+Throughput-first / Fixed / Extended,4.0,1.2,15.0,False,Mobilint-ARIES,0.6955633593,DeepX M1,0.6848042958,True,True
+Concurrency-first / Variable / Base,4.0,1.2,15.0,False,RTX PRO 6000 Max-Q,0.6954625825,Mobilint-ARIES,0.6822679917,True,True
+Concurrency-first / Variable / Extended,4.0,1.2,15.0,False,DeepX M1,0.7223563058,Mobilint-ARIES,0.6748664007,True,True
+Concurrency-first / Fixed / Base,4.0,1.2,15.0,False,RTX PRO 6000 Max-Q,0.8053219851,Mobilint-ARIES,0.7137797467,True,True
+Concurrency-first / Fixed / Extended,4.0,1.2,15.0,False,Mobilint-ARIES,0.7000758047,DeepX M1,0.6921674533,True,True
+Accuracy-first / Variable / Base,4.0,1.2,20.0,False,Mobilint-ARIES,0.7663873258,DeepX M1,0.7503210754,True,True
+Accuracy-first / Variable / Extended,4.0,1.2,20.0,False,DeepX M1,0.8002568588,Mobilint-ARIES,0.7421618680,True,True
+Accuracy-first / Fixed / Base,4.0,1.2,20.0,False,RTX PRO 6000 Max-Q,0.8418062431,Mobilint-ARIES,0.7366629749,True,True
+Accuracy-first / Fixed / Extended,4.0,1.2,20.0,False,DeepX M1,0.7282152008,Mobilint-ARIES,0.7183823873,True,True
+Latency-first / Variable / Base,4.0,1.2,20.0,False,Mobilint-ARIES,0.6795225489,RTX PRO 6000 Max-Q,0.6473631792,True,True
+Latency-first / Variable / Extended,4.0,1.2,20.0,False,DeepX M1,0.7095880673,Mobilint-ARIES,0.6726700465,True,True
+Latency-first / Fixed / Base,4.0,1.2,20.0,False,RTX PRO 6000 Max-Q,0.7808881442,Mobilint-ARIES,0.6983423171,True,True
+Latency-first / Fixed / Extended,4.0,1.2,20.0,False,Mobilint-ARIES,0.6877258610,DeepX M1,0.6810628767,True,True
+Throughput-first / Variable / Base,4.0,1.2,20.0,False,Mobilint-ARIES,0.6893194218,RTX PRO 6000 Max-Q,0.6593665064,True,True
+Throughput-first / Variable / Extended,4.0,1.2,20.0,False,DeepX M1,0.7133294864,Mobilint-ARIES,0.6805075448,True,True
+Throughput-first / Fixed / Base,4.0,1.2,20.0,False,RTX PRO 6000 Max-Q,0.7928914713,Mobilint-ARIES,0.7081391900,True,True
+Throughput-first / Fixed / Extended,4.0,1.2,20.0,False,Mobilint-ARIES,0.6955633593,DeepX M1,0.6848042958,True,True
+Concurrency-first / Variable / Base,4.0,1.2,20.0,False,RTX PRO 6000 Max-Q,0.6954625825,Mobilint-ARIES,0.6822679917,True,True
+Concurrency-first / Variable / Extended,4.0,1.2,20.0,False,DeepX M1,0.7223563058,Mobilint-ARIES,0.6748664007,True,True
+Concurrency-first / Fixed / Base,4.0,1.2,20.0,False,RTX PRO 6000 Max-Q,0.8053219851,Mobilint-ARIES,0.7137797467,True,True
+Concurrency-first / Fixed / Extended,4.0,1.2,20.0,False,Mobilint-ARIES,0.7000758047,DeepX M1,0.6921674533,True,True
+Accuracy-first / Variable / Base,6.0,0.8,10.0,False,Mobilint-ARIES,0.7882146115,DeepX M1,0.7698723237,True,True
+Accuracy-first / Variable / Extended,6.0,0.8,10.0,False,DeepX M1,0.8158978576,Mobilint-ARIES,0.7602554826,True,True
+Accuracy-first / Fixed / Base,6.0,0.8,10.0,False,RTX PRO 6000 Max-Q,0.8478059074,Mobilint-ARIES,0.7607553498,True,True
+Accuracy-first / Fixed / Extended,6.0,0.8,10.0,False,DeepX M1,0.7464548750,Mobilint-ARIES,0.7382880732,True,True
+Latency-first / Variable / Base,6.0,0.8,10.0,False,Mobilint-ARIES,0.6988853955,DeepX M1,0.6600707661,True,False
+Latency-first / Variable / Extended,6.0,0.8,10.0,False,DeepX M1,0.7280566115,Mobilint-ARIES,0.6887921098,True,True
+Latency-first / Fixed / Base,6.0,0.8,10.0,False,RTX PRO 6000 Max-Q,0.7928874727,Mobilint-ARIES,0.7216137212,True,True
+Latency-first / Fixed / Extended,6.0,0.8,10.0,False,Mobilint-ARIES,0.7069747703,DeepX M1,0.7029516151,True,True
+Throughput-first / Variable / Base,6.0,0.8,10.0,False,Mobilint-ARIES,0.7024392671,RTX PRO 6000 Max-Q,0.6653661706,True,True
+Throughput-first / Variable / Extended,6.0,0.8,10.0,False,DeepX M1,0.7255778417,Mobilint-ARIES,0.6916352070,True,True
+Throughput-first / Fixed / Base,6.0,0.8,10.0,False,RTX PRO 6000 Max-Q,0.7988911356,Mobilint-ARIES,0.7251675929,True,True
+Throughput-first / Fixed / Extended,6.0,0.8,10.0,False,Mobilint-ARIES,0.7098178676,DeepX M1,0.7004728454,True,True
+Concurrency-first / Variable / Base,6.0,0.8,10.0,False,RTX PRO 6000 Max-Q,0.6994623587,Mobilint-ARIES,0.6931227478,True,True
+Concurrency-first / Variable / Extended,6.0,0.8,10.0,False,DeepX M1,0.7320059857,Mobilint-ARIES,0.6841819916,True,True
+Concurrency-first / Fixed / Base,6.0,0.8,10.0,False,RTX PRO 6000 Max-Q,0.8093217613,Mobilint-ARIES,0.7269346718,True,True
+Concurrency-first / Fixed / Extended,6.0,0.8,10.0,False,Mobilint-ARIES,0.7112315307,DeepX M1,0.7055743157,True,True
+Accuracy-first / Variable / Base,6.0,0.8,15.0,False,Mobilint-ARIES,0.7882146115,DeepX M1,0.7698723237,True,True
+Accuracy-first / Variable / Extended,6.0,0.8,15.0,False,DeepX M1,0.8158978576,Mobilint-ARIES,0.7602554826,True,True
+Accuracy-first / Fixed / Base,6.0,0.8,15.0,False,RTX PRO 6000 Max-Q,0.8478059074,Mobilint-ARIES,0.7607553498,True,True
+Accuracy-first / Fixed / Extended,6.0,0.8,15.0,False,DeepX M1,0.7464548750,Mobilint-ARIES,0.7382880732,True,True
+Latency-first / Variable / Base,6.0,0.8,15.0,False,Mobilint-ARIES,0.6988853955,DeepX M1,0.6600707661,True,False
+Latency-first / Variable / Extended,6.0,0.8,15.0,False,DeepX M1,0.7280566115,Mobilint-ARIES,0.6887921098,True,True
+Latency-first / Fixed / Base,6.0,0.8,15.0,False,RTX PRO 6000 Max-Q,0.7928874727,Mobilint-ARIES,0.7216137212,True,True
+Latency-first / Fixed / Extended,6.0,0.8,15.0,False,Mobilint-ARIES,0.7069747703,DeepX M1,0.7029516151,True,True
+Throughput-first / Variable / Base,6.0,0.8,15.0,False,Mobilint-ARIES,0.7024392671,RTX PRO 6000 Max-Q,0.6653661706,True,True
+Throughput-first / Variable / Extended,6.0,0.8,15.0,False,DeepX M1,0.7255778417,Mobilint-ARIES,0.6916352070,True,True
+Throughput-first / Fixed / Base,6.0,0.8,15.0,False,RTX PRO 6000 Max-Q,0.7988911356,Mobilint-ARIES,0.7251675929,True,True
+Throughput-first / Fixed / Extended,6.0,0.8,15.0,False,Mobilint-ARIES,0.7098178676,DeepX M1,0.7004728454,True,True
+Concurrency-first / Variable / Base,6.0,0.8,15.0,False,RTX PRO 6000 Max-Q,0.6994623587,Mobilint-ARIES,0.6931227478,True,True
+Concurrency-first / Variable / Extended,6.0,0.8,15.0,False,DeepX M1,0.7320059857,Mobilint-ARIES,0.6841819916,True,True
+Concurrency-first / Fixed / Base,6.0,0.8,15.0,False,RTX PRO 6000 Max-Q,0.8093217613,Mobilint-ARIES,0.7269346718,True,True
+Concurrency-first / Fixed / Extended,6.0,0.8,15.0,False,Mobilint-ARIES,0.7112315307,DeepX M1,0.7055743157,True,True
+Accuracy-first / Variable / Base,6.0,0.8,20.0,False,Mobilint-ARIES,0.7882146115,DeepX M1,0.7698723237,True,True
+Accuracy-first / Variable / Extended,6.0,0.8,20.0,False,DeepX M1,0.8158978576,Mobilint-ARIES,0.7602554826,True,True
+Accuracy-first / Fixed / Base,6.0,0.8,20.0,False,RTX PRO 6000 Max-Q,0.8478059074,Mobilint-ARIES,0.7607553498,True,True
+Accuracy-first / Fixed / Extended,6.0,0.8,20.0,False,DeepX M1,0.7464548750,Mobilint-ARIES,0.7382880732,True,True
+Latency-first / Variable / Base,6.0,0.8,20.0,False,Mobilint-ARIES,0.6988853955,DeepX M1,0.6600707661,True,False
+Latency-first / Variable / Extended,6.0,0.8,20.0,False,DeepX M1,0.7280566115,Mobilint-ARIES,0.6887921098,True,True
+Latency-first / Fixed / Base,6.0,0.8,20.0,False,RTX PRO 6000 Max-Q,0.7928874727,Mobilint-ARIES,0.7216137212,True,True
+Latency-first / Fixed / Extended,6.0,0.8,20.0,False,Mobilint-ARIES,0.7069747703,DeepX M1,0.7029516151,True,True
+Throughput-first / Variable / Base,6.0,0.8,20.0,False,Mobilint-ARIES,0.7024392671,RTX PRO 6000 Max-Q,0.6653661706,True,True
+Throughput-first / Variable / Extended,6.0,0.8,20.0,False,DeepX M1,0.7255778417,Mobilint-ARIES,0.6916352070,True,True
+Throughput-first / Fixed / Base,6.0,0.8,20.0,False,RTX PRO 6000 Max-Q,0.7988911356,Mobilint-ARIES,0.7251675929,True,True
+Throughput-first / Fixed / Extended,6.0,0.8,20.0,False,Mobilint-ARIES,0.7098178676,DeepX M1,0.7004728454,True,True
+Concurrency-first / Variable / Base,6.0,0.8,20.0,False,RTX PRO 6000 Max-Q,0.6994623587,Mobilint-ARIES,0.6931227478,True,True
+Concurrency-first / Variable / Extended,6.0,0.8,20.0,False,DeepX M1,0.7320059857,Mobilint-ARIES,0.6841819916,True,True
+Concurrency-first / Fixed / Base,6.0,0.8,20.0,False,RTX PRO 6000 Max-Q,0.8093217613,Mobilint-ARIES,0.7269346718,True,True
+Concurrency-first / Fixed / Extended,6.0,0.8,20.0,False,Mobilint-ARIES,0.7112315307,DeepX M1,0.7055743157,True,True
+Accuracy-first / Variable / Base,6.0,1.0,10.0,False,Mobilint-ARIES,0.7859948813,DeepX M1,0.7670441341,True,True
+Accuracy-first / Variable / Extended,6.0,1.0,10.0,False,DeepX M1,0.8136353059,Mobilint-ARIES,0.7584796984,True,True
+Accuracy-first / Fixed / Base,6.0,1.0,10.0,False,RTX PRO 6000 Max-Q,0.8446586591,Mobilint-ARIES,0.7574257544,True,True
+Accuracy-first / Fixed / Extended,6.0,1.0,10.0,False,DeepX M1,0.7430610475,Mobilint-ARIES,0.7356243969,True,True
+Latency-first / Variable / Base,6.0,1.0,10.0,False,Mobilint-ARIES,0.6922262047,RTX PRO 6000 Max-Q,0.6530680113,True,True
+Latency-first / Variable / Extended,6.0,1.0,10.0,False,DeepX M1,0.7212689565,Mobilint-ARIES,0.6834647571,True,True
+Latency-first / Fixed / Base,6.0,1.0,10.0,False,RTX PRO 6000 Max-Q,0.7865929763,Mobilint-ARIES,0.7149545305,True,True
+Latency-first / Fixed / Extended,6.0,1.0,10.0,False,Mobilint-ARIES,0.7016474177,DeepX M1,0.6961639601,True,True
+Throughput-first / Variable / Base,6.0,1.0,10.0,False,Mobilint-ARIES,0.6991096717,RTX PRO 6000 Max-Q,0.6622189224,True,True
+Throughput-first / Variable / Extended,6.0,1.0,10.0,False,DeepX M1,0.7221840142,Mobilint-ARIES,0.6889715307,True,True
+Throughput-first / Fixed / Base,6.0,1.0,10.0,False,RTX PRO 6000 Max-Q,0.7957438874,Mobilint-ARIES,0.7218379975,True,True
+Throughput-first / Fixed / Extended,6.0,1.0,10.0,False,Mobilint-ARIES,0.7071541913,DeepX M1,0.6970790179,True,True
+Concurrency-first / Variable / Base,6.0,1.0,10.0,False,RTX PRO 6000 Max-Q,0.6973641932,Mobilint-ARIES,0.6909030176,True,True
+Concurrency-first / Variable / Extended,6.0,1.0,10.0,False,DeepX M1,0.7297434340,Mobilint-ARIES,0.6824062074,True,True
+Concurrency-first / Fixed / Base,6.0,1.0,10.0,False,RTX PRO 6000 Max-Q,0.8072235958,Mobilint-ARIES,0.7247149415,True,True
+Concurrency-first / Fixed / Extended,6.0,1.0,10.0,False,Mobilint-ARIES,0.7094557465,DeepX M1,0.7033117641,True,True
+Accuracy-first / Variable / Base,6.0,1.0,15.0,False,Mobilint-ARIES,0.7859948813,DeepX M1,0.7670441341,True,True
+Accuracy-first / Variable / Extended,6.0,1.0,15.0,False,DeepX M1,0.8136353059,Mobilint-ARIES,0.7584796984,True,True
+Accuracy-first / Fixed / Base,6.0,1.0,15.0,False,RTX PRO 6000 Max-Q,0.8446586591,Mobilint-ARIES,0.7574257544,True,True
+Accuracy-first / Fixed / Extended,6.0,1.0,15.0,False,DeepX M1,0.7430610475,Mobilint-ARIES,0.7356243969,True,True
+Latency-first / Variable / Base,6.0,1.0,15.0,False,Mobilint-ARIES,0.6922262047,RTX PRO 6000 Max-Q,0.6530680113,True,True
+Latency-first / Variable / Extended,6.0,1.0,15.0,False,DeepX M1,0.7212689565,Mobilint-ARIES,0.6834647571,True,True
+Latency-first / Fixed / Base,6.0,1.0,15.0,False,RTX PRO 6000 Max-Q,0.7865929763,Mobilint-ARIES,0.7149545305,True,True
+Latency-first / Fixed / Extended,6.0,1.0,15.0,False,Mobilint-ARIES,0.7016474177,DeepX M1,0.6961639601,True,True
+Throughput-first / Variable / Base,6.0,1.0,15.0,False,Mobilint-ARIES,0.6991096717,RTX PRO 6000 Max-Q,0.6622189224,True,True
+Throughput-first / Variable / Extended,6.0,1.0,15.0,False,DeepX M1,0.7221840142,Mobilint-ARIES,0.6889715307,True,True
+Throughput-first / Fixed / Base,6.0,1.0,15.0,False,RTX PRO 6000 Max-Q,0.7957438874,Mobilint-ARIES,0.7218379975,True,True
+Throughput-first / Fixed / Extended,6.0,1.0,15.0,False,Mobilint-ARIES,0.7071541913,DeepX M1,0.6970790179,True,True
+Concurrency-first / Variable / Base,6.0,1.0,15.0,False,RTX PRO 6000 Max-Q,0.6973641932,Mobilint-ARIES,0.6909030176,True,True
+Concurrency-first / Variable / Extended,6.0,1.0,15.0,False,DeepX M1,0.7297434340,Mobilint-ARIES,0.6824062074,True,True
+Concurrency-first / Fixed / Base,6.0,1.0,15.0,False,RTX PRO 6000 Max-Q,0.8072235958,Mobilint-ARIES,0.7247149415,True,True
+Concurrency-first / Fixed / Extended,6.0,1.0,15.0,False,Mobilint-ARIES,0.7094557465,DeepX M1,0.7033117641,True,True
+Accuracy-first / Variable / Base,6.0,1.0,20.0,False,Mobilint-ARIES,0.7859948813,DeepX M1,0.7670441341,True,True
+Accuracy-first / Variable / Extended,6.0,1.0,20.0,False,DeepX M1,0.8136353059,Mobilint-ARIES,0.7584796984,True,True
+Accuracy-first / Fixed / Base,6.0,1.0,20.0,False,RTX PRO 6000 Max-Q,0.8446586591,Mobilint-ARIES,0.7574257544,True,True
+Accuracy-first / Fixed / Extended,6.0,1.0,20.0,False,DeepX M1,0.7430610475,Mobilint-ARIES,0.7356243969,True,True
+Latency-first / Variable / Base,6.0,1.0,20.0,False,Mobilint-ARIES,0.6922262047,RTX PRO 6000 Max-Q,0.6530680113,True,True
+Latency-first / Variable / Extended,6.0,1.0,20.0,False,DeepX M1,0.7212689565,Mobilint-ARIES,0.6834647571,True,True
+Latency-first / Fixed / Base,6.0,1.0,20.0,False,RTX PRO 6000 Max-Q,0.7865929763,Mobilint-ARIES,0.7149545305,True,True
+Latency-first / Fixed / Extended,6.0,1.0,20.0,False,Mobilint-ARIES,0.7016474177,DeepX M1,0.6961639601,True,True
+Throughput-first / Variable / Base,6.0,1.0,20.0,False,Mobilint-ARIES,0.6991096717,RTX PRO 6000 Max-Q,0.6622189224,True,True
+Throughput-first / Variable / Extended,6.0,1.0,20.0,False,DeepX M1,0.7221840142,Mobilint-ARIES,0.6889715307,True,True
+Throughput-first / Fixed / Base,6.0,1.0,20.0,False,RTX PRO 6000 Max-Q,0.7957438874,Mobilint-ARIES,0.7218379975,True,True
+Throughput-first / Fixed / Extended,6.0,1.0,20.0,False,Mobilint-ARIES,0.7071541913,DeepX M1,0.6970790179,True,True
+Concurrency-first / Variable / Base,6.0,1.0,20.0,False,RTX PRO 6000 Max-Q,0.6973641932,Mobilint-ARIES,0.6909030176,True,True
+Concurrency-first / Variable / Extended,6.0,1.0,20.0,False,DeepX M1,0.7297434340,Mobilint-ARIES,0.6824062074,True,True
+Concurrency-first / Fixed / Base,6.0,1.0,20.0,False,RTX PRO 6000 Max-Q,0.8072235958,Mobilint-ARIES,0.7247149415,True,True
+Concurrency-first / Fixed / Extended,6.0,1.0,20.0,False,Mobilint-ARIES,0.7094557465,DeepX M1,0.7033117641,True,True
+Accuracy-first / Variable / Base,6.0,1.2,10.0,False,Mobilint-ARIES,0.7839830939,DeepX M1,0.7644808875,True,True
+Accuracy-first / Variable / Extended,6.0,1.2,10.0,False,DeepX M1,0.8115847086,Mobilint-ARIES,0.7568702685,True,True
+Accuracy-first / Fixed / Base,6.0,1.2,10.0,False,RTX PRO 6000 Max-Q,0.8418062431,Mobilint-ARIES,0.7544080734,True,True
+Accuracy-first / Fixed / Extended,6.0,1.2,10.0,False,DeepX M1,0.7399851516,Mobilint-ARIES,0.7332102520,True,True
+Latency-first / Variable / Base,6.0,1.2,10.0,False,Mobilint-ARIES,0.6861908427,RTX PRO 6000 Max-Q,0.6473631792,True,True
+Latency-first / Variable / Extended,6.0,1.2,10.0,False,DeepX M1,0.7151171646,Mobilint-ARIES,0.6786364675,True,True
+Latency-first / Fixed / Base,6.0,1.2,10.0,False,RTX PRO 6000 Max-Q,0.7808881442,Mobilint-ARIES,0.7089191684,True,True
+Latency-first / Fixed / Extended,6.0,1.2,10.0,False,Mobilint-ARIES,0.6968191281,DeepX M1,0.6900121682,True,True
+Throughput-first / Variable / Base,6.0,1.2,10.0,False,Mobilint-ARIES,0.6960919907,RTX PRO 6000 Max-Q,0.6593665064,True,True
+Throughput-first / Variable / Extended,6.0,1.2,10.0,False,DeepX M1,0.7191081183,Mobilint-ARIES,0.6865573859,True,True
+Throughput-first / Fixed / Base,6.0,1.2,10.0,False,RTX PRO 6000 Max-Q,0.7928914713,Mobilint-ARIES,0.7188203164,True,True
+Throughput-first / Fixed / Extended,6.0,1.2,10.0,False,Mobilint-ARIES,0.7047400465,DeepX M1,0.6940031219,True,True
+Concurrency-first / Variable / Base,6.0,1.2,10.0,False,RTX PRO 6000 Max-Q,0.6954625825,Mobilint-ARIES,0.6888912302,True,True
+Concurrency-first / Variable / Extended,6.0,1.2,10.0,False,DeepX M1,0.7276928367,Mobilint-ARIES,0.6807967775,True,True
+Concurrency-first / Fixed / Base,6.0,1.2,10.0,False,RTX PRO 6000 Max-Q,0.8053219851,Mobilint-ARIES,0.7227031541,True,True
+Concurrency-first / Fixed / Extended,6.0,1.2,10.0,False,Mobilint-ARIES,0.7078463167,DeepX M1,0.7012611668,True,True
+Accuracy-first / Variable / Base,6.0,1.2,15.0,False,Mobilint-ARIES,0.7839830939,DeepX M1,0.7644808875,True,True
+Accuracy-first / Variable / Extended,6.0,1.2,15.0,False,DeepX M1,0.8115847086,Mobilint-ARIES,0.7568702685,True,True
+Accuracy-first / Fixed / Base,6.0,1.2,15.0,False,RTX PRO 6000 Max-Q,0.8418062431,Mobilint-ARIES,0.7544080734,True,True
+Accuracy-first / Fixed / Extended,6.0,1.2,15.0,False,DeepX M1,0.7399851516,Mobilint-ARIES,0.7332102520,True,True
+Latency-first / Variable / Base,6.0,1.2,15.0,False,Mobilint-ARIES,0.6861908427,RTX PRO 6000 Max-Q,0.6473631792,True,True
+Latency-first / Variable / Extended,6.0,1.2,15.0,False,DeepX M1,0.7151171646,Mobilint-ARIES,0.6786364675,True,True
+Latency-first / Fixed / Base,6.0,1.2,15.0,False,RTX PRO 6000 Max-Q,0.7808881442,Mobilint-ARIES,0.7089191684,True,True
+Latency-first / Fixed / Extended,6.0,1.2,15.0,False,Mobilint-ARIES,0.6968191281,DeepX M1,0.6900121682,True,True
+Throughput-first / Variable / Base,6.0,1.2,15.0,False,Mobilint-ARIES,0.6960919907,RTX PRO 6000 Max-Q,0.6593665064,True,True
+Throughput-first / Variable / Extended,6.0,1.2,15.0,False,DeepX M1,0.7191081183,Mobilint-ARIES,0.6865573859,True,True
+Throughput-first / Fixed / Base,6.0,1.2,15.0,False,RTX PRO 6000 Max-Q,0.7928914713,Mobilint-ARIES,0.7188203164,True,True
+Throughput-first / Fixed / Extended,6.0,1.2,15.0,False,Mobilint-ARIES,0.7047400465,DeepX M1,0.6940031219,True,True
+Concurrency-first / Variable / Base,6.0,1.2,15.0,False,RTX PRO 6000 Max-Q,0.6954625825,Mobilint-ARIES,0.6888912302,True,True
+Concurrency-first / Variable / Extended,6.0,1.2,15.0,False,DeepX M1,0.7276928367,Mobilint-ARIES,0.6807967775,True,True
+Concurrency-first / Fixed / Base,6.0,1.2,15.0,False,RTX PRO 6000 Max-Q,0.8053219851,Mobilint-ARIES,0.7227031541,True,True
+Concurrency-first / Fixed / Extended,6.0,1.2,15.0,False,Mobilint-ARIES,0.7078463167,DeepX M1,0.7012611668,True,True
+Accuracy-first / Variable / Base,6.0,1.2,20.0,False,Mobilint-ARIES,0.7839830939,DeepX M1,0.7644808875,True,True
+Accuracy-first / Variable / Extended,6.0,1.2,20.0,False,DeepX M1,0.8115847086,Mobilint-ARIES,0.7568702685,True,True
+Accuracy-first / Fixed / Base,6.0,1.2,20.0,False,RTX PRO 6000 Max-Q,0.8418062431,Mobilint-ARIES,0.7544080734,True,True
+Accuracy-first / Fixed / Extended,6.0,1.2,20.0,False,DeepX M1,0.7399851516,Mobilint-ARIES,0.7332102520,True,True
+Latency-first / Variable / Base,6.0,1.2,20.0,False,Mobilint-ARIES,0.6861908427,RTX PRO 6000 Max-Q,0.6473631792,True,True
+Latency-first / Variable / Extended,6.0,1.2,20.0,False,DeepX M1,0.7151171646,Mobilint-ARIES,0.6786364675,True,True
+Latency-first / Fixed / Base,6.0,1.2,20.0,False,RTX PRO 6000 Max-Q,0.7808881442,Mobilint-ARIES,0.7089191684,True,True
+Latency-first / Fixed / Extended,6.0,1.2,20.0,False,Mobilint-ARIES,0.6968191281,DeepX M1,0.6900121682,True,True
+Throughput-first / Variable / Base,6.0,1.2,20.0,False,Mobilint-ARIES,0.6960919907,RTX PRO 6000 Max-Q,0.6593665064,True,True
+Throughput-first / Variable / Extended,6.0,1.2,20.0,False,DeepX M1,0.7191081183,Mobilint-ARIES,0.6865573859,True,True
+Throughput-first / Fixed / Base,6.0,1.2,20.0,False,RTX PRO 6000 Max-Q,0.7928914713,Mobilint-ARIES,0.7188203164,True,True
+Throughput-first / Fixed / Extended,6.0,1.2,20.0,False,Mobilint-ARIES,0.7047400465,DeepX M1,0.6940031219,True,True
+Concurrency-first / Variable / Base,6.0,1.2,20.0,False,RTX PRO 6000 Max-Q,0.6954625825,Mobilint-ARIES,0.6888912302,True,True
+Concurrency-first / Variable / Extended,6.0,1.2,20.0,False,DeepX M1,0.7276928367,Mobilint-ARIES,0.6807967775,True,True
+Concurrency-first / Fixed / Base,6.0,1.2,20.0,False,RTX PRO 6000 Max-Q,0.8053219851,Mobilint-ARIES,0.7227031541,True,True
+Concurrency-first / Fixed / Extended,6.0,1.2,20.0,False,Mobilint-ARIES,0.7078463167,DeepX M1,0.7012611668,True,True

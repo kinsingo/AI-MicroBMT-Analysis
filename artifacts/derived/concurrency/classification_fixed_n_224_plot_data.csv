@@ -1,0 +1,127 @@
+accelerator_type,publication_label,benchmark_model,model_label,endpoint,plot_x,N,throughput_sps,growth_g
+Apple M4 CPU,Apple M4 CPU,mobilenetv2_w1_0,MobileNetV2,N=1 (derived from latency),1,1,99.9516043327,1
+Apple M4 CPU,Apple M4 CPU,mobilenetv2_w1_0,MobileNetV2,N=2 (measured),2,2,171.291749,1.71374686923
+Apple M4 CPU,Apple M4 CPU,mobilenetv2_w1_0,MobileNetV2,N=3 (measured),3,3,239.5267315,2.39642708188
+Apple M4 CPU,Apple M4 CPU,mobilenetv2_w1_0,MobileNetV2,N=4 (measured),4,4,300.3268414,3.00472256954
+Apple M4 CPU,Apple M4 CPU,mobilenetv2_w1_0,MobileNetV2,N=8 (measured),8,8,380.2202434,3.8040434262
+Apple M4 CPU,Apple M4 CPU,mobilenetv2_w1_0,MobileNetV2,Offline (measured; disconnected),9.55,,470.7263395,
+Apple M4 CPU,Apple M4 CPU,resnet50_w1_0,ResNet-50,N=1 (derived from latency),1,1,20.7859865066,1
+Apple M4 CPU,Apple M4 CPU,resnet50_w1_0,ResNet-50,N=2 (measured),2,2,42.38222822,2.03898083964
+Apple M4 CPU,Apple M4 CPU,resnet50_w1_0,ResNet-50,N=3 (measured),3,3,50.12127205,2.41130109625
+Apple M4 CPU,Apple M4 CPU,resnet50_w1_0,ResNet-50,N=4 (measured),4,4,54.25363817,2.61010648461
+Apple M4 CPU,Apple M4 CPU,resnet50_w1_0,ResNet-50,N=8 (measured),8,8,58.36695263,2.80799531027
+Apple M4 CPU,Apple M4 CPU,resnet50_w1_0,ResNet-50,Offline (measured; disconnected),9.55,,62.48417116,
+Apple M4 CPU,Apple M4 CPU,resnet101_w1_0,ResNet-101,N=1 (derived from latency),1,1,11.9822781966,1
+Apple M4 CPU,Apple M4 CPU,resnet101_w1_0,ResNet-101,N=2 (measured),2,2,22.51491474,1.87901786042
+Apple M4 CPU,Apple M4 CPU,resnet101_w1_0,ResNet-101,N=3 (measured),3,3,25.99467508,2.16942676955
+Apple M4 CPU,Apple M4 CPU,resnet101_w1_0,ResNet-101,N=4 (measured),4,4,28.45712374,2.37493432159
+Apple M4 CPU,Apple M4 CPU,resnet101_w1_0,ResNet-101,N=8 (measured),8,8,30.41810409,2.53859104177
+Apple M4 CPU,Apple M4 CPU,resnet101_w1_0,ResNet-101,Offline (measured; disconnected),9.55,,32.12077662,
+Apple M4 ANE,Apple M4 ANE,mobilenetv2_w1_0,MobileNetV2,N=1 (derived from latency),1,1,2267.17030434,1
+Apple M4 ANE,Apple M4 ANE,mobilenetv2_w1_0,MobileNetV2,N=2 (measured),2,2,2232.760676,0.984822653915
+Apple M4 ANE,Apple M4 ANE,mobilenetv2_w1_0,MobileNetV2,N=3 (measured),3,3,2246.325031,0.990805598811
+Apple M4 ANE,Apple M4 ANE,mobilenetv2_w1_0,MobileNetV2,N=4 (measured),4,4,2250.419567,0.992611610469
+Apple M4 ANE,Apple M4 ANE,mobilenetv2_w1_0,MobileNetV2,N=8 (measured),8,8,2253.288375,0.993876979901
+Apple M4 ANE,Apple M4 ANE,mobilenetv2_w1_0,MobileNetV2,Offline (measured; disconnected),9.55,,2223.391483,
+Apple M4 ANE,Apple M4 ANE,resnet50_w1_0,ResNet-50,N=1 (derived from latency),1,1,799.339037421,1
+Apple M4 ANE,Apple M4 ANE,resnet50_w1_0,ResNet-50,N=2 (measured),2,2,799.0863606,0.999683892805
+Apple M4 ANE,Apple M4 ANE,resnet50_w1_0,ResNet-50,N=3 (measured),3,3,797.5350191,0.997743112451
+Apple M4 ANE,Apple M4 ANE,resnet50_w1_0,ResNet-50,N=4 (measured),4,4,800.0197467,1.00085159019
+Apple M4 ANE,Apple M4 ANE,resnet50_w1_0,ResNet-50,N=8 (measured),8,8,799.3241145,0.999981330924
+Apple M4 ANE,Apple M4 ANE,resnet50_w1_0,ResNet-50,Offline (measured; disconnected),9.55,,797.7809274,
+Apple M4 ANE,Apple M4 ANE,resnet101_w1_0,ResNet-101,N=1 (derived from latency),1,1,541.798716062,1
+Apple M4 ANE,Apple M4 ANE,resnet101_w1_0,ResNet-101,N=2 (measured),2,2,550.513263,1.01608447322
+Apple M4 ANE,Apple M4 ANE,resnet101_w1_0,ResNet-101,N=3 (measured),3,3,550.7740454,1.01656580031
+Apple M4 ANE,Apple M4 ANE,resnet101_w1_0,ResNet-101,N=4 (measured),4,4,550.9122362,1.01682085961
+Apple M4 ANE,Apple M4 ANE,resnet101_w1_0,ResNet-101,N=8 (measured),8,8,551.0665769,1.01710572684
+Apple M4 ANE,Apple M4 ANE,resnet101_w1_0,ResNet-101,Offline (measured; disconnected),9.55,,550.0132686,
+Mobilint-ARIES,Mobilint-ARIES,mobilenetv2_w1_0,MobileNetV2,N=1 (derived from latency),1,1,1233.64238769,1
+Mobilint-ARIES,Mobilint-ARIES,mobilenetv2_w1_0,MobileNetV2,N=2 (measured),2,2,1651.211753,1.33848493654
+Mobilint-ARIES,Mobilint-ARIES,mobilenetv2_w1_0,MobileNetV2,N=3 (measured),3,3,2147.988837,1.74117625857
+Mobilint-ARIES,Mobilint-ARIES,mobilenetv2_w1_0,MobileNetV2,N=4 (measured),4,4,2671.864855,2.16583418474
+Mobilint-ARIES,Mobilint-ARIES,mobilenetv2_w1_0,MobileNetV2,N=8 (measured),8,8,4588.956539,3.71984343664
+Mobilint-ARIES,Mobilint-ARIES,mobilenetv2_w1_0,MobileNetV2,Offline (measured; disconnected),9.55,,7152.899231,
+Mobilint-ARIES,Mobilint-ARIES,resnet50_w1_0,ResNet-50,N=1 (derived from latency),1,1,507.362078712,1
+Mobilint-ARIES,Mobilint-ARIES,resnet50_w1_0,ResNet-50,N=2 (measured),2,2,808.8569886,1.59424013449
+Mobilint-ARIES,Mobilint-ARIES,resnet50_w1_0,ResNet-50,N=3 (measured),3,3,1027.591809,2.02536187097
+Mobilint-ARIES,Mobilint-ARIES,resnet50_w1_0,ResNet-50,N=4 (measured),4,4,1170.24969,2.3065375579
+Mobilint-ARIES,Mobilint-ARIES,resnet50_w1_0,ResNet-50,N=8 (measured),8,8,1546.270293,3.0476662681
+Mobilint-ARIES,Mobilint-ARIES,resnet50_w1_0,ResNet-50,Offline (measured; disconnected),9.55,,1823.919917,
+Mobilint-ARIES,Mobilint-ARIES,resnet101_w1_0,ResNet-101,N=1 (derived from latency),1,1,348.81880331,1
+Mobilint-ARIES,Mobilint-ARIES,resnet101_w1_0,ResNet-101,N=2 (measured),2,2,588.5778077,1.6873454129
+Mobilint-ARIES,Mobilint-ARIES,resnet101_w1_0,ResNet-101,N=3 (measured),3,3,757.7992797,2.17247256314
+Mobilint-ARIES,Mobilint-ARIES,resnet101_w1_0,ResNet-101,N=4 (measured),4,4,837.2338,2.40019687028
+Mobilint-ARIES,Mobilint-ARIES,resnet101_w1_0,ResNet-101,N=8 (measured),8,8,1012.132699,2.90160017004
+Mobilint-ARIES,Mobilint-ARIES,resnet101_w1_0,ResNet-101,Offline (measured; disconnected),9.55,,1178.529828,
+DeepX M1,DeepX M1,mobilenetv2_w1_0,MobileNetV2,N=1 (derived from latency),1,1,586.363027314,1
+DeepX M1,DeepX M1,mobilenetv2_w1_0,MobileNetV2,N=2 (measured),2,2,1050.374781,1.79133869646
+DeepX M1,DeepX M1,mobilenetv2_w1_0,MobileNetV2,N=3 (measured),3,3,1555.901122,2.65347753785
+DeepX M1,DeepX M1,mobilenetv2_w1_0,MobileNetV2,N=4 (measured),4,4,1720.136977,2.93356998459
+DeepX M1,DeepX M1,mobilenetv2_w1_0,MobileNetV2,N=8 (measured),8,8,2387.366272,4.07148159211
+DeepX M1,DeepX M1,mobilenetv2_w1_0,MobileNetV2,Offline (measured; disconnected),9.55,,2825.915681,
+DeepX M1,DeepX M1,resnet50_w1_0,ResNet-50,N=1 (derived from latency),1,1,318.455049415,1
+DeepX M1,DeepX M1,resnet50_w1_0,ResNet-50,N=2 (measured),2,2,467.9005761,1.46928295519
+DeepX M1,DeepX M1,resnet50_w1_0,ResNet-50,N=3 (measured),3,3,633.6852801,1.98987355127
+DeepX M1,DeepX M1,resnet50_w1_0,ResNet-50,N=4 (measured),4,4,638.6989867,2.00561739521
+DeepX M1,DeepX M1,resnet50_w1_0,ResNet-50,N=8 (measured),8,8,816.9985645,2.56550670495
+DeepX M1,DeepX M1,resnet50_w1_0,ResNet-50,Offline (measured; disconnected),9.55,,929.2567305,
+DeepX M1,DeepX M1,resnet101_w1_0,ResNet-101,N=1 (derived from latency),1,1,205.320067529,1
+DeepX M1,DeepX M1,resnet101_w1_0,ResNet-101,N=2 (measured),2,2,313.1096701,1.52498328034
+DeepX M1,DeepX M1,resnet101_w1_0,ResNet-101,N=3 (measured),3,3,419.650695,2.04388543239
+DeepX M1,DeepX M1,resnet101_w1_0,ResNet-101,N=4 (measured),4,4,384.0597637,1.87054177569
+DeepX M1,DeepX M1,resnet101_w1_0,ResNet-101,N=8 (measured),8,8,495.5963439,2.41377450273
+DeepX M1,DeepX M1,resnet101_w1_0,ResNet-101,Offline (measured; disconnected),9.55,,586.8981976,
+Hailo-8,Hailo-8,mobilenetv2_w1_0,MobileNetV2,N=1 (derived from latency),1,1,484.510533994,1
+Hailo-8,Hailo-8,mobilenetv2_w1_0,MobileNetV2,N=2 (measured),2,2,708.8608331,1.46304524539
+Hailo-8,Hailo-8,mobilenetv2_w1_0,MobileNetV2,N=3 (measured),3,3,811.6255858,1.67514538664
+Hailo-8,Hailo-8,mobilenetv2_w1_0,MobileNetV2,N=4 (measured),4,4,900.4313742,1.85843508247
+Hailo-8,Hailo-8,mobilenetv2_w1_0,MobileNetV2,N=8 (measured),8,8,1365.999826,2.8193397876
+Hailo-8,Hailo-8,mobilenetv2_w1_0,MobileNetV2,Offline (measured; disconnected),9.55,,2278.63136,
+Hailo-8,Hailo-8,resnet50_w1_0,ResNet-50,N=1 (derived from latency),1,1,237.05297329,1
+Hailo-8,Hailo-8,resnet50_w1_0,ResNet-50,N=2 (measured),2,2,353.7578503,1.49231560098
+Hailo-8,Hailo-8,resnet50_w1_0,ResNet-50,N=3 (measured),3,3,406.7132401,1.71570613292
+Hailo-8,Hailo-8,resnet50_w1_0,ResNet-50,N=4 (measured),4,4,453.61372,1.91355423096
+Hailo-8,Hailo-8,resnet50_w1_0,ResNet-50,N=8 (measured),8,8,632.4199884,2.66784246416
+Hailo-8,Hailo-8,resnet50_w1_0,ResNet-50,Offline (measured; disconnected),9.55,,923.2832946,
+Hailo-8,Hailo-8,resnet101_w1_0,ResNet-101,N=1 (derived from latency),1,1,24.7580242316,1
+Hailo-8,Hailo-8,resnet101_w1_0,ResNet-101,N=2 (measured),2,2,24.93746794,1.00724790099
+Hailo-8,Hailo-8,resnet101_w1_0,ResNet-101,N=3 (measured),3,3,36.89730906,1.49031718827
+Hailo-8,Hailo-8,resnet101_w1_0,ResNet-101,N=4 (measured),4,4,49.03229826,1.98046087205
+Hailo-8,Hailo-8,resnet101_w1_0,ResNet-101,N=8 (measured),8,8,90.13866988,3.64078607552
+Hailo-8,Hailo-8,resnet101_w1_0,ResNet-101,Offline (measured; disconnected),9.55,,321.6487007,
+Qualcomm QCS6490,Qualcomm QCS6490,mobilenetv2_w1_0,MobileNetV2,N=1 (derived from latency),1,1,796.680741862,1
+Qualcomm QCS6490,Qualcomm QCS6490,mobilenetv2_w1_0,MobileNetV2,N=2 (measured),2,2,268.9396957,0.337575243844
+Qualcomm QCS6490,Qualcomm QCS6490,mobilenetv2_w1_0,MobileNetV2,N=3 (measured),3,3,474.1306099,0.595132510411
+Qualcomm QCS6490,Qualcomm QCS6490,mobilenetv2_w1_0,MobileNetV2,N=4 (measured),4,4,526.6564883,0.661063410507
+Qualcomm QCS6490,Qualcomm QCS6490,mobilenetv2_w1_0,MobileNetV2,N=8 (measured),8,8,543.8710878,0.682671312638
+Qualcomm QCS6490,Qualcomm QCS6490,mobilenetv2_w1_0,MobileNetV2,Offline (measured; disconnected),9.55,,814.9153347,
+Qualcomm QCS6490,Qualcomm QCS6490,resnet50_w1_0,ResNet-50,N=1 (derived from latency),1,1,336.407814701,1
+Qualcomm QCS6490,Qualcomm QCS6490,resnet50_w1_0,ResNet-50,N=2 (measured),2,2,262.4466959,0.7801444688
+Qualcomm QCS6490,Qualcomm QCS6490,resnet50_w1_0,ResNet-50,N=3 (measured),3,3,256.7988344,0.763355734255
+Qualcomm QCS6490,Qualcomm QCS6490,resnet50_w1_0,ResNet-50,N=4 (measured),4,4,267.2096767,0.794302822417
+Qualcomm QCS6490,Qualcomm QCS6490,resnet50_w1_0,ResNet-50,N=8 (measured),8,8,256.1500908,0.761427290349
+Qualcomm QCS6490,Qualcomm QCS6490,resnet50_w1_0,ResNet-50,Offline (measured; disconnected),9.55,,329.2726265,
+Qualcomm QCS6490,Qualcomm QCS6490,resnet101_w1_0,ResNet-101,N=1 (derived from latency),1,1,214.947971504,1
+Qualcomm QCS6490,Qualcomm QCS6490,resnet101_w1_0,ResNet-101,N=2 (measured),2,2,175.0629502,0.814443369599
+Qualcomm QCS6490,Qualcomm QCS6490,resnet101_w1_0,ResNet-101,N=3 (measured),3,3,165.3661594,0.769331100187
+Qualcomm QCS6490,Qualcomm QCS6490,resnet101_w1_0,ResNet-101,N=4 (measured),4,4,168.2496011,0.782745703171
+Qualcomm QCS6490,Qualcomm QCS6490,resnet101_w1_0,ResNet-101,N=8 (measured),8,8,173.0064691,0.804876025996
+Qualcomm QCS6490,Qualcomm QCS6490,resnet101_w1_0,ResNet-101,Offline (measured; disconnected),9.55,,220.3448044,
+RTX PRO 6000 Max-Q,RTX PRO 6000 Max-Q,mobilenetv2_w1_0,MobileNetV2,N=1 (derived from latency),1,1,1074.01726373,1
+RTX PRO 6000 Max-Q,RTX PRO 6000 Max-Q,mobilenetv2_w1_0,MobileNetV2,N=2 (measured),2,2,1700.820317,1.58360612481
+RTX PRO 6000 Max-Q,RTX PRO 6000 Max-Q,mobilenetv2_w1_0,MobileNetV2,N=3 (measured),3,3,2259.512731,2.10379554156
+RTX PRO 6000 Max-Q,RTX PRO 6000 Max-Q,mobilenetv2_w1_0,MobileNetV2,N=4 (measured),4,4,2522.733415,2.34887603783
+RTX PRO 6000 Max-Q,RTX PRO 6000 Max-Q,mobilenetv2_w1_0,MobileNetV2,N=8 (measured),8,8,3523.293019,3.28048080601
+RTX PRO 6000 Max-Q,RTX PRO 6000 Max-Q,mobilenetv2_w1_0,MobileNetV2,Offline (measured; disconnected),9.55,,3623.488918,
+RTX PRO 6000 Max-Q,RTX PRO 6000 Max-Q,resnet50_w1_0,ResNet-50,N=1 (derived from latency),1,1,283.334793811,1
+RTX PRO 6000 Max-Q,RTX PRO 6000 Max-Q,resnet50_w1_0,ResNet-50,N=2 (measured),2,2,531.7903404,1.87689740906
+RTX PRO 6000 Max-Q,RTX PRO 6000 Max-Q,resnet50_w1_0,ResNet-50,N=3 (measured),3,3,721.273928,2.54565956513
+RTX PRO 6000 Max-Q,RTX PRO 6000 Max-Q,resnet50_w1_0,ResNet-50,N=4 (measured),4,4,880.1087967,3.10625032973
+RTX PRO 6000 Max-Q,RTX PRO 6000 Max-Q,resnet50_w1_0,ResNet-50,N=8 (measured),8,8,1477.858543,5.21594444199
+RTX PRO 6000 Max-Q,RTX PRO 6000 Max-Q,resnet50_w1_0,ResNet-50,Offline (measured; disconnected),9.55,,2085.586081,
+RTX PRO 6000 Max-Q,RTX PRO 6000 Max-Q,resnet101_w1_0,ResNet-101,N=1 (derived from latency),1,1,152.512213304,1
+RTX PRO 6000 Max-Q,RTX PRO 6000 Max-Q,resnet101_w1_0,ResNet-101,N=2 (measured),2,2,288.2391361,1.88994133555
+RTX PRO 6000 Max-Q,RTX PRO 6000 Max-Q,resnet101_w1_0,ResNet-101,N=3 (measured),3,3,409.7619943,2.68674872276
+RTX PRO 6000 Max-Q,RTX PRO 6000 Max-Q,resnet101_w1_0,ResNet-101,N=4 (measured),4,4,512.6274386,3.36122220964
+RTX PRO 6000 Max-Q,RTX PRO 6000 Max-Q,resnet101_w1_0,ResNet-101,N=8 (measured),8,8,868.2005571,5.69266249758
+RTX PRO 6000 Max-Q,RTX PRO 6000 Max-Q,resnet101_w1_0,ResNet-101,Offline (measured; disconnected),9.55,,1352.117227,

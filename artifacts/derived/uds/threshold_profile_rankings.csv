@@ -1,0 +1,2161 @@
+Profile,tau_acc_pct,theta,A_min,Rank,Device,Score
+Accuracy-first / Variable / Base,2.0,0.8,10.0,1,RTX PRO 6000 Max-Q,0.7466729943
+Accuracy-first / Variable / Base,2.0,0.8,10.0,2,Mobilint-ARIES,0.7274848228
+Accuracy-first / Variable / Base,2.0,0.8,10.0,3,DeepX M1,0.7215673951
+Accuracy-first / Variable / Base,2.0,0.8,10.0,4,Qualcomm QCS6490,0.6411943124
+Accuracy-first / Variable / Base,2.0,0.8,10.0,5,Hailo-8,0.5979156093
+Accuracy-first / Variable / Extended,2.0,0.8,10.0,1,DeepX M1,0.7772539145
+Accuracy-first / Variable / Extended,2.0,0.8,10.0,2,Mobilint-ARIES,0.7049254111
+Accuracy-first / Variable / Extended,2.0,0.8,10.0,3,Hailo-8,0.6609270354
+Accuracy-first / Variable / Extended,2.0,0.8,10.0,4,Qualcomm QCS6490,0.6025249789
+Accuracy-first / Variable / Extended,2.0,0.8,10.0,5,RTX PRO 6000 Max-Q,0.5973383954
+Accuracy-first / Fixed / Base,2.0,0.8,10.0,1,RTX PRO 6000 Max-Q,0.8505866651
+Accuracy-first / Fixed / Base,2.0,0.8,10.0,2,Mobilint-ARIES,0.6998292435
+Accuracy-first / Fixed / Base,2.0,0.8,10.0,3,DeepX M1,0.6354677028
+Accuracy-first / Fixed / Base,2.0,0.8,10.0,4,Hailo-8,0.6244974033
+Accuracy-first / Fixed / Base,2.0,0.8,10.0,5,Qualcomm QCS6490,0.4968319119
+Accuracy-first / Fixed / Extended,2.0,0.8,10.0,1,DeepX M1,0.7083741607
+Accuracy-first / Fixed / Extended,2.0,0.8,10.0,2,Mobilint-ARIES,0.6828009477
+Accuracy-first / Fixed / Extended,2.0,0.8,10.0,3,Hailo-8,0.6821924705
+Accuracy-first / Fixed / Extended,2.0,0.8,10.0,4,RTX PRO 6000 Max-Q,0.6804693321
+Accuracy-first / Fixed / Extended,2.0,0.8,10.0,5,Qualcomm QCS6490,0.4870350585
+Latency-first / Variable / Base,2.0,0.8,10.0,1,Mobilint-ARIES,0.6735132540
+Latency-first / Variable / Base,2.0,0.8,10.0,2,RTX PRO 6000 Max-Q,0.6621432655
+Latency-first / Variable / Base,2.0,0.8,10.0,3,DeepX M1,0.6424324460
+Latency-first / Variable / Base,2.0,0.8,10.0,4,Qualcomm QCS6490,0.5195579259
+Latency-first / Variable / Base,2.0,0.8,10.0,5,Hailo-8,0.5138806905
+Latency-first / Variable / Extended,2.0,0.8,10.0,1,DeepX M1,0.7139459552
+Latency-first / Variable / Extended,2.0,0.8,10.0,2,Mobilint-ARIES,0.6617481562
+Latency-first / Variable / Extended,2.0,0.8,10.0,3,Hailo-8,0.5936991003
+Latency-first / Variable / Extended,2.0,0.8,10.0,4,RTX PRO 6000 Max-Q,0.5297146124
+Latency-first / Variable / Extended,2.0,0.8,10.0,5,Qualcomm QCS6490,0.5052158696
+Latency-first / Fixed / Base,2.0,0.8,10.0,1,RTX PRO 6000 Max-Q,0.7956682304
+Latency-first / Fixed / Base,2.0,0.8,10.0,2,Mobilint-ARIES,0.6802837868
+Latency-first / Fixed / Base,2.0,0.8,10.0,3,DeepX M1,0.5989919438
+Latency-first / Fixed / Base,2.0,0.8,10.0,4,Hailo-8,0.5744825558
+Latency-first / Fixed / Base,2.0,0.8,10.0,5,Qualcomm QCS6490,0.4568301622
+Latency-first / Fixed / Extended,2.0,0.8,10.0,1,DeepX M1,0.6791935535
+Latency-first / Fixed / Extended,2.0,0.8,10.0,2,Mobilint-ARIES,0.6671645824
+Latency-first / Fixed / Extended,2.0,0.8,10.0,3,Hailo-8,0.6421805926
+Latency-first / Fixed / Extended,2.0,0.8,10.0,4,RTX PRO 6000 Max-Q,0.6365345844
+Latency-first / Fixed / Extended,2.0,0.8,10.0,5,Qualcomm QCS6490,0.4550336587
+Throughput-first / Variable / Base,2.0,0.8,10.0,1,Mobilint-ARIES,0.6788899526
+Throughput-first / Variable / Base,2.0,0.8,10.0,2,RTX PRO 6000 Max-Q,0.6709276861
+Throughput-first / Variable / Base,2.0,0.8,10.0,3,DeepX M1,0.6409360475
+Throughput-first / Variable / Base,2.0,0.8,10.0,4,Hailo-8,0.5233584277
+Throughput-first / Variable / Base,2.0,0.8,10.0,5,Qualcomm QCS6490,0.4864511193
+Throughput-first / Variable / Extended,2.0,0.8,10.0,1,DeepX M1,0.7127488365
+Throughput-first / Variable / Extended,2.0,0.8,10.0,2,Mobilint-ARIES,0.6660495150
+Throughput-first / Variable / Extended,2.0,0.8,10.0,3,Hailo-8,0.6012812901
+Throughput-first / Variable / Extended,2.0,0.8,10.0,4,RTX PRO 6000 Max-Q,0.5367421488
+Throughput-first / Variable / Extended,2.0,0.8,10.0,5,Qualcomm QCS6490,0.4787304244
+Throughput-first / Fixed / Base,2.0,0.8,10.0,1,RTX PRO 6000 Max-Q,0.8044526510
+Throughput-first / Fixed / Base,2.0,0.8,10.0,2,Mobilint-ARIES,0.6856604853
+Throughput-first / Fixed / Base,2.0,0.8,10.0,3,DeepX M1,0.5974955454
+Throughput-first / Fixed / Base,2.0,0.8,10.0,4,Hailo-8,0.5839602930
+Throughput-first / Fixed / Base,2.0,0.8,10.0,5,Qualcomm QCS6490,0.4237233556
+Throughput-first / Fixed / Extended,2.0,0.8,10.0,1,DeepX M1,0.6779964348
+Throughput-first / Fixed / Extended,2.0,0.8,10.0,2,Mobilint-ARIES,0.6714659412
+Throughput-first / Fixed / Extended,2.0,0.8,10.0,3,Hailo-8,0.6497627823
+Throughput-first / Fixed / Extended,2.0,0.8,10.0,4,RTX PRO 6000 Max-Q,0.6435621208
+Throughput-first / Fixed / Extended,2.0,0.8,10.0,5,Qualcomm QCS6490,0.4285482135
+Concurrency-first / Variable / Base,2.0,0.8,10.0,1,RTX PRO 6000 Max-Q,0.7031700356
+Concurrency-first / Variable / Base,2.0,0.8,10.0,2,Mobilint-ARIES,0.6697697508
+Concurrency-first / Variable / Base,2.0,0.8,10.0,3,DeepX M1,0.6482671916
+Concurrency-first / Variable / Base,2.0,0.8,10.0,4,Hailo-8,0.5331853377
+Concurrency-first / Variable / Base,2.0,0.8,10.0,5,Qualcomm QCS6490,0.4441401189
+Concurrency-first / Variable / Extended,2.0,0.8,10.0,1,DeepX M1,0.7186137517
+Concurrency-first / Variable / Extended,2.0,0.8,10.0,2,Mobilint-ARIES,0.6587533535
+Concurrency-first / Variable / Extended,2.0,0.8,10.0,3,Hailo-8,0.6091428180
+Concurrency-first / Variable / Extended,2.0,0.8,10.0,4,RTX PRO 6000 Max-Q,0.5625360285
+Concurrency-first / Variable / Extended,2.0,0.8,10.0,5,Qualcomm QCS6490,0.4448816241
+Concurrency-first / Fixed / Base,2.0,0.8,10.0,1,RTX PRO 6000 Max-Q,0.8139563574
+Concurrency-first / Fixed / Base,2.0,0.8,10.0,2,Mobilint-ARIES,0.6902859360
+Concurrency-first / Fixed / Base,2.0,0.8,10.0,3,DeepX M1,0.6066850659
+Concurrency-first / Fixed / Base,2.0,0.8,10.0,4,Hailo-8,0.5858596320
+Concurrency-first / Fixed / Base,2.0,0.8,10.0,5,Qualcomm QCS6490,0.4060629341
+Concurrency-first / Fixed / Extended,2.0,0.8,10.0,1,DeepX M1,0.6853480512
+Concurrency-first / Fixed / Extended,2.0,0.8,10.0,2,Mobilint-ARIES,0.6751663018
+Concurrency-first / Fixed / Extended,2.0,0.8,10.0,3,Hailo-8,0.6512822535
+Concurrency-first / Fixed / Extended,2.0,0.8,10.0,4,RTX PRO 6000 Max-Q,0.6511650860
+Concurrency-first / Fixed / Extended,2.0,0.8,10.0,5,Qualcomm QCS6490,0.4144198763
+Accuracy-first / Variable / Base,2.0,0.8,15.0,1,RTX PRO 6000 Max-Q,0.7466729943
+Accuracy-first / Variable / Base,2.0,0.8,15.0,2,Mobilint-ARIES,0.7274848228
+Accuracy-first / Variable / Base,2.0,0.8,15.0,3,DeepX M1,0.7215673951
+Accuracy-first / Variable / Base,2.0,0.8,15.0,4,Qualcomm QCS6490,0.6411943124
+Accuracy-first / Variable / Base,2.0,0.8,15.0,5,Hailo-8,0.5979156093
+Accuracy-first / Variable / Extended,2.0,0.8,15.0,1,DeepX M1,0.7772539145
+Accuracy-first / Variable / Extended,2.0,0.8,15.0,2,Mobilint-ARIES,0.7049254111
+Accuracy-first / Variable / Extended,2.0,0.8,15.0,3,Hailo-8,0.6609270354
+Accuracy-first / Variable / Extended,2.0,0.8,15.0,4,Qualcomm QCS6490,0.6025249789
+Accuracy-first / Variable / Extended,2.0,0.8,15.0,5,RTX PRO 6000 Max-Q,0.5973383954
+Accuracy-first / Fixed / Base,2.0,0.8,15.0,1,RTX PRO 6000 Max-Q,0.8505866651
+Accuracy-first / Fixed / Base,2.0,0.8,15.0,2,Mobilint-ARIES,0.6998292435
+Accuracy-first / Fixed / Base,2.0,0.8,15.0,3,DeepX M1,0.6354677028
+Accuracy-first / Fixed / Base,2.0,0.8,15.0,4,Hailo-8,0.6244974033
+Accuracy-first / Fixed / Base,2.0,0.8,15.0,5,Qualcomm QCS6490,0.4968319119
+Accuracy-first / Fixed / Extended,2.0,0.8,15.0,1,DeepX M1,0.7083741607
+Accuracy-first / Fixed / Extended,2.0,0.8,15.0,2,Mobilint-ARIES,0.6828009477
+Accuracy-first / Fixed / Extended,2.0,0.8,15.0,3,Hailo-8,0.6821924705
+Accuracy-first / Fixed / Extended,2.0,0.8,15.0,4,RTX PRO 6000 Max-Q,0.6804693321
+Accuracy-first / Fixed / Extended,2.0,0.8,15.0,5,Qualcomm QCS6490,0.4870350585
+Latency-first / Variable / Base,2.0,0.8,15.0,1,Mobilint-ARIES,0.6735132540
+Latency-first / Variable / Base,2.0,0.8,15.0,2,RTX PRO 6000 Max-Q,0.6621432655
+Latency-first / Variable / Base,2.0,0.8,15.0,3,DeepX M1,0.6424324460
+Latency-first / Variable / Base,2.0,0.8,15.0,4,Qualcomm QCS6490,0.5195579259
+Latency-first / Variable / Base,2.0,0.8,15.0,5,Hailo-8,0.5138806905
+Latency-first / Variable / Extended,2.0,0.8,15.0,1,DeepX M1,0.7139459552
+Latency-first / Variable / Extended,2.0,0.8,15.0,2,Mobilint-ARIES,0.6617481562
+Latency-first / Variable / Extended,2.0,0.8,15.0,3,Hailo-8,0.5936991003
+Latency-first / Variable / Extended,2.0,0.8,15.0,4,RTX PRO 6000 Max-Q,0.5297146124
+Latency-first / Variable / Extended,2.0,0.8,15.0,5,Qualcomm QCS6490,0.5052158696
+Latency-first / Fixed / Base,2.0,0.8,15.0,1,RTX PRO 6000 Max-Q,0.7956682304
+Latency-first / Fixed / Base,2.0,0.8,15.0,2,Mobilint-ARIES,0.6802837868
+Latency-first / Fixed / Base,2.0,0.8,15.0,3,DeepX M1,0.5989919438
+Latency-first / Fixed / Base,2.0,0.8,15.0,4,Hailo-8,0.5744825558
+Latency-first / Fixed / Base,2.0,0.8,15.0,5,Qualcomm QCS6490,0.4568301622
+Latency-first / Fixed / Extended,2.0,0.8,15.0,1,DeepX M1,0.6791935535
+Latency-first / Fixed / Extended,2.0,0.8,15.0,2,Mobilint-ARIES,0.6671645824
+Latency-first / Fixed / Extended,2.0,0.8,15.0,3,Hailo-8,0.6421805926
+Latency-first / Fixed / Extended,2.0,0.8,15.0,4,RTX PRO 6000 Max-Q,0.6365345844
+Latency-first / Fixed / Extended,2.0,0.8,15.0,5,Qualcomm QCS6490,0.4550336587
+Throughput-first / Variable / Base,2.0,0.8,15.0,1,Mobilint-ARIES,0.6788899526
+Throughput-first / Variable / Base,2.0,0.8,15.0,2,RTX PRO 6000 Max-Q,0.6709276861
+Throughput-first / Variable / Base,2.0,0.8,15.0,3,DeepX M1,0.6409360475
+Throughput-first / Variable / Base,2.0,0.8,15.0,4,Hailo-8,0.5233584277
+Throughput-first / Variable / Base,2.0,0.8,15.0,5,Qualcomm QCS6490,0.4864511193
+Throughput-first / Variable / Extended,2.0,0.8,15.0,1,DeepX M1,0.7127488365
+Throughput-first / Variable / Extended,2.0,0.8,15.0,2,Mobilint-ARIES,0.6660495150
+Throughput-first / Variable / Extended,2.0,0.8,15.0,3,Hailo-8,0.6012812901
+Throughput-first / Variable / Extended,2.0,0.8,15.0,4,RTX PRO 6000 Max-Q,0.5367421488
+Throughput-first / Variable / Extended,2.0,0.8,15.0,5,Qualcomm QCS6490,0.4787304244
+Throughput-first / Fixed / Base,2.0,0.8,15.0,1,RTX PRO 6000 Max-Q,0.8044526510
+Throughput-first / Fixed / Base,2.0,0.8,15.0,2,Mobilint-ARIES,0.6856604853
+Throughput-first / Fixed / Base,2.0,0.8,15.0,3,DeepX M1,0.5974955454
+Throughput-first / Fixed / Base,2.0,0.8,15.0,4,Hailo-8,0.5839602930
+Throughput-first / Fixed / Base,2.0,0.8,15.0,5,Qualcomm QCS6490,0.4237233556
+Throughput-first / Fixed / Extended,2.0,0.8,15.0,1,DeepX M1,0.6779964348
+Throughput-first / Fixed / Extended,2.0,0.8,15.0,2,Mobilint-ARIES,0.6714659412
+Throughput-first / Fixed / Extended,2.0,0.8,15.0,3,Hailo-8,0.6497627823
+Throughput-first / Fixed / Extended,2.0,0.8,15.0,4,RTX PRO 6000 Max-Q,0.6435621208
+Throughput-first / Fixed / Extended,2.0,0.8,15.0,5,Qualcomm QCS6490,0.4285482135
+Concurrency-first / Variable / Base,2.0,0.8,15.0,1,RTX PRO 6000 Max-Q,0.7031700356
+Concurrency-first / Variable / Base,2.0,0.8,15.0,2,Mobilint-ARIES,0.6697697508
+Concurrency-first / Variable / Base,2.0,0.8,15.0,3,DeepX M1,0.6482671916
+Concurrency-first / Variable / Base,2.0,0.8,15.0,4,Hailo-8,0.5331853377
+Concurrency-first / Variable / Base,2.0,0.8,15.0,5,Qualcomm QCS6490,0.4441401189
+Concurrency-first / Variable / Extended,2.0,0.8,15.0,1,DeepX M1,0.7186137517
+Concurrency-first / Variable / Extended,2.0,0.8,15.0,2,Mobilint-ARIES,0.6587533535
+Concurrency-first / Variable / Extended,2.0,0.8,15.0,3,Hailo-8,0.6091428180
+Concurrency-first / Variable / Extended,2.0,0.8,15.0,4,RTX PRO 6000 Max-Q,0.5625360285
+Concurrency-first / Variable / Extended,2.0,0.8,15.0,5,Qualcomm QCS6490,0.4448816241
+Concurrency-first / Fixed / Base,2.0,0.8,15.0,1,RTX PRO 6000 Max-Q,0.8139563574
+Concurrency-first / Fixed / Base,2.0,0.8,15.0,2,Mobilint-ARIES,0.6902859360
+Concurrency-first / Fixed / Base,2.0,0.8,15.0,3,DeepX M1,0.6066850659
+Concurrency-first / Fixed / Base,2.0,0.8,15.0,4,Hailo-8,0.5858596320
+Concurrency-first / Fixed / Base,2.0,0.8,15.0,5,Qualcomm QCS6490,0.4060629341
+Concurrency-first / Fixed / Extended,2.0,0.8,15.0,1,DeepX M1,0.6853480512
+Concurrency-first / Fixed / Extended,2.0,0.8,15.0,2,Mobilint-ARIES,0.6751663018
+Concurrency-first / Fixed / Extended,2.0,0.8,15.0,3,Hailo-8,0.6512822535
+Concurrency-first / Fixed / Extended,2.0,0.8,15.0,4,RTX PRO 6000 Max-Q,0.6511650860
+Concurrency-first / Fixed / Extended,2.0,0.8,15.0,5,Qualcomm QCS6490,0.4144198763
+Accuracy-first / Variable / Base,2.0,0.8,20.0,1,RTX PRO 6000 Max-Q,0.7466729943
+Accuracy-first / Variable / Base,2.0,0.8,20.0,2,Mobilint-ARIES,0.7274848228
+Accuracy-first / Variable / Base,2.0,0.8,20.0,3,DeepX M1,0.7215673951
+Accuracy-first / Variable / Base,2.0,0.8,20.0,4,Qualcomm QCS6490,0.6411943124
+Accuracy-first / Variable / Base,2.0,0.8,20.0,5,Hailo-8,0.5979156093
+Accuracy-first / Variable / Extended,2.0,0.8,20.0,1,DeepX M1,0.7772539145
+Accuracy-first / Variable / Extended,2.0,0.8,20.0,2,Mobilint-ARIES,0.7049254111
+Accuracy-first / Variable / Extended,2.0,0.8,20.0,3,Hailo-8,0.6609270354
+Accuracy-first / Variable / Extended,2.0,0.8,20.0,4,Qualcomm QCS6490,0.6025249789
+Accuracy-first / Variable / Extended,2.0,0.8,20.0,5,RTX PRO 6000 Max-Q,0.5973383954
+Accuracy-first / Fixed / Base,2.0,0.8,20.0,1,RTX PRO 6000 Max-Q,0.8505866651
+Accuracy-first / Fixed / Base,2.0,0.8,20.0,2,Mobilint-ARIES,0.6998292435
+Accuracy-first / Fixed / Base,2.0,0.8,20.0,3,DeepX M1,0.6354677028
+Accuracy-first / Fixed / Base,2.0,0.8,20.0,4,Hailo-8,0.6244974033
+Accuracy-first / Fixed / Base,2.0,0.8,20.0,5,Qualcomm QCS6490,0.4968319119
+Accuracy-first / Fixed / Extended,2.0,0.8,20.0,1,DeepX M1,0.7083741607
+Accuracy-first / Fixed / Extended,2.0,0.8,20.0,2,Mobilint-ARIES,0.6828009477
+Accuracy-first / Fixed / Extended,2.0,0.8,20.0,3,Hailo-8,0.6821924705
+Accuracy-first / Fixed / Extended,2.0,0.8,20.0,4,RTX PRO 6000 Max-Q,0.6804693321
+Accuracy-first / Fixed / Extended,2.0,0.8,20.0,5,Qualcomm QCS6490,0.4870350585
+Latency-first / Variable / Base,2.0,0.8,20.0,1,Mobilint-ARIES,0.6735132540
+Latency-first / Variable / Base,2.0,0.8,20.0,2,RTX PRO 6000 Max-Q,0.6621432655
+Latency-first / Variable / Base,2.0,0.8,20.0,3,DeepX M1,0.6424324460
+Latency-first / Variable / Base,2.0,0.8,20.0,4,Qualcomm QCS6490,0.5195579259
+Latency-first / Variable / Base,2.0,0.8,20.0,5,Hailo-8,0.5138806905
+Latency-first / Variable / Extended,2.0,0.8,20.0,1,DeepX M1,0.7139459552
+Latency-first / Variable / Extended,2.0,0.8,20.0,2,Mobilint-ARIES,0.6617481562
+Latency-first / Variable / Extended,2.0,0.8,20.0,3,Hailo-8,0.5936991003
+Latency-first / Variable / Extended,2.0,0.8,20.0,4,RTX PRO 6000 Max-Q,0.5297146124
+Latency-first / Variable / Extended,2.0,0.8,20.0,5,Qualcomm QCS6490,0.5052158696
+Latency-first / Fixed / Base,2.0,0.8,20.0,1,RTX PRO 6000 Max-Q,0.7956682304
+Latency-first / Fixed / Base,2.0,0.8,20.0,2,Mobilint-ARIES,0.6802837868
+Latency-first / Fixed / Base,2.0,0.8,20.0,3,DeepX M1,0.5989919438
+Latency-first / Fixed / Base,2.0,0.8,20.0,4,Hailo-8,0.5744825558
+Latency-first / Fixed / Base,2.0,0.8,20.0,5,Qualcomm QCS6490,0.4568301622
+Latency-first / Fixed / Extended,2.0,0.8,20.0,1,DeepX M1,0.6791935535
+Latency-first / Fixed / Extended,2.0,0.8,20.0,2,Mobilint-ARIES,0.6671645824
+Latency-first / Fixed / Extended,2.0,0.8,20.0,3,Hailo-8,0.6421805926
+Latency-first / Fixed / Extended,2.0,0.8,20.0,4,RTX PRO 6000 Max-Q,0.6365345844
+Latency-first / Fixed / Extended,2.0,0.8,20.0,5,Qualcomm QCS6490,0.4550336587
+Throughput-first / Variable / Base,2.0,0.8,20.0,1,Mobilint-ARIES,0.6788899526
+Throughput-first / Variable / Base,2.0,0.8,20.0,2,RTX PRO 6000 Max-Q,0.6709276861
+Throughput-first / Variable / Base,2.0,0.8,20.0,3,DeepX M1,0.6409360475
+Throughput-first / Variable / Base,2.0,0.8,20.0,4,Hailo-8,0.5233584277
+Throughput-first / Variable / Base,2.0,0.8,20.0,5,Qualcomm QCS6490,0.4864511193
+Throughput-first / Variable / Extended,2.0,0.8,20.0,1,DeepX M1,0.7127488365
+Throughput-first / Variable / Extended,2.0,0.8,20.0,2,Mobilint-ARIES,0.6660495150
+Throughput-first / Variable / Extended,2.0,0.8,20.0,3,Hailo-8,0.6012812901
+Throughput-first / Variable / Extended,2.0,0.8,20.0,4,RTX PRO 6000 Max-Q,0.5367421488
+Throughput-first / Variable / Extended,2.0,0.8,20.0,5,Qualcomm QCS6490,0.4787304244
+Throughput-first / Fixed / Base,2.0,0.8,20.0,1,RTX PRO 6000 Max-Q,0.8044526510
+Throughput-first / Fixed / Base,2.0,0.8,20.0,2,Mobilint-ARIES,0.6856604853
+Throughput-first / Fixed / Base,2.0,0.8,20.0,3,DeepX M1,0.5974955454
+Throughput-first / Fixed / Base,2.0,0.8,20.0,4,Hailo-8,0.5839602930
+Throughput-first / Fixed / Base,2.0,0.8,20.0,5,Qualcomm QCS6490,0.4237233556
+Throughput-first / Fixed / Extended,2.0,0.8,20.0,1,DeepX M1,0.6779964348
+Throughput-first / Fixed / Extended,2.0,0.8,20.0,2,Mobilint-ARIES,0.6714659412
+Throughput-first / Fixed / Extended,2.0,0.8,20.0,3,Hailo-8,0.6497627823
+Throughput-first / Fixed / Extended,2.0,0.8,20.0,4,RTX PRO 6000 Max-Q,0.6435621208
+Throughput-first / Fixed / Extended,2.0,0.8,20.0,5,Qualcomm QCS6490,0.4285482135
+Concurrency-first / Variable / Base,2.0,0.8,20.0,1,RTX PRO 6000 Max-Q,0.7031700356
+Concurrency-first / Variable / Base,2.0,0.8,20.0,2,Mobilint-ARIES,0.6697697508
+Concurrency-first / Variable / Base,2.0,0.8,20.0,3,DeepX M1,0.6482671916
+Concurrency-first / Variable / Base,2.0,0.8,20.0,4,Hailo-8,0.5331853377
+Concurrency-first / Variable / Base,2.0,0.8,20.0,5,Qualcomm QCS6490,0.4441401189
+Concurrency-first / Variable / Extended,2.0,0.8,20.0,1,DeepX M1,0.7186137517
+Concurrency-first / Variable / Extended,2.0,0.8,20.0,2,Mobilint-ARIES,0.6587533535
+Concurrency-first / Variable / Extended,2.0,0.8,20.0,3,Hailo-8,0.6091428180
+Concurrency-first / Variable / Extended,2.0,0.8,20.0,4,RTX PRO 6000 Max-Q,0.5625360285
+Concurrency-first / Variable / Extended,2.0,0.8,20.0,5,Qualcomm QCS6490,0.4448816241
+Concurrency-first / Fixed / Base,2.0,0.8,20.0,1,RTX PRO 6000 Max-Q,0.8139563574
+Concurrency-first / Fixed / Base,2.0,0.8,20.0,2,Mobilint-ARIES,0.6902859360
+Concurrency-first / Fixed / Base,2.0,0.8,20.0,3,DeepX M1,0.6066850659
+Concurrency-first / Fixed / Base,2.0,0.8,20.0,4,Hailo-8,0.5858596320
+Concurrency-first / Fixed / Base,2.0,0.8,20.0,5,Qualcomm QCS6490,0.4060629341
+Concurrency-first / Fixed / Extended,2.0,0.8,20.0,1,DeepX M1,0.6853480512
+Concurrency-first / Fixed / Extended,2.0,0.8,20.0,2,Mobilint-ARIES,0.6751663018
+Concurrency-first / Fixed / Extended,2.0,0.8,20.0,3,Hailo-8,0.6512822535
+Concurrency-first / Fixed / Extended,2.0,0.8,20.0,4,RTX PRO 6000 Max-Q,0.6511650860
+Concurrency-first / Fixed / Extended,2.0,0.8,20.0,5,Qualcomm QCS6490,0.4144198763
+Accuracy-first / Variable / Base,2.0,1.0,10.0,1,RTX PRO 6000 Max-Q,0.7445748288
+Accuracy-first / Variable / Base,2.0,1.0,10.0,2,Mobilint-ARIES,0.7252111646
+Accuracy-first / Variable / Base,2.0,1.0,10.0,3,DeepX M1,0.7187252986
+Accuracy-first / Variable / Base,2.0,1.0,10.0,4,Qualcomm QCS6490,0.6414597197
+Accuracy-first / Variable / Base,2.0,1.0,10.0,5,Hailo-8,0.5925002491
+Accuracy-first / Variable / Extended,2.0,1.0,10.0,1,DeepX M1,0.7749802373
+Accuracy-first / Variable / Extended,2.0,1.0,10.0,2,Mobilint-ARIES,0.7031064846
+Accuracy-first / Variable / Extended,2.0,1.0,10.0,3,Hailo-8,0.6558526991
+Accuracy-first / Variable / Extended,2.0,1.0,10.0,4,Qualcomm QCS6490,0.6104033470
+Accuracy-first / Variable / Extended,2.0,1.0,10.0,5,RTX PRO 6000 Max-Q,0.5956598630
+Accuracy-first / Fixed / Base,2.0,1.0,10.0,1,RTX PRO 6000 Max-Q,0.8474394168
+Accuracy-first / Fixed / Base,2.0,1.0,10.0,2,Mobilint-ARIES,0.6964187563
+Accuracy-first / Fixed / Base,2.0,1.0,10.0,3,DeepX M1,0.6312045581
+Accuracy-first / Fixed / Base,2.0,1.0,10.0,4,Hailo-8,0.6186029692
+Accuracy-first / Fixed / Base,2.0,1.0,10.0,5,Qualcomm QCS6490,0.4989211210
+Accuracy-first / Fixed / Extended,2.0,1.0,10.0,1,DeepX M1,0.7049636449
+Accuracy-first / Fixed / Extended,2.0,1.0,10.0,2,Mobilint-ARIES,0.6800725580
+Accuracy-first / Fixed / Extended,2.0,1.0,10.0,3,RTX PRO 6000 Max-Q,0.6779515335
+Accuracy-first / Fixed / Extended,2.0,1.0,10.0,4,Hailo-8,0.6767348752
+Accuracy-first / Fixed / Extended,2.0,1.0,10.0,5,Qualcomm QCS6490,0.4963724681
+Latency-first / Variable / Base,2.0,1.0,10.0,1,Mobilint-ARIES,0.6666922796
+Latency-first / Variable / Base,2.0,1.0,10.0,2,RTX PRO 6000 Max-Q,0.6558487690
+Latency-first / Variable / Base,2.0,1.0,10.0,3,DeepX M1,0.6339061564
+Latency-first / Variable / Base,2.0,1.0,10.0,4,Qualcomm QCS6490,0.5208451275
+Latency-first / Variable / Base,2.0,1.0,10.0,5,Hailo-8,0.5063372475
+Latency-first / Variable / Extended,2.0,1.0,10.0,1,DeepX M1,0.7071249236
+Latency-first / Variable / Extended,2.0,1.0,10.0,2,Mobilint-ARIES,0.6562913766
+Latency-first / Variable / Extended,2.0,1.0,10.0,3,Hailo-8,0.5869222979
+Latency-first / Variable / Extended,2.0,1.0,10.0,4,RTX PRO 6000 Max-Q,0.5246790152
+Latency-first / Variable / Extended,2.0,1.0,10.0,5,Qualcomm QCS6490,0.5139116733
+Latency-first / Fixed / Base,2.0,1.0,10.0,1,RTX PRO 6000 Max-Q,0.7893737340
+Latency-first / Fixed / Base,2.0,1.0,10.0,2,Mobilint-ARIES,0.6734628123
+Latency-first / Fixed / Base,2.0,1.0,10.0,3,DeepX M1,0.5904656543
+Latency-first / Fixed / Base,2.0,1.0,10.0,4,Hailo-8,0.5653690786
+Latency-first / Fixed / Base,2.0,1.0,10.0,5,Qualcomm QCS6490,0.4550083194
+Latency-first / Fixed / Extended,2.0,1.0,10.0,1,DeepX M1,0.6723725219
+Latency-first / Fixed / Extended,2.0,1.0,10.0,2,Mobilint-ARIES,0.6617078028
+Latency-first / Fixed / Extended,2.0,1.0,10.0,3,Hailo-8,0.6341477627
+Latency-first / Fixed / Extended,2.0,1.0,10.0,4,RTX PRO 6000 Max-Q,0.6314989872
+Latency-first / Fixed / Extended,2.0,1.0,10.0,5,Qualcomm QCS6490,0.4612422268
+Throughput-first / Variable / Base,2.0,1.0,10.0,1,Mobilint-ARIES,0.6754794653
+Throughput-first / Variable / Base,2.0,1.0,10.0,2,RTX PRO 6000 Max-Q,0.6677804378
+Throughput-first / Variable / Base,2.0,1.0,10.0,3,DeepX M1,0.6366729028
+Throughput-first / Variable / Base,2.0,1.0,10.0,4,Hailo-8,0.5202736750
+Throughput-first / Variable / Base,2.0,1.0,10.0,5,Qualcomm QCS6490,0.4901820478
+Throughput-first / Variable / Extended,2.0,1.0,10.0,1,DeepX M1,0.7093383207
+Throughput-first / Variable / Extended,2.0,1.0,10.0,2,Mobilint-ARIES,0.6633211252
+Throughput-first / Variable / Extended,2.0,1.0,10.0,3,Hailo-8,0.5980714398
+Throughput-first / Variable / Extended,2.0,1.0,10.0,4,RTX PRO 6000 Max-Q,0.5342243503
+Throughput-first / Variable / Extended,2.0,1.0,10.0,5,Qualcomm QCS6490,0.4893812096
+Throughput-first / Fixed / Base,2.0,1.0,10.0,1,RTX PRO 6000 Max-Q,0.8013054028
+Throughput-first / Fixed / Base,2.0,1.0,10.0,2,Mobilint-ARIES,0.6822499981
+Throughput-first / Fixed / Base,2.0,1.0,10.0,3,DeepX M1,0.5932324006
+Throughput-first / Fixed / Base,2.0,1.0,10.0,4,Hailo-8,0.5793055060
+Throughput-first / Fixed / Base,2.0,1.0,10.0,5,Qualcomm QCS6490,0.4243452397
+Throughput-first / Fixed / Extended,2.0,1.0,10.0,1,DeepX M1,0.6745859189
+Throughput-first / Fixed / Extended,2.0,1.0,10.0,2,Mobilint-ARIES,0.6687375514
+Throughput-first / Fixed / Extended,2.0,1.0,10.0,3,Hailo-8,0.6452969046
+Throughput-first / Fixed / Extended,2.0,1.0,10.0,4,RTX PRO 6000 Max-Q,0.6410443222
+Throughput-first / Fixed / Extended,2.0,1.0,10.0,5,Qualcomm QCS6490,0.4367117631
+Concurrency-first / Variable / Base,2.0,1.0,10.0,1,RTX PRO 6000 Max-Q,0.7010718702
+Concurrency-first / Variable / Base,2.0,1.0,10.0,2,Mobilint-ARIES,0.6674960926
+Concurrency-first / Variable / Base,2.0,1.0,10.0,3,DeepX M1,0.6454250950
+Concurrency-first / Variable / Base,2.0,1.0,10.0,4,Hailo-8,0.5305796588
+Concurrency-first / Variable / Base,2.0,1.0,10.0,5,Qualcomm QCS6490,0.4460472456
+Concurrency-first / Variable / Extended,2.0,1.0,10.0,1,DeepX M1,0.7163400745
+Concurrency-first / Variable / Extended,2.0,1.0,10.0,2,Mobilint-ARIES,0.6569344270
+Concurrency-first / Variable / Extended,2.0,1.0,10.0,3,Hailo-8,0.6063162268
+Concurrency-first / Variable / Extended,2.0,1.0,10.0,4,RTX PRO 6000 Max-Q,0.5608574961
+Concurrency-first / Variable / Extended,2.0,1.0,10.0,5,Qualcomm QCS6490,0.4540733678
+Concurrency-first / Fixed / Base,2.0,1.0,10.0,1,RTX PRO 6000 Max-Q,0.8118581920
+Concurrency-first / Fixed / Base,2.0,1.0,10.0,2,Mobilint-ARIES,0.6880122779
+Concurrency-first / Fixed / Base,2.0,1.0,10.0,3,DeepX M1,0.6038429694
+Concurrency-first / Fixed / Base,2.0,1.0,10.0,4,Hailo-8,0.5813508659
+Concurrency-first / Fixed / Base,2.0,1.0,10.0,5,Qualcomm QCS6490,0.4021331021
+Concurrency-first / Fixed / Extended,2.0,1.0,10.0,1,DeepX M1,0.6830743740
+Concurrency-first / Fixed / Extended,2.0,1.0,10.0,2,Mobilint-ARIES,0.6733473753
+Concurrency-first / Fixed / Extended,2.0,1.0,10.0,3,RTX PRO 6000 Max-Q,0.6494865536
+Concurrency-first / Fixed / Extended,2.0,1.0,10.0,4,Hailo-8,0.6469331925
+Concurrency-first / Fixed / Extended,2.0,1.0,10.0,5,Qualcomm QCS6490,0.4189420530
+Accuracy-first / Variable / Base,2.0,1.0,15.0,1,RTX PRO 6000 Max-Q,0.7445748288
+Accuracy-first / Variable / Base,2.0,1.0,15.0,2,Mobilint-ARIES,0.7252111646
+Accuracy-first / Variable / Base,2.0,1.0,15.0,3,DeepX M1,0.7187252986
+Accuracy-first / Variable / Base,2.0,1.0,15.0,4,Qualcomm QCS6490,0.6414597197
+Accuracy-first / Variable / Base,2.0,1.0,15.0,5,Hailo-8,0.5925002491
+Accuracy-first / Variable / Extended,2.0,1.0,15.0,1,DeepX M1,0.7749802373
+Accuracy-first / Variable / Extended,2.0,1.0,15.0,2,Mobilint-ARIES,0.7031064846
+Accuracy-first / Variable / Extended,2.0,1.0,15.0,3,Hailo-8,0.6558526991
+Accuracy-first / Variable / Extended,2.0,1.0,15.0,4,Qualcomm QCS6490,0.6104033470
+Accuracy-first / Variable / Extended,2.0,1.0,15.0,5,RTX PRO 6000 Max-Q,0.5956598630
+Accuracy-first / Fixed / Base,2.0,1.0,15.0,1,RTX PRO 6000 Max-Q,0.8474394168
+Accuracy-first / Fixed / Base,2.0,1.0,15.0,2,Mobilint-ARIES,0.6964187563
+Accuracy-first / Fixed / Base,2.0,1.0,15.0,3,DeepX M1,0.6312045581
+Accuracy-first / Fixed / Base,2.0,1.0,15.0,4,Hailo-8,0.6186029692
+Accuracy-first / Fixed / Base,2.0,1.0,15.0,5,Qualcomm QCS6490,0.4989211210
+Accuracy-first / Fixed / Extended,2.0,1.0,15.0,1,DeepX M1,0.7049636449
+Accuracy-first / Fixed / Extended,2.0,1.0,15.0,2,Mobilint-ARIES,0.6800725580
+Accuracy-first / Fixed / Extended,2.0,1.0,15.0,3,RTX PRO 6000 Max-Q,0.6779515335
+Accuracy-first / Fixed / Extended,2.0,1.0,15.0,4,Hailo-8,0.6767348752
+Accuracy-first / Fixed / Extended,2.0,1.0,15.0,5,Qualcomm QCS6490,0.4963724681
+Latency-first / Variable / Base,2.0,1.0,15.0,1,Mobilint-ARIES,0.6666922796
+Latency-first / Variable / Base,2.0,1.0,15.0,2,RTX PRO 6000 Max-Q,0.6558487690
+Latency-first / Variable / Base,2.0,1.0,15.0,3,DeepX M1,0.6339061564
+Latency-first / Variable / Base,2.0,1.0,15.0,4,Qualcomm QCS6490,0.5208451275
+Latency-first / Variable / Base,2.0,1.0,15.0,5,Hailo-8,0.5063372475
+Latency-first / Variable / Extended,2.0,1.0,15.0,1,DeepX M1,0.7071249236
+Latency-first / Variable / Extended,2.0,1.0,15.0,2,Mobilint-ARIES,0.6562913766
+Latency-first / Variable / Extended,2.0,1.0,15.0,3,Hailo-8,0.5869222979
+Latency-first / Variable / Extended,2.0,1.0,15.0,4,RTX PRO 6000 Max-Q,0.5246790152
+Latency-first / Variable / Extended,2.0,1.0,15.0,5,Qualcomm QCS6490,0.5139116733
+Latency-first / Fixed / Base,2.0,1.0,15.0,1,RTX PRO 6000 Max-Q,0.7893737340
+Latency-first / Fixed / Base,2.0,1.0,15.0,2,Mobilint-ARIES,0.6734628123
+Latency-first / Fixed / Base,2.0,1.0,15.0,3,DeepX M1,0.5904656543
+Latency-first / Fixed / Base,2.0,1.0,15.0,4,Hailo-8,0.5653690786
+Latency-first / Fixed / Base,2.0,1.0,15.0,5,Qualcomm QCS6490,0.4550083194
+Latency-first / Fixed / Extended,2.0,1.0,15.0,1,DeepX M1,0.6723725219
+Latency-first / Fixed / Extended,2.0,1.0,15.0,2,Mobilint-ARIES,0.6617078028
+Latency-first / Fixed / Extended,2.0,1.0,15.0,3,Hailo-8,0.6341477627
+Latency-first / Fixed / Extended,2.0,1.0,15.0,4,RTX PRO 6000 Max-Q,0.6314989872
+Latency-first / Fixed / Extended,2.0,1.0,15.0,5,Qualcomm QCS6490,0.4612422268
+Throughput-first / Variable / Base,2.0,1.0,15.0,1,Mobilint-ARIES,0.6754794653
+Throughput-first / Variable / Base,2.0,1.0,15.0,2,RTX PRO 6000 Max-Q,0.6677804378
+Throughput-first / Variable / Base,2.0,1.0,15.0,3,DeepX M1,0.6366729028
+Throughput-first / Variable / Base,2.0,1.0,15.0,4,Hailo-8,0.5202736750
+Throughput-first / Variable / Base,2.0,1.0,15.0,5,Qualcomm QCS6490,0.4901820478
+Throughput-first / Variable / Extended,2.0,1.0,15.0,1,DeepX M1,0.7093383207
+Throughput-first / Variable / Extended,2.0,1.0,15.0,2,Mobilint-ARIES,0.6633211252
+Throughput-first / Variable / Extended,2.0,1.0,15.0,3,Hailo-8,0.5980714398
+Throughput-first / Variable / Extended,2.0,1.0,15.0,4,RTX PRO 6000 Max-Q,0.5342243503
+Throughput-first / Variable / Extended,2.0,1.0,15.0,5,Qualcomm QCS6490,0.4893812096
+Throughput-first / Fixed / Base,2.0,1.0,15.0,1,RTX PRO 6000 Max-Q,0.8013054028
+Throughput-first / Fixed / Base,2.0,1.0,15.0,2,Mobilint-ARIES,0.6822499981
+Throughput-first / Fixed / Base,2.0,1.0,15.0,3,DeepX M1,0.5932324006
+Throughput-first / Fixed / Base,2.0,1.0,15.0,4,Hailo-8,0.5793055060
+Throughput-first / Fixed / Base,2.0,1.0,15.0,5,Qualcomm QCS6490,0.4243452397
+Throughput-first / Fixed / Extended,2.0,1.0,15.0,1,DeepX M1,0.6745859189
+Throughput-first / Fixed / Extended,2.0,1.0,15.0,2,Mobilint-ARIES,0.6687375514
+Throughput-first / Fixed / Extended,2.0,1.0,15.0,3,Hailo-8,0.6452969046
+Throughput-first / Fixed / Extended,2.0,1.0,15.0,4,RTX PRO 6000 Max-Q,0.6410443222
+Throughput-first / Fixed / Extended,2.0,1.0,15.0,5,Qualcomm QCS6490,0.4367117631
+Concurrency-first / Variable / Base,2.0,1.0,15.0,1,RTX PRO 6000 Max-Q,0.7010718702
+Concurrency-first / Variable / Base,2.0,1.0,15.0,2,Mobilint-ARIES,0.6674960926
+Concurrency-first / Variable / Base,2.0,1.0,15.0,3,DeepX M1,0.6454250950
+Concurrency-first / Variable / Base,2.0,1.0,15.0,4,Hailo-8,0.5305796588
+Concurrency-first / Variable / Base,2.0,1.0,15.0,5,Qualcomm QCS6490,0.4460472456
+Concurrency-first / Variable / Extended,2.0,1.0,15.0,1,DeepX M1,0.7163400745
+Concurrency-first / Variable / Extended,2.0,1.0,15.0,2,Mobilint-ARIES,0.6569344270
+Concurrency-first / Variable / Extended,2.0,1.0,15.0,3,Hailo-8,0.6063162268
+Concurrency-first / Variable / Extended,2.0,1.0,15.0,4,RTX PRO 6000 Max-Q,0.5608574961
+Concurrency-first / Variable / Extended,2.0,1.0,15.0,5,Qualcomm QCS6490,0.4540733678
+Concurrency-first / Fixed / Base,2.0,1.0,15.0,1,RTX PRO 6000 Max-Q,0.8118581920
+Concurrency-first / Fixed / Base,2.0,1.0,15.0,2,Mobilint-ARIES,0.6880122779
+Concurrency-first / Fixed / Base,2.0,1.0,15.0,3,DeepX M1,0.6038429694
+Concurrency-first / Fixed / Base,2.0,1.0,15.0,4,Hailo-8,0.5813508659
+Concurrency-first / Fixed / Base,2.0,1.0,15.0,5,Qualcomm QCS6490,0.4021331021
+Concurrency-first / Fixed / Extended,2.0,1.0,15.0,1,DeepX M1,0.6830743740
+Concurrency-first / Fixed / Extended,2.0,1.0,15.0,2,Mobilint-ARIES,0.6733473753
+Concurrency-first / Fixed / Extended,2.0,1.0,15.0,3,RTX PRO 6000 Max-Q,0.6494865536
+Concurrency-first / Fixed / Extended,2.0,1.0,15.0,4,Hailo-8,0.6469331925
+Concurrency-first / Fixed / Extended,2.0,1.0,15.0,5,Qualcomm QCS6490,0.4189420530
+Accuracy-first / Variable / Base,2.0,1.0,20.0,1,RTX PRO 6000 Max-Q,0.7445748288
+Accuracy-first / Variable / Base,2.0,1.0,20.0,2,Mobilint-ARIES,0.7252111646
+Accuracy-first / Variable / Base,2.0,1.0,20.0,3,DeepX M1,0.7187252986
+Accuracy-first / Variable / Base,2.0,1.0,20.0,4,Qualcomm QCS6490,0.6414597197
+Accuracy-first / Variable / Base,2.0,1.0,20.0,5,Hailo-8,0.5925002491
+Accuracy-first / Variable / Extended,2.0,1.0,20.0,1,DeepX M1,0.7749802373
+Accuracy-first / Variable / Extended,2.0,1.0,20.0,2,Mobilint-ARIES,0.7031064846
+Accuracy-first / Variable / Extended,2.0,1.0,20.0,3,Hailo-8,0.6558526991
+Accuracy-first / Variable / Extended,2.0,1.0,20.0,4,Qualcomm QCS6490,0.6104033470
+Accuracy-first / Variable / Extended,2.0,1.0,20.0,5,RTX PRO 6000 Max-Q,0.5956598630
+Accuracy-first / Fixed / Base,2.0,1.0,20.0,1,RTX PRO 6000 Max-Q,0.8474394168
+Accuracy-first / Fixed / Base,2.0,1.0,20.0,2,Mobilint-ARIES,0.6964187563
+Accuracy-first / Fixed / Base,2.0,1.0,20.0,3,DeepX M1,0.6312045581
+Accuracy-first / Fixed / Base,2.0,1.0,20.0,4,Hailo-8,0.6186029692
+Accuracy-first / Fixed / Base,2.0,1.0,20.0,5,Qualcomm QCS6490,0.4989211210
+Accuracy-first / Fixed / Extended,2.0,1.0,20.0,1,DeepX M1,0.7049636449
+Accuracy-first / Fixed / Extended,2.0,1.0,20.0,2,Mobilint-ARIES,0.6800725580
+Accuracy-first / Fixed / Extended,2.0,1.0,20.0,3,RTX PRO 6000 Max-Q,0.6779515335
+Accuracy-first / Fixed / Extended,2.0,1.0,20.0,4,Hailo-8,0.6767348752
+Accuracy-first / Fixed / Extended,2.0,1.0,20.0,5,Qualcomm QCS6490,0.4963724681
+Latency-first / Variable / Base,2.0,1.0,20.0,1,Mobilint-ARIES,0.6666922796
+Latency-first / Variable / Base,2.0,1.0,20.0,2,RTX PRO 6000 Max-Q,0.6558487690
+Latency-first / Variable / Base,2.0,1.0,20.0,3,DeepX M1,0.6339061564
+Latency-first / Variable / Base,2.0,1.0,20.0,4,Qualcomm QCS6490,0.5208451275
+Latency-first / Variable / Base,2.0,1.0,20.0,5,Hailo-8,0.5063372475
+Latency-first / Variable / Extended,2.0,1.0,20.0,1,DeepX M1,0.7071249236
+Latency-first / Variable / Extended,2.0,1.0,20.0,2,Mobilint-ARIES,0.6562913766
+Latency-first / Variable / Extended,2.0,1.0,20.0,3,Hailo-8,0.5869222979
+Latency-first / Variable / Extended,2.0,1.0,20.0,4,RTX PRO 6000 Max-Q,0.5246790152
+Latency-first / Variable / Extended,2.0,1.0,20.0,5,Qualcomm QCS6490,0.5139116733
+Latency-first / Fixed / Base,2.0,1.0,20.0,1,RTX PRO 6000 Max-Q,0.7893737340
+Latency-first / Fixed / Base,2.0,1.0,20.0,2,Mobilint-ARIES,0.6734628123
+Latency-first / Fixed / Base,2.0,1.0,20.0,3,DeepX M1,0.5904656543
+Latency-first / Fixed / Base,2.0,1.0,20.0,4,Hailo-8,0.5653690786
+Latency-first / Fixed / Base,2.0,1.0,20.0,5,Qualcomm QCS6490,0.4550083194
+Latency-first / Fixed / Extended,2.0,1.0,20.0,1,DeepX M1,0.6723725219
+Latency-first / Fixed / Extended,2.0,1.0,20.0,2,Mobilint-ARIES,0.6617078028
+Latency-first / Fixed / Extended,2.0,1.0,20.0,3,Hailo-8,0.6341477627
+Latency-first / Fixed / Extended,2.0,1.0,20.0,4,RTX PRO 6000 Max-Q,0.6314989872
+Latency-first / Fixed / Extended,2.0,1.0,20.0,5,Qualcomm QCS6490,0.4612422268
+Throughput-first / Variable / Base,2.0,1.0,20.0,1,Mobilint-ARIES,0.6754794653
+Throughput-first / Variable / Base,2.0,1.0,20.0,2,RTX PRO 6000 Max-Q,0.6677804378
+Throughput-first / Variable / Base,2.0,1.0,20.0,3,DeepX M1,0.6366729028
+Throughput-first / Variable / Base,2.0,1.0,20.0,4,Hailo-8,0.5202736750
+Throughput-first / Variable / Base,2.0,1.0,20.0,5,Qualcomm QCS6490,0.4901820478
+Throughput-first / Variable / Extended,2.0,1.0,20.0,1,DeepX M1,0.7093383207
+Throughput-first / Variable / Extended,2.0,1.0,20.0,2,Mobilint-ARIES,0.6633211252
+Throughput-first / Variable / Extended,2.0,1.0,20.0,3,Hailo-8,0.5980714398
+Throughput-first / Variable / Extended,2.0,1.0,20.0,4,RTX PRO 6000 Max-Q,0.5342243503
+Throughput-first / Variable / Extended,2.0,1.0,20.0,5,Qualcomm QCS6490,0.4893812096
+Throughput-first / Fixed / Base,2.0,1.0,20.0,1,RTX PRO 6000 Max-Q,0.8013054028
+Throughput-first / Fixed / Base,2.0,1.0,20.0,2,Mobilint-ARIES,0.6822499981
+Throughput-first / Fixed / Base,2.0,1.0,20.0,3,DeepX M1,0.5932324006
+Throughput-first / Fixed / Base,2.0,1.0,20.0,4,Hailo-8,0.5793055060
+Throughput-first / Fixed / Base,2.0,1.0,20.0,5,Qualcomm QCS6490,0.4243452397
+Throughput-first / Fixed / Extended,2.0,1.0,20.0,1,DeepX M1,0.6745859189
+Throughput-first / Fixed / Extended,2.0,1.0,20.0,2,Mobilint-ARIES,0.6687375514
+Throughput-first / Fixed / Extended,2.0,1.0,20.0,3,Hailo-8,0.6452969046
+Throughput-first / Fixed / Extended,2.0,1.0,20.0,4,RTX PRO 6000 Max-Q,0.6410443222
+Throughput-first / Fixed / Extended,2.0,1.0,20.0,5,Qualcomm QCS6490,0.4367117631
+Concurrency-first / Variable / Base,2.0,1.0,20.0,1,RTX PRO 6000 Max-Q,0.7010718702
+Concurrency-first / Variable / Base,2.0,1.0,20.0,2,Mobilint-ARIES,0.6674960926
+Concurrency-first / Variable / Base,2.0,1.0,20.0,3,DeepX M1,0.6454250950
+Concurrency-first / Variable / Base,2.0,1.0,20.0,4,Hailo-8,0.5305796588
+Concurrency-first / Variable / Base,2.0,1.0,20.0,5,Qualcomm QCS6490,0.4460472456
+Concurrency-first / Variable / Extended,2.0,1.0,20.0,1,DeepX M1,0.7163400745
+Concurrency-first / Variable / Extended,2.0,1.0,20.0,2,Mobilint-ARIES,0.6569344270
+Concurrency-first / Variable / Extended,2.0,1.0,20.0,3,Hailo-8,0.6063162268
+Concurrency-first / Variable / Extended,2.0,1.0,20.0,4,RTX PRO 6000 Max-Q,0.5608574961
+Concurrency-first / Variable / Extended,2.0,1.0,20.0,5,Qualcomm QCS6490,0.4540733678
+Concurrency-first / Fixed / Base,2.0,1.0,20.0,1,RTX PRO 6000 Max-Q,0.8118581920
+Concurrency-first / Fixed / Base,2.0,1.0,20.0,2,Mobilint-ARIES,0.6880122779
+Concurrency-first / Fixed / Base,2.0,1.0,20.0,3,DeepX M1,0.6038429694
+Concurrency-first / Fixed / Base,2.0,1.0,20.0,4,Hailo-8,0.5813508659
+Concurrency-first / Fixed / Base,2.0,1.0,20.0,5,Qualcomm QCS6490,0.4021331021
+Concurrency-first / Fixed / Extended,2.0,1.0,20.0,1,DeepX M1,0.6830743740
+Concurrency-first / Fixed / Extended,2.0,1.0,20.0,2,Mobilint-ARIES,0.6733473753
+Concurrency-first / Fixed / Extended,2.0,1.0,20.0,3,RTX PRO 6000 Max-Q,0.6494865536
+Concurrency-first / Fixed / Extended,2.0,1.0,20.0,4,Hailo-8,0.6469331925
+Concurrency-first / Fixed / Extended,2.0,1.0,20.0,5,Qualcomm QCS6490,0.4189420530
+Accuracy-first / Variable / Base,2.0,1.2,10.0,1,RTX PRO 6000 Max-Q,0.7426732181
+Accuracy-first / Variable / Base,2.0,1.2,10.0,2,Mobilint-ARIES,0.7231505013
+Accuracy-first / Variable / Base,2.0,1.2,10.0,3,DeepX M1,0.7161494479
+Accuracy-first / Variable / Base,2.0,1.2,10.0,4,Qualcomm QCS6490,0.6388187923
+Accuracy-first / Variable / Base,2.0,1.2,10.0,5,Hailo-8,0.5867728528
+Accuracy-first / Variable / Extended,2.0,1.2,10.0,1,DeepX M1,0.7729195567
+Accuracy-first / Variable / Extended,2.0,1.2,10.0,2,Mobilint-ARIES,0.7014579540
+Accuracy-first / Variable / Extended,2.0,1.2,10.0,3,Hailo-8,0.6511891545
+Accuracy-first / Variable / Extended,2.0,1.2,10.0,4,Qualcomm QCS6490,0.6082906052
+Accuracy-first / Variable / Extended,2.0,1.2,10.0,5,RTX PRO 6000 Max-Q,0.5941385745
+Accuracy-first / Fixed / Base,2.0,1.2,10.0,1,RTX PRO 6000 Max-Q,0.8445870008
+Accuracy-first / Fixed / Base,2.0,1.2,10.0,2,Mobilint-ARIES,0.6933277613
+Accuracy-first / Fixed / Base,2.0,1.2,10.0,3,DeepX M1,0.6273407820
+Accuracy-first / Fixed / Base,2.0,1.2,10.0,4,Hailo-8,0.6124279725
+Accuracy-first / Fixed / Base,2.0,1.2,10.0,5,Qualcomm QCS6490,0.4949597300
+Accuracy-first / Fixed / Extended,2.0,1.2,10.0,1,DeepX M1,0.7018726240
+Accuracy-first / Fixed / Extended,2.0,1.2,10.0,2,Mobilint-ARIES,0.6775997620
+Accuracy-first / Fixed / Extended,2.0,1.2,10.0,3,RTX PRO 6000 Max-Q,0.6756696006
+Accuracy-first / Fixed / Extended,2.0,1.2,10.0,4,Hailo-8,0.6717132503
+Accuracy-first / Fixed / Extended,2.0,1.2,10.0,5,Qualcomm QCS6490,0.4932033553
+Latency-first / Variable / Base,2.0,1.2,10.0,1,Mobilint-ARIES,0.6605102897
+Latency-first / Variable / Base,2.0,1.2,10.0,2,RTX PRO 6000 Max-Q,0.6501439370
+Latency-first / Variable / Base,2.0,1.2,10.0,3,DeepX M1,0.6261786042
+Latency-first / Variable / Base,2.0,1.2,10.0,4,Qualcomm QCS6490,0.5129223454
+Latency-first / Variable / Base,2.0,1.2,10.0,5,Hailo-8,0.4993932273
+Latency-first / Variable / Extended,2.0,1.2,10.0,1,DeepX M1,0.7009428818
+Latency-first / Variable / Extended,2.0,1.2,10.0,2,Mobilint-ARIES,0.6513457847
+Latency-first / Variable / Extended,2.0,1.2,10.0,3,Hailo-8,0.5812854541
+Latency-first / Variable / Extended,2.0,1.2,10.0,4,RTX PRO 6000 Max-Q,0.5201151496
+Latency-first / Variable / Extended,2.0,1.2,10.0,5,Qualcomm QCS6490,0.5075734476
+Latency-first / Fixed / Base,2.0,1.2,10.0,1,RTX PRO 6000 Max-Q,0.7836689019
+Latency-first / Fixed / Base,2.0,1.2,10.0,2,Mobilint-ARIES,0.6672808224
+Latency-first / Fixed / Base,2.0,1.2,10.0,3,DeepX M1,0.5827381021
+Latency-first / Fixed / Base,2.0,1.2,10.0,4,Hailo-8,0.5567590534
+Latency-first / Fixed / Base,2.0,1.2,10.0,5,Qualcomm QCS6490,0.4470855373
+Latency-first / Fixed / Extended,2.0,1.2,10.0,1,DeepX M1,0.6661904801
+Latency-first / Fixed / Extended,2.0,1.2,10.0,2,Mobilint-ARIES,0.6567622109
+Latency-first / Fixed / Extended,2.0,1.2,10.0,3,Hailo-8,0.6271781150
+Latency-first / Fixed / Extended,2.0,1.2,10.0,4,RTX PRO 6000 Max-Q,0.6269351215
+Latency-first / Fixed / Extended,2.0,1.2,10.0,5,Qualcomm QCS6490,0.4549040011
+Throughput-first / Variable / Base,2.0,1.2,10.0,1,Mobilint-ARIES,0.6723884704
+Throughput-first / Variable / Base,2.0,1.2,10.0,2,RTX PRO 6000 Max-Q,0.6649280218
+Throughput-first / Variable / Base,2.0,1.2,10.0,3,DeepX M1,0.6328091267
+Throughput-first / Variable / Base,2.0,1.2,10.0,4,Hailo-8,0.5170914013
+Throughput-first / Variable / Base,2.0,1.2,10.0,5,Qualcomm QCS6490,0.4862206568
+Throughput-first / Variable / Extended,2.0,1.2,10.0,1,DeepX M1,0.7062472998
+Throughput-first / Variable / Extended,2.0,1.2,10.0,2,Mobilint-ARIES,0.6608483293
+Throughput-first / Variable / Extended,2.0,1.2,10.0,3,Hailo-8,0.5954439933
+Throughput-first / Variable / Extended,2.0,1.2,10.0,4,RTX PRO 6000 Max-Q,0.5319424174
+Throughput-first / Variable / Extended,2.0,1.2,10.0,5,Qualcomm QCS6490,0.4862120967
+Throughput-first / Fixed / Base,2.0,1.2,10.0,1,RTX PRO 6000 Max-Q,0.7984529868
+Throughput-first / Fixed / Base,2.0,1.2,10.0,2,Mobilint-ARIES,0.6791590031
+Throughput-first / Fixed / Base,2.0,1.2,10.0,3,DeepX M1,0.5893686245
+Throughput-first / Fixed / Base,2.0,1.2,10.0,4,Hailo-8,0.5744572274
+Throughput-first / Fixed / Base,2.0,1.2,10.0,5,Qualcomm QCS6490,0.4203838487
+Throughput-first / Fixed / Extended,2.0,1.2,10.0,1,DeepX M1,0.6714948981
+Throughput-first / Fixed / Extended,2.0,1.2,10.0,2,Mobilint-ARIES,0.6662647555
+Throughput-first / Fixed / Extended,2.0,1.2,10.0,3,Hailo-8,0.6413366542
+Throughput-first / Fixed / Extended,2.0,1.2,10.0,4,RTX PRO 6000 Max-Q,0.6387623894
+Throughput-first / Fixed / Extended,2.0,1.2,10.0,5,Qualcomm QCS6490,0.4335426502
+Concurrency-first / Variable / Base,2.0,1.2,10.0,1,RTX PRO 6000 Max-Q,0.6991702595
+Concurrency-first / Variable / Base,2.0,1.2,10.0,2,Mobilint-ARIES,0.6654354293
+Concurrency-first / Variable / Base,2.0,1.2,10.0,3,DeepX M1,0.6428492443
+Concurrency-first / Variable / Base,2.0,1.2,10.0,4,Hailo-8,0.5278449855
+Concurrency-first / Variable / Base,2.0,1.2,10.0,5,Qualcomm QCS6490,0.4434063183
+Concurrency-first / Variable / Extended,2.0,1.2,10.0,1,DeepX M1,0.7142793939
+Concurrency-first / Variable / Extended,2.0,1.2,10.0,2,Mobilint-ARIES,0.6552858964
+Concurrency-first / Variable / Extended,2.0,1.2,10.0,3,Hailo-8,0.6040468606
+Concurrency-first / Variable / Extended,2.0,1.2,10.0,4,RTX PRO 6000 Max-Q,0.5593362076
+Concurrency-first / Variable / Extended,2.0,1.2,10.0,5,Qualcomm QCS6490,0.4519606259
+Concurrency-first / Fixed / Base,2.0,1.2,10.0,1,RTX PRO 6000 Max-Q,0.8099565813
+Concurrency-first / Fixed / Base,2.0,1.2,10.0,2,Mobilint-ARIES,0.6859516146
+Concurrency-first / Fixed / Base,2.0,1.2,10.0,3,DeepX M1,0.6012671187
+Concurrency-first / Fixed / Base,2.0,1.2,10.0,4,Hailo-8,0.5766461583
+Concurrency-first / Fixed / Base,2.0,1.2,10.0,5,Qualcomm QCS6490,0.3994921747
+Concurrency-first / Fixed / Extended,2.0,1.2,10.0,1,DeepX M1,0.6810136934
+Concurrency-first / Fixed / Extended,2.0,1.2,10.0,2,Mobilint-ARIES,0.6716988446
+Concurrency-first / Fixed / Extended,2.0,1.2,10.0,3,RTX PRO 6000 Max-Q,0.6479652650
+Concurrency-first / Fixed / Extended,2.0,1.2,10.0,4,Hailo-8,0.6430877989
+Concurrency-first / Fixed / Extended,2.0,1.2,10.0,5,Qualcomm QCS6490,0.4168293111
+Accuracy-first / Variable / Base,2.0,1.2,15.0,1,RTX PRO 6000 Max-Q,0.7426732181
+Accuracy-first / Variable / Base,2.0,1.2,15.0,2,Mobilint-ARIES,0.7231505013
+Accuracy-first / Variable / Base,2.0,1.2,15.0,3,DeepX M1,0.7161494479
+Accuracy-first / Variable / Base,2.0,1.2,15.0,4,Qualcomm QCS6490,0.6388187923
+Accuracy-first / Variable / Base,2.0,1.2,15.0,5,Hailo-8,0.5867728528
+Accuracy-first / Variable / Extended,2.0,1.2,15.0,1,DeepX M1,0.7729195567
+Accuracy-first / Variable / Extended,2.0,1.2,15.0,2,Mobilint-ARIES,0.7014579540
+Accuracy-first / Variable / Extended,2.0,1.2,15.0,3,Hailo-8,0.6511891545
+Accuracy-first / Variable / Extended,2.0,1.2,15.0,4,Qualcomm QCS6490,0.6082906052
+Accuracy-first / Variable / Extended,2.0,1.2,15.0,5,RTX PRO 6000 Max-Q,0.5941385745
+Accuracy-first / Fixed / Base,2.0,1.2,15.0,1,RTX PRO 6000 Max-Q,0.8445870008
+Accuracy-first / Fixed / Base,2.0,1.2,15.0,2,Mobilint-ARIES,0.6933277613
+Accuracy-first / Fixed / Base,2.0,1.2,15.0,3,DeepX M1,0.6273407820
+Accuracy-first / Fixed / Base,2.0,1.2,15.0,4,Hailo-8,0.6124279725
+Accuracy-first / Fixed / Base,2.0,1.2,15.0,5,Qualcomm QCS6490,0.4949597300
+Accuracy-first / Fixed / Extended,2.0,1.2,15.0,1,DeepX M1,0.7018726240
+Accuracy-first / Fixed / Extended,2.0,1.2,15.0,2,Mobilint-ARIES,0.6775997620
+Accuracy-first / Fixed / Extended,2.0,1.2,15.0,3,RTX PRO 6000 Max-Q,0.6756696006
+Accuracy-first / Fixed / Extended,2.0,1.2,15.0,4,Hailo-8,0.6717132503
+Accuracy-first / Fixed / Extended,2.0,1.2,15.0,5,Qualcomm QCS6490,0.4932033553
+Latency-first / Variable / Base,2.0,1.2,15.0,1,Mobilint-ARIES,0.6605102897
+Latency-first / Variable / Base,2.0,1.2,15.0,2,RTX PRO 6000 Max-Q,0.6501439370
+Latency-first / Variable / Base,2.0,1.2,15.0,3,DeepX M1,0.6261786042
+Latency-first / Variable / Base,2.0,1.2,15.0,4,Qualcomm QCS6490,0.5129223454
+Latency-first / Variable / Base,2.0,1.2,15.0,5,Hailo-8,0.4993932273
+Latency-first / Variable / Extended,2.0,1.2,15.0,1,DeepX M1,0.7009428818
+Latency-first / Variable / Extended,2.0,1.2,15.0,2,Mobilint-ARIES,0.6513457847
+Latency-first / Variable / Extended,2.0,1.2,15.0,3,Hailo-8,0.5812854541
+Latency-first / Variable / Extended,2.0,1.2,15.0,4,RTX PRO 6000 Max-Q,0.5201151496
+Latency-first / Variable / Extended,2.0,1.2,15.0,5,Qualcomm QCS6490,0.5075734476
+Latency-first / Fixed / Base,2.0,1.2,15.0,1,RTX PRO 6000 Max-Q,0.7836689019
+Latency-first / Fixed / Base,2.0,1.2,15.0,2,Mobilint-ARIES,0.6672808224
+Latency-first / Fixed / Base,2.0,1.2,15.0,3,DeepX M1,0.5827381021
+Latency-first / Fixed / Base,2.0,1.2,15.0,4,Hailo-8,0.5567590534
+Latency-first / Fixed / Base,2.0,1.2,15.0,5,Qualcomm QCS6490,0.4470855373
+Latency-first / Fixed / Extended,2.0,1.2,15.0,1,DeepX M1,0.6661904801
+Latency-first / Fixed / Extended,2.0,1.2,15.0,2,Mobilint-ARIES,0.6567622109
+Latency-first / Fixed / Extended,2.0,1.2,15.0,3,Hailo-8,0.6271781150
+Latency-first / Fixed / Extended,2.0,1.2,15.0,4,RTX PRO 6000 Max-Q,0.6269351215
+Latency-first / Fixed / Extended,2.0,1.2,15.0,5,Qualcomm QCS6490,0.4549040011
+Throughput-first / Variable / Base,2.0,1.2,15.0,1,Mobilint-ARIES,0.6723884704
+Throughput-first / Variable / Base,2.0,1.2,15.0,2,RTX PRO 6000 Max-Q,0.6649280218
+Throughput-first / Variable / Base,2.0,1.2,15.0,3,DeepX M1,0.6328091267
+Throughput-first / Variable / Base,2.0,1.2,15.0,4,Hailo-8,0.5170914013
+Throughput-first / Variable / Base,2.0,1.2,15.0,5,Qualcomm QCS6490,0.4862206568
+Throughput-first / Variable / Extended,2.0,1.2,15.0,1,DeepX M1,0.7062472998
+Throughput-first / Variable / Extended,2.0,1.2,15.0,2,Mobilint-ARIES,0.6608483293
+Throughput-first / Variable / Extended,2.0,1.2,15.0,3,Hailo-8,0.5954439933
+Throughput-first / Variable / Extended,2.0,1.2,15.0,4,RTX PRO 6000 Max-Q,0.5319424174
+Throughput-first / Variable / Extended,2.0,1.2,15.0,5,Qualcomm QCS6490,0.4862120967
+Throughput-first / Fixed / Base,2.0,1.2,15.0,1,RTX PRO 6000 Max-Q,0.7984529868
+Throughput-first / Fixed / Base,2.0,1.2,15.0,2,Mobilint-ARIES,0.6791590031
+Throughput-first / Fixed / Base,2.0,1.2,15.0,3,DeepX M1,0.5893686245
+Throughput-first / Fixed / Base,2.0,1.2,15.0,4,Hailo-8,0.5744572274
+Throughput-first / Fixed / Base,2.0,1.2,15.0,5,Qualcomm QCS6490,0.4203838487
+Throughput-first / Fixed / Extended,2.0,1.2,15.0,1,DeepX M1,0.6714948981
+Throughput-first / Fixed / Extended,2.0,1.2,15.0,2,Mobilint-ARIES,0.6662647555
+Throughput-first / Fixed / Extended,2.0,1.2,15.0,3,Hailo-8,0.6413366542
+Throughput-first / Fixed / Extended,2.0,1.2,15.0,4,RTX PRO 6000 Max-Q,0.6387623894
+Throughput-first / Fixed / Extended,2.0,1.2,15.0,5,Qualcomm QCS6490,0.4335426502
+Concurrency-first / Variable / Base,2.0,1.2,15.0,1,RTX PRO 6000 Max-Q,0.6991702595
+Concurrency-first / Variable / Base,2.0,1.2,15.0,2,Mobilint-ARIES,0.6654354293
+Concurrency-first / Variable / Base,2.0,1.2,15.0,3,DeepX M1,0.6428492443
+Concurrency-first / Variable / Base,2.0,1.2,15.0,4,Hailo-8,0.5278449855
+Concurrency-first / Variable / Base,2.0,1.2,15.0,5,Qualcomm QCS6490,0.4434063183
+Concurrency-first / Variable / Extended,2.0,1.2,15.0,1,DeepX M1,0.7142793939
+Concurrency-first / Variable / Extended,2.0,1.2,15.0,2,Mobilint-ARIES,0.6552858964
+Concurrency-first / Variable / Extended,2.0,1.2,15.0,3,Hailo-8,0.6040468606
+Concurrency-first / Variable / Extended,2.0,1.2,15.0,4,RTX PRO 6000 Max-Q,0.5593362076
+Concurrency-first / Variable / Extended,2.0,1.2,15.0,5,Qualcomm QCS6490,0.4519606259
+Concurrency-first / Fixed / Base,2.0,1.2,15.0,1,RTX PRO 6000 Max-Q,0.8099565813
+Concurrency-first / Fixed / Base,2.0,1.2,15.0,2,Mobilint-ARIES,0.6859516146
+Concurrency-first / Fixed / Base,2.0,1.2,15.0,3,DeepX M1,0.6012671187
+Concurrency-first / Fixed / Base,2.0,1.2,15.0,4,Hailo-8,0.5766461583
+Concurrency-first / Fixed / Base,2.0,1.2,15.0,5,Qualcomm QCS6490,0.3994921747
+Concurrency-first / Fixed / Extended,2.0,1.2,15.0,1,DeepX M1,0.6810136934
+Concurrency-first / Fixed / Extended,2.0,1.2,15.0,2,Mobilint-ARIES,0.6716988446
+Concurrency-first / Fixed / Extended,2.0,1.2,15.0,3,RTX PRO 6000 Max-Q,0.6479652650
+Concurrency-first / Fixed / Extended,2.0,1.2,15.0,4,Hailo-8,0.6430877989
+Concurrency-first / Fixed / Extended,2.0,1.2,15.0,5,Qualcomm QCS6490,0.4168293111
+Accuracy-first / Variable / Base,2.0,1.2,20.0,1,RTX PRO 6000 Max-Q,0.7426732181
+Accuracy-first / Variable / Base,2.0,1.2,20.0,2,Mobilint-ARIES,0.7231505013
+Accuracy-first / Variable / Base,2.0,1.2,20.0,3,DeepX M1,0.7161494479
+Accuracy-first / Variable / Base,2.0,1.2,20.0,4,Qualcomm QCS6490,0.6388187923
+Accuracy-first / Variable / Base,2.0,1.2,20.0,5,Hailo-8,0.5867728528
+Accuracy-first / Variable / Extended,2.0,1.2,20.0,1,DeepX M1,0.7729195567
+Accuracy-first / Variable / Extended,2.0,1.2,20.0,2,Mobilint-ARIES,0.7014579540
+Accuracy-first / Variable / Extended,2.0,1.2,20.0,3,Hailo-8,0.6511891545
+Accuracy-first / Variable / Extended,2.0,1.2,20.0,4,Qualcomm QCS6490,0.6082906052
+Accuracy-first / Variable / Extended,2.0,1.2,20.0,5,RTX PRO 6000 Max-Q,0.5941385745
+Accuracy-first / Fixed / Base,2.0,1.2,20.0,1,RTX PRO 6000 Max-Q,0.8445870008
+Accuracy-first / Fixed / Base,2.0,1.2,20.0,2,Mobilint-ARIES,0.6933277613
+Accuracy-first / Fixed / Base,2.0,1.2,20.0,3,DeepX M1,0.6273407820
+Accuracy-first / Fixed / Base,2.0,1.2,20.0,4,Hailo-8,0.6124279725
+Accuracy-first / Fixed / Base,2.0,1.2,20.0,5,Qualcomm QCS6490,0.4949597300
+Accuracy-first / Fixed / Extended,2.0,1.2,20.0,1,DeepX M1,0.7018726240
+Accuracy-first / Fixed / Extended,2.0,1.2,20.0,2,Mobilint-ARIES,0.6775997620
+Accuracy-first / Fixed / Extended,2.0,1.2,20.0,3,RTX PRO 6000 Max-Q,0.6756696006
+Accuracy-first / Fixed / Extended,2.0,1.2,20.0,4,Hailo-8,0.6717132503
+Accuracy-first / Fixed / Extended,2.0,1.2,20.0,5,Qualcomm QCS6490,0.4932033553
+Latency-first / Variable / Base,2.0,1.2,20.0,1,Mobilint-ARIES,0.6605102897
+Latency-first / Variable / Base,2.0,1.2,20.0,2,RTX PRO 6000 Max-Q,0.6501439370
+Latency-first / Variable / Base,2.0,1.2,20.0,3,DeepX M1,0.6261786042
+Latency-first / Variable / Base,2.0,1.2,20.0,4,Qualcomm QCS6490,0.5129223454
+Latency-first / Variable / Base,2.0,1.2,20.0,5,Hailo-8,0.4993932273
+Latency-first / Variable / Extended,2.0,1.2,20.0,1,DeepX M1,0.7009428818
+Latency-first / Variable / Extended,2.0,1.2,20.0,2,Mobilint-ARIES,0.6513457847
+Latency-first / Variable / Extended,2.0,1.2,20.0,3,Hailo-8,0.5812854541
+Latency-first / Variable / Extended,2.0,1.2,20.0,4,RTX PRO 6000 Max-Q,0.5201151496
+Latency-first / Variable / Extended,2.0,1.2,20.0,5,Qualcomm QCS6490,0.5075734476
+Latency-first / Fixed / Base,2.0,1.2,20.0,1,RTX PRO 6000 Max-Q,0.7836689019
+Latency-first / Fixed / Base,2.0,1.2,20.0,2,Mobilint-ARIES,0.6672808224
+Latency-first / Fixed / Base,2.0,1.2,20.0,3,DeepX M1,0.5827381021
+Latency-first / Fixed / Base,2.0,1.2,20.0,4,Hailo-8,0.5567590534
+Latency-first / Fixed / Base,2.0,1.2,20.0,5,Qualcomm QCS6490,0.4470855373
+Latency-first / Fixed / Extended,2.0,1.2,20.0,1,DeepX M1,0.6661904801
+Latency-first / Fixed / Extended,2.0,1.2,20.0,2,Mobilint-ARIES,0.6567622109
+Latency-first / Fixed / Extended,2.0,1.2,20.0,3,Hailo-8,0.6271781150
+Latency-first / Fixed / Extended,2.0,1.2,20.0,4,RTX PRO 6000 Max-Q,0.6269351215
+Latency-first / Fixed / Extended,2.0,1.2,20.0,5,Qualcomm QCS6490,0.4549040011
+Throughput-first / Variable / Base,2.0,1.2,20.0,1,Mobilint-ARIES,0.6723884704
+Throughput-first / Variable / Base,2.0,1.2,20.0,2,RTX PRO 6000 Max-Q,0.6649280218
+Throughput-first / Variable / Base,2.0,1.2,20.0,3,DeepX M1,0.6328091267
+Throughput-first / Variable / Base,2.0,1.2,20.0,4,Hailo-8,0.5170914013
+Throughput-first / Variable / Base,2.0,1.2,20.0,5,Qualcomm QCS6490,0.4862206568
+Throughput-first / Variable / Extended,2.0,1.2,20.0,1,DeepX M1,0.7062472998
+Throughput-first / Variable / Extended,2.0,1.2,20.0,2,Mobilint-ARIES,0.6608483293
+Throughput-first / Variable / Extended,2.0,1.2,20.0,3,Hailo-8,0.5954439933
+Throughput-first / Variable / Extended,2.0,1.2,20.0,4,RTX PRO 6000 Max-Q,0.5319424174
+Throughput-first / Variable / Extended,2.0,1.2,20.0,5,Qualcomm QCS6490,0.4862120967
+Throughput-first / Fixed / Base,2.0,1.2,20.0,1,RTX PRO 6000 Max-Q,0.7984529868
+Throughput-first / Fixed / Base,2.0,1.2,20.0,2,Mobilint-ARIES,0.6791590031
+Throughput-first / Fixed / Base,2.0,1.2,20.0,3,DeepX M1,0.5893686245
+Throughput-first / Fixed / Base,2.0,1.2,20.0,4,Hailo-8,0.5744572274
+Throughput-first / Fixed / Base,2.0,1.2,20.0,5,Qualcomm QCS6490,0.4203838487
+Throughput-first / Fixed / Extended,2.0,1.2,20.0,1,DeepX M1,0.6714948981
+Throughput-first / Fixed / Extended,2.0,1.2,20.0,2,Mobilint-ARIES,0.6662647555
+Throughput-first / Fixed / Extended,2.0,1.2,20.0,3,Hailo-8,0.6413366542
+Throughput-first / Fixed / Extended,2.0,1.2,20.0,4,RTX PRO 6000 Max-Q,0.6387623894
+Throughput-first / Fixed / Extended,2.0,1.2,20.0,5,Qualcomm QCS6490,0.4335426502
+Concurrency-first / Variable / Base,2.0,1.2,20.0,1,RTX PRO 6000 Max-Q,0.6991702595
+Concurrency-first / Variable / Base,2.0,1.2,20.0,2,Mobilint-ARIES,0.6654354293
+Concurrency-first / Variable / Base,2.0,1.2,20.0,3,DeepX M1,0.6428492443
+Concurrency-first / Variable / Base,2.0,1.2,20.0,4,Hailo-8,0.5278449855
+Concurrency-first / Variable / Base,2.0,1.2,20.0,5,Qualcomm QCS6490,0.4434063183
+Concurrency-first / Variable / Extended,2.0,1.2,20.0,1,DeepX M1,0.7142793939
+Concurrency-first / Variable / Extended,2.0,1.2,20.0,2,Mobilint-ARIES,0.6552858964
+Concurrency-first / Variable / Extended,2.0,1.2,20.0,3,Hailo-8,0.6040468606
+Concurrency-first / Variable / Extended,2.0,1.2,20.0,4,RTX PRO 6000 Max-Q,0.5593362076
+Concurrency-first / Variable / Extended,2.0,1.2,20.0,5,Qualcomm QCS6490,0.4519606259
+Concurrency-first / Fixed / Base,2.0,1.2,20.0,1,RTX PRO 6000 Max-Q,0.8099565813
+Concurrency-first / Fixed / Base,2.0,1.2,20.0,2,Mobilint-ARIES,0.6859516146
+Concurrency-first / Fixed / Base,2.0,1.2,20.0,3,DeepX M1,0.6012671187
+Concurrency-first / Fixed / Base,2.0,1.2,20.0,4,Hailo-8,0.5766461583
+Concurrency-first / Fixed / Base,2.0,1.2,20.0,5,Qualcomm QCS6490,0.3994921747
+Concurrency-first / Fixed / Extended,2.0,1.2,20.0,1,DeepX M1,0.6810136934
+Concurrency-first / Fixed / Extended,2.0,1.2,20.0,2,Mobilint-ARIES,0.6716988446
+Concurrency-first / Fixed / Extended,2.0,1.2,20.0,3,RTX PRO 6000 Max-Q,0.6479652650
+Concurrency-first / Fixed / Extended,2.0,1.2,20.0,4,Hailo-8,0.6430877989
+Concurrency-first / Fixed / Extended,2.0,1.2,20.0,5,Qualcomm QCS6490,0.4168293111
+Accuracy-first / Variable / Base,4.0,0.8,10.0,1,Mobilint-ARIES,0.7706240838
+Accuracy-first / Variable / Base,4.0,0.8,10.0,2,DeepX M1,0.7557351427
+Accuracy-first / Variable / Base,4.0,0.8,10.0,3,RTX PRO 6000 Max-Q,0.7457460750
+Accuracy-first / Variable / Base,4.0,0.8,10.0,4,Qualcomm QCS6490,0.6806316356
+Accuracy-first / Variable / Base,4.0,0.8,10.0,5,Hailo-8,0.6308244151
+Accuracy-first / Variable / Extended,4.0,0.8,10.0,1,DeepX M1,0.8045881127
+Accuracy-first / Variable / Extended,4.0,0.8,10.0,2,Mobilint-ARIES,0.7455512744
+Accuracy-first / Variable / Extended,4.0,0.8,10.0,3,Hailo-8,0.6841776705
+Accuracy-first / Variable / Extended,4.0,0.8,10.0,4,Qualcomm QCS6490,0.6338367727
+Accuracy-first / Variable / Extended,4.0,0.8,10.0,5,RTX PRO 6000 Max-Q,0.5965968600
+Accuracy-first / Fixed / Base,4.0,0.8,10.0,1,RTX PRO 6000 Max-Q,0.8478059074
+Accuracy-first / Fixed / Base,4.0,0.8,10.0,2,Mobilint-ARIES,0.7430181120
+Accuracy-first / Fixed / Base,4.0,0.8,10.0,3,DeepX M1,0.6683901039
+Accuracy-first / Fixed / Base,4.0,0.8,10.0,4,Hailo-8,0.6560519293
+Accuracy-first / Fixed / Base,4.0,0.8,10.0,5,Qualcomm QCS6490,0.5357714715
+Accuracy-first / Fixed / Extended,4.0,0.8,10.0,1,DeepX M1,0.7347120816
+Accuracy-first / Fixed / Extended,4.0,0.8,10.0,2,Mobilint-ARIES,0.7234664969
+Accuracy-first / Fixed / Extended,4.0,0.8,10.0,3,Hailo-8,0.7043596819
+Accuracy-first / Fixed / Extended,4.0,0.8,10.0,4,RTX PRO 6000 Max-Q,0.6782447259
+Accuracy-first / Fixed / Extended,4.0,0.8,10.0,5,Qualcomm QCS6490,0.5179486414
+Latency-first / Variable / Base,4.0,0.8,10.0,1,Mobilint-ARIES,0.6922328230
+Latency-first / Variable / Base,4.0,0.8,10.0,2,RTX PRO 6000 Max-Q,0.6593625078
+Latency-first / Variable / Base,4.0,0.8,10.0,3,DeepX M1,0.6532272880
+Latency-first / Variable / Base,4.0,0.8,10.0,4,Qualcomm QCS6490,0.5338284060
+Latency-first / Variable / Base,4.0,0.8,10.0,5,Hailo-8,0.5230445862
+Latency-first / Variable / Extended,4.0,0.8,10.0,1,DeepX M1,0.7225818289
+Latency-first / Variable / Extended,4.0,0.8,10.0,2,Mobilint-ARIES,0.6828382658
+Latency-first / Variable / Extended,4.0,0.8,10.0,3,Hailo-8,0.5979538074
+Latency-first / Variable / Extended,4.0,0.8,10.0,4,RTX PRO 6000 Max-Q,0.5274900062
+Latency-first / Variable / Extended,4.0,0.8,10.0,5,Qualcomm QCS6490,0.5163941890
+Latency-first / Fixed / Base,4.0,0.8,10.0,1,RTX PRO 6000 Max-Q,0.7928874727
+Latency-first / Fixed / Base,4.0,0.8,10.0,2,Mobilint-ARIES,0.7110525912
+Latency-first / Fixed / Base,4.0,0.8,10.0,3,DeepX M1,0.6175707997
+Latency-first / Fixed / Base,4.0,0.8,10.0,4,Hailo-8,0.5892441090
+Latency-first / Fixed / Base,4.0,0.8,10.0,5,Qualcomm QCS6490,0.4806815936
+Latency-first / Fixed / Extended,4.0,0.8,10.0,1,Mobilint-ARIES,0.6978940803
+Latency-first / Fixed / Extended,4.0,0.8,10.0,2,DeepX M1,0.6940566383
+Latency-first / Fixed / Extended,4.0,0.8,10.0,3,Hailo-8,0.6509134257
+Latency-first / Fixed / Extended,4.0,0.8,10.0,4,RTX PRO 6000 Max-Q,0.6343099782
+Latency-first / Fixed / Extended,4.0,0.8,10.0,5,Qualcomm QCS6490,0.4738767391
+Throughput-first / Variable / Base,4.0,0.8,10.0,1,Mobilint-ARIES,0.6956745589
+Throughput-first / Variable / Base,4.0,0.8,10.0,2,RTX PRO 6000 Max-Q,0.6653661706
+Throughput-first / Variable / Base,4.0,0.8,10.0,3,DeepX M1,0.6497829609
+Throughput-first / Variable / Base,4.0,0.8,10.0,4,Hailo-8,0.5304909038
+Throughput-first / Variable / Base,4.0,0.8,10.0,5,Qualcomm QCS6490,0.4996421192
+Throughput-first / Variable / Extended,4.0,0.8,10.0,1,DeepX M1,0.7198263672
+Throughput-first / Variable / Extended,4.0,0.8,10.0,2,Mobilint-ARIES,0.6855916544
+Throughput-first / Variable / Extended,4.0,0.8,10.0,3,Hailo-8,0.6039108615
+Throughput-first / Variable / Extended,4.0,0.8,10.0,4,RTX PRO 6000 Max-Q,0.5322929365
+Throughput-first / Variable / Extended,4.0,0.8,10.0,5,Qualcomm QCS6490,0.4890451596
+Throughput-first / Fixed / Base,4.0,0.8,10.0,1,RTX PRO 6000 Max-Q,0.7988911356
+Throughput-first / Fixed / Base,4.0,0.8,10.0,2,Mobilint-ARIES,0.7144943270
+Throughput-first / Fixed / Base,4.0,0.8,10.0,3,DeepX M1,0.6141264726
+Throughput-first / Fixed / Base,4.0,0.8,10.0,4,Hailo-8,0.5966904266
+Throughput-first / Fixed / Base,4.0,0.8,10.0,5,Qualcomm QCS6490,0.4464953068
+Throughput-first / Fixed / Extended,4.0,0.8,10.0,1,Mobilint-ARIES,0.7006474690
+Throughput-first / Fixed / Extended,4.0,0.8,10.0,2,DeepX M1,0.6913011766
+Throughput-first / Fixed / Extended,4.0,0.8,10.0,3,Hailo-8,0.6568704798
+Throughput-first / Fixed / Extended,4.0,0.8,10.0,4,RTX PRO 6000 Max-Q,0.6391129085
+Throughput-first / Fixed / Extended,4.0,0.8,10.0,5,Qualcomm QCS6490,0.4465277097
+Concurrency-first / Variable / Base,4.0,0.8,10.0,1,RTX PRO 6000 Max-Q,0.6994623587
+Concurrency-first / Variable / Base,4.0,0.8,10.0,2,Mobilint-ARIES,0.6865047497
+Concurrency-first / Variable / Base,4.0,0.8,10.0,3,DeepX M1,0.6583594515
+Concurrency-first / Variable / Base,4.0,0.8,10.0,4,Hailo-8,0.5416720934
+Concurrency-first / Variable / Base,4.0,0.8,10.0,5,Qualcomm QCS6490,0.4578288824
+Concurrency-first / Variable / Extended,4.0,0.8,10.0,1,DeepX M1,0.7266875597
+Concurrency-first / Variable / Extended,4.0,0.8,10.0,2,Mobilint-ARIES,0.6782558071
+Concurrency-first / Variable / Extended,4.0,0.8,10.0,3,Hailo-8,0.6128558132
+Concurrency-first / Variable / Extended,4.0,0.8,10.0,4,RTX PRO 6000 Max-Q,0.5595698870
+Concurrency-first / Variable / Extended,4.0,0.8,10.0,5,Qualcomm QCS6490,0.4555945702
+Concurrency-first / Fixed / Base,4.0,0.8,10.0,1,RTX PRO 6000 Max-Q,0.8093217613
+Concurrency-first / Fixed / Base,4.0,0.8,10.0,2,Mobilint-ARIES,0.7180165048
+Concurrency-first / Fixed / Base,4.0,0.8,10.0,3,DeepX M1,0.6206233858
+Concurrency-first / Fixed / Base,4.0,0.8,10.0,4,Hailo-8,0.5936692479
+Concurrency-first / Fixed / Base,4.0,0.8,10.0,5,Qualcomm QCS6490,0.4261822521
+Concurrency-first / Fixed / Extended,4.0,0.8,10.0,1,Mobilint-ARIES,0.7034652112
+Concurrency-first / Fixed / Extended,4.0,0.8,10.0,2,DeepX M1,0.6964987071
+Concurrency-first / Fixed / Extended,4.0,0.8,10.0,3,Hailo-8,0.6544535368
+Concurrency-first / Fixed / Extended,4.0,0.8,10.0,4,RTX PRO 6000 Max-Q,0.6474574090
+Concurrency-first / Fixed / Extended,4.0,0.8,10.0,5,Qualcomm QCS6490,0.4302772659
+Accuracy-first / Variable / Base,4.0,0.8,15.0,1,Mobilint-ARIES,0.7706240838
+Accuracy-first / Variable / Base,4.0,0.8,15.0,2,DeepX M1,0.7557351427
+Accuracy-first / Variable / Base,4.0,0.8,15.0,3,RTX PRO 6000 Max-Q,0.7457460750
+Accuracy-first / Variable / Base,4.0,0.8,15.0,4,Qualcomm QCS6490,0.6806316356
+Accuracy-first / Variable / Base,4.0,0.8,15.0,5,Hailo-8,0.6308244151
+Accuracy-first / Variable / Extended,4.0,0.8,15.0,1,DeepX M1,0.8045881127
+Accuracy-first / Variable / Extended,4.0,0.8,15.0,2,Mobilint-ARIES,0.7455512744
+Accuracy-first / Variable / Extended,4.0,0.8,15.0,3,Hailo-8,0.6841776705
+Accuracy-first / Variable / Extended,4.0,0.8,15.0,4,Qualcomm QCS6490,0.6338367727
+Accuracy-first / Variable / Extended,4.0,0.8,15.0,5,RTX PRO 6000 Max-Q,0.5965968600
+Accuracy-first / Fixed / Base,4.0,0.8,15.0,1,RTX PRO 6000 Max-Q,0.8478059074
+Accuracy-first / Fixed / Base,4.0,0.8,15.0,2,Mobilint-ARIES,0.7430181120
+Accuracy-first / Fixed / Base,4.0,0.8,15.0,3,DeepX M1,0.6683901039
+Accuracy-first / Fixed / Base,4.0,0.8,15.0,4,Hailo-8,0.6560519293
+Accuracy-first / Fixed / Base,4.0,0.8,15.0,5,Qualcomm QCS6490,0.5357714715
+Accuracy-first / Fixed / Extended,4.0,0.8,15.0,1,DeepX M1,0.7347120816
+Accuracy-first / Fixed / Extended,4.0,0.8,15.0,2,Mobilint-ARIES,0.7234664969
+Accuracy-first / Fixed / Extended,4.0,0.8,15.0,3,Hailo-8,0.7043596819
+Accuracy-first / Fixed / Extended,4.0,0.8,15.0,4,RTX PRO 6000 Max-Q,0.6782447259
+Accuracy-first / Fixed / Extended,4.0,0.8,15.0,5,Qualcomm QCS6490,0.5179486414
+Latency-first / Variable / Base,4.0,0.8,15.0,1,Mobilint-ARIES,0.6922328230
+Latency-first / Variable / Base,4.0,0.8,15.0,2,RTX PRO 6000 Max-Q,0.6593625078
+Latency-first / Variable / Base,4.0,0.8,15.0,3,DeepX M1,0.6532272880
+Latency-first / Variable / Base,4.0,0.8,15.0,4,Qualcomm QCS6490,0.5338284060
+Latency-first / Variable / Base,4.0,0.8,15.0,5,Hailo-8,0.5230445862
+Latency-first / Variable / Extended,4.0,0.8,15.0,1,DeepX M1,0.7225818289
+Latency-first / Variable / Extended,4.0,0.8,15.0,2,Mobilint-ARIES,0.6828382658
+Latency-first / Variable / Extended,4.0,0.8,15.0,3,Hailo-8,0.5979538074
+Latency-first / Variable / Extended,4.0,0.8,15.0,4,RTX PRO 6000 Max-Q,0.5274900062
+Latency-first / Variable / Extended,4.0,0.8,15.0,5,Qualcomm QCS6490,0.5163941890
+Latency-first / Fixed / Base,4.0,0.8,15.0,1,RTX PRO 6000 Max-Q,0.7928874727
+Latency-first / Fixed / Base,4.0,0.8,15.0,2,Mobilint-ARIES,0.7110525912
+Latency-first / Fixed / Base,4.0,0.8,15.0,3,DeepX M1,0.6175707997
+Latency-first / Fixed / Base,4.0,0.8,15.0,4,Hailo-8,0.5892441090
+Latency-first / Fixed / Base,4.0,0.8,15.0,5,Qualcomm QCS6490,0.4806815936
+Latency-first / Fixed / Extended,4.0,0.8,15.0,1,Mobilint-ARIES,0.6978940803
+Latency-first / Fixed / Extended,4.0,0.8,15.0,2,DeepX M1,0.6940566383
+Latency-first / Fixed / Extended,4.0,0.8,15.0,3,Hailo-8,0.6509134257
+Latency-first / Fixed / Extended,4.0,0.8,15.0,4,RTX PRO 6000 Max-Q,0.6343099782
+Latency-first / Fixed / Extended,4.0,0.8,15.0,5,Qualcomm QCS6490,0.4738767391
+Throughput-first / Variable / Base,4.0,0.8,15.0,1,Mobilint-ARIES,0.6956745589
+Throughput-first / Variable / Base,4.0,0.8,15.0,2,RTX PRO 6000 Max-Q,0.6653661706
+Throughput-first / Variable / Base,4.0,0.8,15.0,3,DeepX M1,0.6497829609
+Throughput-first / Variable / Base,4.0,0.8,15.0,4,Hailo-8,0.5304909038
+Throughput-first / Variable / Base,4.0,0.8,15.0,5,Qualcomm QCS6490,0.4996421192
+Throughput-first / Variable / Extended,4.0,0.8,15.0,1,DeepX M1,0.7198263672
+Throughput-first / Variable / Extended,4.0,0.8,15.0,2,Mobilint-ARIES,0.6855916544
+Throughput-first / Variable / Extended,4.0,0.8,15.0,3,Hailo-8,0.6039108615
+Throughput-first / Variable / Extended,4.0,0.8,15.0,4,RTX PRO 6000 Max-Q,0.5322929365
+Throughput-first / Variable / Extended,4.0,0.8,15.0,5,Qualcomm QCS6490,0.4890451596
+Throughput-first / Fixed / Base,4.0,0.8,15.0,1,RTX PRO 6000 Max-Q,0.7988911356
+Throughput-first / Fixed / Base,4.0,0.8,15.0,2,Mobilint-ARIES,0.7144943270
+Throughput-first / Fixed / Base,4.0,0.8,15.0,3,DeepX M1,0.6141264726
+Throughput-first / Fixed / Base,4.0,0.8,15.0,4,Hailo-8,0.5966904266
+Throughput-first / Fixed / Base,4.0,0.8,15.0,5,Qualcomm QCS6490,0.4464953068
+Throughput-first / Fixed / Extended,4.0,0.8,15.0,1,Mobilint-ARIES,0.7006474690
+Throughput-first / Fixed / Extended,4.0,0.8,15.0,2,DeepX M1,0.6913011766
+Throughput-first / Fixed / Extended,4.0,0.8,15.0,3,Hailo-8,0.6568704798
+Throughput-first / Fixed / Extended,4.0,0.8,15.0,4,RTX PRO 6000 Max-Q,0.6391129085
+Throughput-first / Fixed / Extended,4.0,0.8,15.0,5,Qualcomm QCS6490,0.4465277097
+Concurrency-first / Variable / Base,4.0,0.8,15.0,1,RTX PRO 6000 Max-Q,0.6994623587
+Concurrency-first / Variable / Base,4.0,0.8,15.0,2,Mobilint-ARIES,0.6865047497
+Concurrency-first / Variable / Base,4.0,0.8,15.0,3,DeepX M1,0.6583594515
+Concurrency-first / Variable / Base,4.0,0.8,15.0,4,Hailo-8,0.5416720934
+Concurrency-first / Variable / Base,4.0,0.8,15.0,5,Qualcomm QCS6490,0.4578288824
+Concurrency-first / Variable / Extended,4.0,0.8,15.0,1,DeepX M1,0.7266875597
+Concurrency-first / Variable / Extended,4.0,0.8,15.0,2,Mobilint-ARIES,0.6782558071
+Concurrency-first / Variable / Extended,4.0,0.8,15.0,3,Hailo-8,0.6128558132
+Concurrency-first / Variable / Extended,4.0,0.8,15.0,4,RTX PRO 6000 Max-Q,0.5595698870
+Concurrency-first / Variable / Extended,4.0,0.8,15.0,5,Qualcomm QCS6490,0.4555945702
+Concurrency-first / Fixed / Base,4.0,0.8,15.0,1,RTX PRO 6000 Max-Q,0.8093217613
+Concurrency-first / Fixed / Base,4.0,0.8,15.0,2,Mobilint-ARIES,0.7180165048
+Concurrency-first / Fixed / Base,4.0,0.8,15.0,3,DeepX M1,0.6206233858
+Concurrency-first / Fixed / Base,4.0,0.8,15.0,4,Hailo-8,0.5936692479
+Concurrency-first / Fixed / Base,4.0,0.8,15.0,5,Qualcomm QCS6490,0.4261822521
+Concurrency-first / Fixed / Extended,4.0,0.8,15.0,1,Mobilint-ARIES,0.7034652112
+Concurrency-first / Fixed / Extended,4.0,0.8,15.0,2,DeepX M1,0.6964987071
+Concurrency-first / Fixed / Extended,4.0,0.8,15.0,3,Hailo-8,0.6544535368
+Concurrency-first / Fixed / Extended,4.0,0.8,15.0,4,RTX PRO 6000 Max-Q,0.6474574090
+Concurrency-first / Fixed / Extended,4.0,0.8,15.0,5,Qualcomm QCS6490,0.4302772659
+Accuracy-first / Variable / Base,4.0,0.8,20.0,1,Mobilint-ARIES,0.7706240838
+Accuracy-first / Variable / Base,4.0,0.8,20.0,2,DeepX M1,0.7557351427
+Accuracy-first / Variable / Base,4.0,0.8,20.0,3,RTX PRO 6000 Max-Q,0.7457460750
+Accuracy-first / Variable / Base,4.0,0.8,20.0,4,Qualcomm QCS6490,0.6806316356
+Accuracy-first / Variable / Base,4.0,0.8,20.0,5,Hailo-8,0.6308244151
+Accuracy-first / Variable / Extended,4.0,0.8,20.0,1,DeepX M1,0.8045881127
+Accuracy-first / Variable / Extended,4.0,0.8,20.0,2,Mobilint-ARIES,0.7455512744
+Accuracy-first / Variable / Extended,4.0,0.8,20.0,3,Hailo-8,0.6841776705
+Accuracy-first / Variable / Extended,4.0,0.8,20.0,4,Qualcomm QCS6490,0.6338367727
+Accuracy-first / Variable / Extended,4.0,0.8,20.0,5,RTX PRO 6000 Max-Q,0.5965968600
+Accuracy-first / Fixed / Base,4.0,0.8,20.0,1,RTX PRO 6000 Max-Q,0.8478059074
+Accuracy-first / Fixed / Base,4.0,0.8,20.0,2,Mobilint-ARIES,0.7430181120
+Accuracy-first / Fixed / Base,4.0,0.8,20.0,3,DeepX M1,0.6683901039
+Accuracy-first / Fixed / Base,4.0,0.8,20.0,4,Hailo-8,0.6560519293
+Accuracy-first / Fixed / Base,4.0,0.8,20.0,5,Qualcomm QCS6490,0.5357714715
+Accuracy-first / Fixed / Extended,4.0,0.8,20.0,1,DeepX M1,0.7347120816
+Accuracy-first / Fixed / Extended,4.0,0.8,20.0,2,Mobilint-ARIES,0.7234664969
+Accuracy-first / Fixed / Extended,4.0,0.8,20.0,3,Hailo-8,0.7043596819
+Accuracy-first / Fixed / Extended,4.0,0.8,20.0,4,RTX PRO 6000 Max-Q,0.6782447259
+Accuracy-first / Fixed / Extended,4.0,0.8,20.0,5,Qualcomm QCS6490,0.5179486414
+Latency-first / Variable / Base,4.0,0.8,20.0,1,Mobilint-ARIES,0.6922328230
+Latency-first / Variable / Base,4.0,0.8,20.0,2,RTX PRO 6000 Max-Q,0.6593625078
+Latency-first / Variable / Base,4.0,0.8,20.0,3,DeepX M1,0.6532272880
+Latency-first / Variable / Base,4.0,0.8,20.0,4,Qualcomm QCS6490,0.5338284060
+Latency-first / Variable / Base,4.0,0.8,20.0,5,Hailo-8,0.5230445862
+Latency-first / Variable / Extended,4.0,0.8,20.0,1,DeepX M1,0.7225818289
+Latency-first / Variable / Extended,4.0,0.8,20.0,2,Mobilint-ARIES,0.6828382658
+Latency-first / Variable / Extended,4.0,0.8,20.0,3,Hailo-8,0.5979538074
+Latency-first / Variable / Extended,4.0,0.8,20.0,4,RTX PRO 6000 Max-Q,0.5274900062
+Latency-first / Variable / Extended,4.0,0.8,20.0,5,Qualcomm QCS6490,0.5163941890
+Latency-first / Fixed / Base,4.0,0.8,20.0,1,RTX PRO 6000 Max-Q,0.7928874727
+Latency-first / Fixed / Base,4.0,0.8,20.0,2,Mobilint-ARIES,0.7110525912
+Latency-first / Fixed / Base,4.0,0.8,20.0,3,DeepX M1,0.6175707997
+Latency-first / Fixed / Base,4.0,0.8,20.0,4,Hailo-8,0.5892441090
+Latency-first / Fixed / Base,4.0,0.8,20.0,5,Qualcomm QCS6490,0.4806815936
+Latency-first / Fixed / Extended,4.0,0.8,20.0,1,Mobilint-ARIES,0.6978940803
+Latency-first / Fixed / Extended,4.0,0.8,20.0,2,DeepX M1,0.6940566383
+Latency-first / Fixed / Extended,4.0,0.8,20.0,3,Hailo-8,0.6509134257
+Latency-first / Fixed / Extended,4.0,0.8,20.0,4,RTX PRO 6000 Max-Q,0.6343099782
+Latency-first / Fixed / Extended,4.0,0.8,20.0,5,Qualcomm QCS6490,0.4738767391
+Throughput-first / Variable / Base,4.0,0.8,20.0,1,Mobilint-ARIES,0.6956745589
+Throughput-first / Variable / Base,4.0,0.8,20.0,2,RTX PRO 6000 Max-Q,0.6653661706
+Throughput-first / Variable / Base,4.0,0.8,20.0,3,DeepX M1,0.6497829609
+Throughput-first / Variable / Base,4.0,0.8,20.0,4,Hailo-8,0.5304909038
+Throughput-first / Variable / Base,4.0,0.8,20.0,5,Qualcomm QCS6490,0.4996421192
+Throughput-first / Variable / Extended,4.0,0.8,20.0,1,DeepX M1,0.7198263672
+Throughput-first / Variable / Extended,4.0,0.8,20.0,2,Mobilint-ARIES,0.6855916544
+Throughput-first / Variable / Extended,4.0,0.8,20.0,3,Hailo-8,0.6039108615
+Throughput-first / Variable / Extended,4.0,0.8,20.0,4,RTX PRO 6000 Max-Q,0.5322929365
+Throughput-first / Variable / Extended,4.0,0.8,20.0,5,Qualcomm QCS6490,0.4890451596
+Throughput-first / Fixed / Base,4.0,0.8,20.0,1,RTX PRO 6000 Max-Q,0.7988911356
+Throughput-first / Fixed / Base,4.0,0.8,20.0,2,Mobilint-ARIES,0.7144943270
+Throughput-first / Fixed / Base,4.0,0.8,20.0,3,DeepX M1,0.6141264726
+Throughput-first / Fixed / Base,4.0,0.8,20.0,4,Hailo-8,0.5966904266
+Throughput-first / Fixed / Base,4.0,0.8,20.0,5,Qualcomm QCS6490,0.4464953068
+Throughput-first / Fixed / Extended,4.0,0.8,20.0,1,Mobilint-ARIES,0.7006474690
+Throughput-first / Fixed / Extended,4.0,0.8,20.0,2,DeepX M1,0.6913011766
+Throughput-first / Fixed / Extended,4.0,0.8,20.0,3,Hailo-8,0.6568704798
+Throughput-first / Fixed / Extended,4.0,0.8,20.0,4,RTX PRO 6000 Max-Q,0.6391129085
+Throughput-first / Fixed / Extended,4.0,0.8,20.0,5,Qualcomm QCS6490,0.4465277097
+Concurrency-first / Variable / Base,4.0,0.8,20.0,1,RTX PRO 6000 Max-Q,0.6994623587
+Concurrency-first / Variable / Base,4.0,0.8,20.0,2,Mobilint-ARIES,0.6865047497
+Concurrency-first / Variable / Base,4.0,0.8,20.0,3,DeepX M1,0.6583594515
+Concurrency-first / Variable / Base,4.0,0.8,20.0,4,Hailo-8,0.5416720934
+Concurrency-first / Variable / Base,4.0,0.8,20.0,5,Qualcomm QCS6490,0.4578288824
+Concurrency-first / Variable / Extended,4.0,0.8,20.0,1,DeepX M1,0.7266875597
+Concurrency-first / Variable / Extended,4.0,0.8,20.0,2,Mobilint-ARIES,0.6782558071
+Concurrency-first / Variable / Extended,4.0,0.8,20.0,3,Hailo-8,0.6128558132
+Concurrency-first / Variable / Extended,4.0,0.8,20.0,4,RTX PRO 6000 Max-Q,0.5595698870
+Concurrency-first / Variable / Extended,4.0,0.8,20.0,5,Qualcomm QCS6490,0.4555945702
+Concurrency-first / Fixed / Base,4.0,0.8,20.0,1,RTX PRO 6000 Max-Q,0.8093217613
+Concurrency-first / Fixed / Base,4.0,0.8,20.0,2,Mobilint-ARIES,0.7180165048
+Concurrency-first / Fixed / Base,4.0,0.8,20.0,3,DeepX M1,0.6206233858
+Concurrency-first / Fixed / Base,4.0,0.8,20.0,4,Hailo-8,0.5936692479
+Concurrency-first / Fixed / Base,4.0,0.8,20.0,5,Qualcomm QCS6490,0.4261822521
+Concurrency-first / Fixed / Extended,4.0,0.8,20.0,1,Mobilint-ARIES,0.7034652112
+Concurrency-first / Fixed / Extended,4.0,0.8,20.0,2,DeepX M1,0.6964987071
+Concurrency-first / Fixed / Extended,4.0,0.8,20.0,3,Hailo-8,0.6544535368
+Concurrency-first / Fixed / Extended,4.0,0.8,20.0,4,RTX PRO 6000 Max-Q,0.6474574090
+Concurrency-first / Fixed / Extended,4.0,0.8,20.0,5,Qualcomm QCS6490,0.4302772659
+Accuracy-first / Variable / Base,4.0,1.0,10.0,1,Mobilint-ARIES,0.7684016046
+Accuracy-first / Variable / Base,4.0,1.0,10.0,2,DeepX M1,0.7528950815
+Accuracy-first / Variable / Base,4.0,1.0,10.0,3,RTX PRO 6000 Max-Q,0.7436479096
+Accuracy-first / Variable / Base,4.0,1.0,10.0,4,Qualcomm QCS6490,0.6755813649
+Accuracy-first / Variable / Base,4.0,1.0,10.0,5,Hailo-8,0.6256325576
+Accuracy-first / Variable / Extended,4.0,1.0,10.0,1,DeepX M1,0.8023160637
+Accuracy-first / Variable / Extended,4.0,1.0,10.0,2,Mobilint-ARIES,0.7437732910
+Accuracy-first / Variable / Extended,4.0,1.0,10.0,3,Hailo-8,0.6792981686
+Accuracy-first / Variable / Extended,4.0,1.0,10.0,4,Qualcomm QCS6490,0.6368135420
+Accuracy-first / Variable / Extended,4.0,1.0,10.0,5,RTX PRO 6000 Max-Q,0.5949183276
+Accuracy-first / Fixed / Base,4.0,1.0,10.0,1,RTX PRO 6000 Max-Q,0.8446586591
+Accuracy-first / Fixed / Base,4.0,1.0,10.0,2,Mobilint-ARIES,0.7396843931
+Accuracy-first / Fixed / Base,4.0,1.0,10.0,3,DeepX M1,0.6641300120
+Accuracy-first / Fixed / Base,4.0,1.0,10.0,4,Hailo-8,0.6503630219
+Accuracy-first / Fixed / Base,4.0,1.0,10.0,5,Qualcomm QCS6490,0.5322859580
+Accuracy-first / Fixed / Extended,4.0,1.0,10.0,1,DeepX M1,0.7313040081
+Accuracy-first / Fixed / Extended,4.0,1.0,10.0,2,Mobilint-ARIES,0.7207995218
+Accuracy-first / Fixed / Extended,4.0,1.0,10.0,3,Hailo-8,0.6990825400
+Accuracy-first / Fixed / Extended,4.0,1.0,10.0,4,RTX PRO 6000 Max-Q,0.6757269273
+Accuracy-first / Fixed / Extended,4.0,1.0,10.0,5,Qualcomm QCS6490,0.5221772164
+Latency-first / Variable / Base,4.0,1.0,10.0,1,Mobilint-ARIES,0.6855653853
+Latency-first / Variable / Base,4.0,1.0,10.0,2,RTX PRO 6000 Max-Q,0.6530680113
+Latency-first / Variable / Base,4.0,1.0,10.0,3,DeepX M1,0.6447071043
+Latency-first / Variable / Base,4.0,1.0,10.0,4,Qualcomm QCS6490,0.5325977737
+Latency-first / Variable / Base,4.0,1.0,10.0,5,Hailo-8,0.5155516760
+Latency-first / Variable / Extended,4.0,1.0,10.0,1,DeepX M1,0.7157656820
+Latency-first / Variable / Extended,4.0,1.0,10.0,2,Mobilint-ARIES,0.6775043156
+Latency-first / Variable / Extended,4.0,1.0,10.0,3,Hailo-8,0.5912334633
+Latency-first / Variable / Extended,4.0,1.0,10.0,4,RTX PRO 6000 Max-Q,0.5224544090
+Latency-first / Variable / Extended,4.0,1.0,10.0,5,Qualcomm QCS6490,0.5224266690
+Latency-first / Fixed / Base,4.0,1.0,10.0,1,RTX PRO 6000 Max-Q,0.7865929763
+Latency-first / Fixed / Base,4.0,1.0,10.0,2,Mobilint-ARIES,0.7043851535
+Latency-first / Fixed / Base,4.0,1.0,10.0,3,DeepX M1,0.6090506160
+Latency-first / Fixed / Base,4.0,1.0,10.0,4,Hailo-8,0.5802199131
+Latency-first / Fixed / Base,4.0,1.0,10.0,5,Qualcomm QCS6490,0.4755025919
+Latency-first / Fixed / Extended,4.0,1.0,10.0,1,Mobilint-ARIES,0.6925601301
+Latency-first / Fixed / Extended,4.0,1.0,10.0,2,DeepX M1,0.6872404913
+Latency-first / Fixed / Extended,4.0,1.0,10.0,3,Hailo-8,0.6429680530
+Latency-first / Fixed / Extended,4.0,1.0,10.0,4,RTX PRO 6000 Max-Q,0.6292743810
+Latency-first / Fixed / Extended,4.0,1.0,10.0,5,Qualcomm QCS6490,0.4767505236
+Throughput-first / Variable / Base,4.0,1.0,10.0,1,Mobilint-ARIES,0.6923408400
+Throughput-first / Variable / Base,4.0,1.0,10.0,2,RTX PRO 6000 Max-Q,0.6622189224
+Throughput-first / Variable / Base,4.0,1.0,10.0,3,DeepX M1,0.6455228690
+Throughput-first / Variable / Base,4.0,1.0,10.0,4,Hailo-8,0.5274297197
+Throughput-first / Variable / Base,4.0,1.0,10.0,5,Qualcomm QCS6490,0.5009172637
+Throughput-first / Variable / Extended,4.0,1.0,10.0,1,DeepX M1,0.7164182937
+Throughput-first / Variable / Extended,4.0,1.0,10.0,2,Mobilint-ARIES,0.6829246794
+Throughput-first / Variable / Extended,4.0,1.0,10.0,3,Hailo-8,0.6007358983
+Throughput-first / Variable / Extended,4.0,1.0,10.0,4,RTX PRO 6000 Max-Q,0.5297751379
+Throughput-first / Variable / Extended,4.0,1.0,10.0,5,Qualcomm QCS6490,0.4970822610
+Throughput-first / Fixed / Base,4.0,1.0,10.0,1,RTX PRO 6000 Max-Q,0.7957438874
+Throughput-first / Fixed / Base,4.0,1.0,10.0,2,Mobilint-ARIES,0.7111606082
+Throughput-first / Fixed / Base,4.0,1.0,10.0,3,DeepX M1,0.6098663807
+Throughput-first / Fixed / Base,4.0,1.0,10.0,4,Hailo-8,0.5920979567
+Throughput-first / Fixed / Base,4.0,1.0,10.0,5,Qualcomm QCS6490,0.4438220818
+Throughput-first / Fixed / Extended,4.0,1.0,10.0,1,Mobilint-ARIES,0.6979804939
+Throughput-first / Fixed / Extended,4.0,1.0,10.0,2,DeepX M1,0.6878931031
+Throughput-first / Fixed / Extended,4.0,1.0,10.0,3,Hailo-8,0.6524704879
+Throughput-first / Fixed / Extended,4.0,1.0,10.0,4,RTX PRO 6000 Max-Q,0.6365951099
+Throughput-first / Fixed / Extended,4.0,1.0,10.0,5,Qualcomm QCS6490,0.4514061155
+Concurrency-first / Variable / Base,4.0,1.0,10.0,1,RTX PRO 6000 Max-Q,0.6973641932
+Concurrency-first / Variable / Base,4.0,1.0,10.0,2,Mobilint-ARIES,0.6842822705
+Concurrency-first / Variable / Base,4.0,1.0,10.0,3,DeepX M1,0.6555193902
+Concurrency-first / Variable / Base,4.0,1.0,10.0,4,Hailo-8,0.5391079593
+Concurrency-first / Variable / Base,4.0,1.0,10.0,5,Qualcomm QCS6490,0.4575392697
+Concurrency-first / Variable / Extended,4.0,1.0,10.0,1,DeepX M1,0.7244155107
+Concurrency-first / Variable / Extended,4.0,1.0,10.0,2,Mobilint-ARIES,0.6764778237
+Concurrency-first / Variable / Extended,4.0,1.0,10.0,3,Hailo-8,0.6100784900
+Concurrency-first / Variable / Extended,4.0,1.0,10.0,4,RTX PRO 6000 Max-Q,0.5578913546
+Concurrency-first / Variable / Extended,4.0,1.0,10.0,5,Qualcomm QCS6490,0.4623798658
+Concurrency-first / Fixed / Base,4.0,1.0,10.0,1,RTX PRO 6000 Max-Q,0.8072235958
+Concurrency-first / Fixed / Base,4.0,1.0,10.0,2,Mobilint-ARIES,0.7157940255
+Concurrency-first / Fixed / Base,4.0,1.0,10.0,3,DeepX M1,0.6177833245
+Concurrency-first / Fixed / Base,4.0,1.0,10.0,4,Hailo-8,0.5891930384
+Concurrency-first / Fixed / Base,4.0,1.0,10.0,5,Qualcomm QCS6490,0.4199762269
+Concurrency-first / Fixed / Extended,4.0,1.0,10.0,1,Mobilint-ARIES,0.7016872278
+Concurrency-first / Fixed / Extended,4.0,1.0,10.0,2,DeepX M1,0.6942266581
+Concurrency-first / Fixed / Extended,4.0,1.0,10.0,3,Hailo-8,0.6501465533
+Concurrency-first / Fixed / Extended,4.0,1.0,10.0,4,RTX PRO 6000 Max-Q,0.6457788766
+Concurrency-first / Fixed / Extended,4.0,1.0,10.0,5,Qualcomm QCS6490,0.4323294315
+Accuracy-first / Variable / Base,4.0,1.0,15.0,1,Mobilint-ARIES,0.7684016046
+Accuracy-first / Variable / Base,4.0,1.0,15.0,2,DeepX M1,0.7528950815
+Accuracy-first / Variable / Base,4.0,1.0,15.0,3,RTX PRO 6000 Max-Q,0.7436479096
+Accuracy-first / Variable / Base,4.0,1.0,15.0,4,Qualcomm QCS6490,0.6755813649
+Accuracy-first / Variable / Base,4.0,1.0,15.0,5,Hailo-8,0.6256325576
+Accuracy-first / Variable / Extended,4.0,1.0,15.0,1,DeepX M1,0.8023160637
+Accuracy-first / Variable / Extended,4.0,1.0,15.0,2,Mobilint-ARIES,0.7437732910
+Accuracy-first / Variable / Extended,4.0,1.0,15.0,3,Hailo-8,0.6792981686
+Accuracy-first / Variable / Extended,4.0,1.0,15.0,4,Qualcomm QCS6490,0.6368135420
+Accuracy-first / Variable / Extended,4.0,1.0,15.0,5,RTX PRO 6000 Max-Q,0.5949183276
+Accuracy-first / Fixed / Base,4.0,1.0,15.0,1,RTX PRO 6000 Max-Q,0.8446586591
+Accuracy-first / Fixed / Base,4.0,1.0,15.0,2,Mobilint-ARIES,0.7396843931
+Accuracy-first / Fixed / Base,4.0,1.0,15.0,3,DeepX M1,0.6641300120
+Accuracy-first / Fixed / Base,4.0,1.0,15.0,4,Hailo-8,0.6503630219
+Accuracy-first / Fixed / Base,4.0,1.0,15.0,5,Qualcomm QCS6490,0.5322859580
+Accuracy-first / Fixed / Extended,4.0,1.0,15.0,1,DeepX M1,0.7313040081
+Accuracy-first / Fixed / Extended,4.0,1.0,15.0,2,Mobilint-ARIES,0.7207995218
+Accuracy-first / Fixed / Extended,4.0,1.0,15.0,3,Hailo-8,0.6990825400
+Accuracy-first / Fixed / Extended,4.0,1.0,15.0,4,RTX PRO 6000 Max-Q,0.6757269273
+Accuracy-first / Fixed / Extended,4.0,1.0,15.0,5,Qualcomm QCS6490,0.5221772164
+Latency-first / Variable / Base,4.0,1.0,15.0,1,Mobilint-ARIES,0.6855653853
+Latency-first / Variable / Base,4.0,1.0,15.0,2,RTX PRO 6000 Max-Q,0.6530680113
+Latency-first / Variable / Base,4.0,1.0,15.0,3,DeepX M1,0.6447071043
+Latency-first / Variable / Base,4.0,1.0,15.0,4,Qualcomm QCS6490,0.5325977737
+Latency-first / Variable / Base,4.0,1.0,15.0,5,Hailo-8,0.5155516760
+Latency-first / Variable / Extended,4.0,1.0,15.0,1,DeepX M1,0.7157656820
+Latency-first / Variable / Extended,4.0,1.0,15.0,2,Mobilint-ARIES,0.6775043156
+Latency-first / Variable / Extended,4.0,1.0,15.0,3,Hailo-8,0.5912334633
+Latency-first / Variable / Extended,4.0,1.0,15.0,4,RTX PRO 6000 Max-Q,0.5224544090
+Latency-first / Variable / Extended,4.0,1.0,15.0,5,Qualcomm QCS6490,0.5224266690
+Latency-first / Fixed / Base,4.0,1.0,15.0,1,RTX PRO 6000 Max-Q,0.7865929763
+Latency-first / Fixed / Base,4.0,1.0,15.0,2,Mobilint-ARIES,0.7043851535
+Latency-first / Fixed / Base,4.0,1.0,15.0,3,DeepX M1,0.6090506160
+Latency-first / Fixed / Base,4.0,1.0,15.0,4,Hailo-8,0.5802199131
+Latency-first / Fixed / Base,4.0,1.0,15.0,5,Qualcomm QCS6490,0.4755025919
+Latency-first / Fixed / Extended,4.0,1.0,15.0,1,Mobilint-ARIES,0.6925601301
+Latency-first / Fixed / Extended,4.0,1.0,15.0,2,DeepX M1,0.6872404913
+Latency-first / Fixed / Extended,4.0,1.0,15.0,3,Hailo-8,0.6429680530
+Latency-first / Fixed / Extended,4.0,1.0,15.0,4,RTX PRO 6000 Max-Q,0.6292743810
+Latency-first / Fixed / Extended,4.0,1.0,15.0,5,Qualcomm QCS6490,0.4767505236
+Throughput-first / Variable / Base,4.0,1.0,15.0,1,Mobilint-ARIES,0.6923408400
+Throughput-first / Variable / Base,4.0,1.0,15.0,2,RTX PRO 6000 Max-Q,0.6622189224
+Throughput-first / Variable / Base,4.0,1.0,15.0,3,DeepX M1,0.6455228690
+Throughput-first / Variable / Base,4.0,1.0,15.0,4,Hailo-8,0.5274297197
+Throughput-first / Variable / Base,4.0,1.0,15.0,5,Qualcomm QCS6490,0.5009172637
+Throughput-first / Variable / Extended,4.0,1.0,15.0,1,DeepX M1,0.7164182937
+Throughput-first / Variable / Extended,4.0,1.0,15.0,2,Mobilint-ARIES,0.6829246794
+Throughput-first / Variable / Extended,4.0,1.0,15.0,3,Hailo-8,0.6007358983
+Throughput-first / Variable / Extended,4.0,1.0,15.0,4,RTX PRO 6000 Max-Q,0.5297751379
+Throughput-first / Variable / Extended,4.0,1.0,15.0,5,Qualcomm QCS6490,0.4970822610
+Throughput-first / Fixed / Base,4.0,1.0,15.0,1,RTX PRO 6000 Max-Q,0.7957438874
+Throughput-first / Fixed / Base,4.0,1.0,15.0,2,Mobilint-ARIES,0.7111606082
+Throughput-first / Fixed / Base,4.0,1.0,15.0,3,DeepX M1,0.6098663807
+Throughput-first / Fixed / Base,4.0,1.0,15.0,4,Hailo-8,0.5920979567
+Throughput-first / Fixed / Base,4.0,1.0,15.0,5,Qualcomm QCS6490,0.4438220818
+Throughput-first / Fixed / Extended,4.0,1.0,15.0,1,Mobilint-ARIES,0.6979804939
+Throughput-first / Fixed / Extended,4.0,1.0,15.0,2,DeepX M1,0.6878931031
+Throughput-first / Fixed / Extended,4.0,1.0,15.0,3,Hailo-8,0.6524704879
+Throughput-first / Fixed / Extended,4.0,1.0,15.0,4,RTX PRO 6000 Max-Q,0.6365951099
+Throughput-first / Fixed / Extended,4.0,1.0,15.0,5,Qualcomm QCS6490,0.4514061155
+Concurrency-first / Variable / Base,4.0,1.0,15.0,1,RTX PRO 6000 Max-Q,0.6973641932
+Concurrency-first / Variable / Base,4.0,1.0,15.0,2,Mobilint-ARIES,0.6842822705
+Concurrency-first / Variable / Base,4.0,1.0,15.0,3,DeepX M1,0.6555193902
+Concurrency-first / Variable / Base,4.0,1.0,15.0,4,Hailo-8,0.5391079593
+Concurrency-first / Variable / Base,4.0,1.0,15.0,5,Qualcomm QCS6490,0.4575392697
+Concurrency-first / Variable / Extended,4.0,1.0,15.0,1,DeepX M1,0.7244155107
+Concurrency-first / Variable / Extended,4.0,1.0,15.0,2,Mobilint-ARIES,0.6764778237
+Concurrency-first / Variable / Extended,4.0,1.0,15.0,3,Hailo-8,0.6100784900
+Concurrency-first / Variable / Extended,4.0,1.0,15.0,4,RTX PRO 6000 Max-Q,0.5578913546
+Concurrency-first / Variable / Extended,4.0,1.0,15.0,5,Qualcomm QCS6490,0.4623798658
+Concurrency-first / Fixed / Base,4.0,1.0,15.0,1,RTX PRO 6000 Max-Q,0.8072235958
+Concurrency-first / Fixed / Base,4.0,1.0,15.0,2,Mobilint-ARIES,0.7157940255
+Concurrency-first / Fixed / Base,4.0,1.0,15.0,3,DeepX M1,0.6177833245
+Concurrency-first / Fixed / Base,4.0,1.0,15.0,4,Hailo-8,0.5891930384
+Concurrency-first / Fixed / Base,4.0,1.0,15.0,5,Qualcomm QCS6490,0.4199762269
+Concurrency-first / Fixed / Extended,4.0,1.0,15.0,1,Mobilint-ARIES,0.7016872278
+Concurrency-first / Fixed / Extended,4.0,1.0,15.0,2,DeepX M1,0.6942266581
+Concurrency-first / Fixed / Extended,4.0,1.0,15.0,3,Hailo-8,0.6501465533
+Concurrency-first / Fixed / Extended,4.0,1.0,15.0,4,RTX PRO 6000 Max-Q,0.6457788766
+Concurrency-first / Fixed / Extended,4.0,1.0,15.0,5,Qualcomm QCS6490,0.4323294315
+Accuracy-first / Variable / Base,4.0,1.0,20.0,1,Mobilint-ARIES,0.7684016046
+Accuracy-first / Variable / Base,4.0,1.0,20.0,2,DeepX M1,0.7528950815
+Accuracy-first / Variable / Base,4.0,1.0,20.0,3,RTX PRO 6000 Max-Q,0.7436479096
+Accuracy-first / Variable / Base,4.0,1.0,20.0,4,Qualcomm QCS6490,0.6755813649
+Accuracy-first / Variable / Base,4.0,1.0,20.0,5,Hailo-8,0.6256325576
+Accuracy-first / Variable / Extended,4.0,1.0,20.0,1,DeepX M1,0.8023160637
+Accuracy-first / Variable / Extended,4.0,1.0,20.0,2,Mobilint-ARIES,0.7437732910
+Accuracy-first / Variable / Extended,4.0,1.0,20.0,3,Hailo-8,0.6792981686
+Accuracy-first / Variable / Extended,4.0,1.0,20.0,4,Qualcomm QCS6490,0.6368135420
+Accuracy-first / Variable / Extended,4.0,1.0,20.0,5,RTX PRO 6000 Max-Q,0.5949183276
+Accuracy-first / Fixed / Base,4.0,1.0,20.0,1,RTX PRO 6000 Max-Q,0.8446586591
+Accuracy-first / Fixed / Base,4.0,1.0,20.0,2,Mobilint-ARIES,0.7396843931
+Accuracy-first / Fixed / Base,4.0,1.0,20.0,3,DeepX M1,0.6641300120
+Accuracy-first / Fixed / Base,4.0,1.0,20.0,4,Hailo-8,0.6503630219
+Accuracy-first / Fixed / Base,4.0,1.0,20.0,5,Qualcomm QCS6490,0.5322859580
+Accuracy-first / Fixed / Extended,4.0,1.0,20.0,1,DeepX M1,0.7313040081
+Accuracy-first / Fixed / Extended,4.0,1.0,20.0,2,Mobilint-ARIES,0.7207995218
+Accuracy-first / Fixed / Extended,4.0,1.0,20.0,3,Hailo-8,0.6990825400
+Accuracy-first / Fixed / Extended,4.0,1.0,20.0,4,RTX PRO 6000 Max-Q,0.6757269273
+Accuracy-first / Fixed / Extended,4.0,1.0,20.0,5,Qualcomm QCS6490,0.5221772164
+Latency-first / Variable / Base,4.0,1.0,20.0,1,Mobilint-ARIES,0.6855653853
+Latency-first / Variable / Base,4.0,1.0,20.0,2,RTX PRO 6000 Max-Q,0.6530680113
+Latency-first / Variable / Base,4.0,1.0,20.0,3,DeepX M1,0.6447071043
+Latency-first / Variable / Base,4.0,1.0,20.0,4,Qualcomm QCS6490,0.5325977737
+Latency-first / Variable / Base,4.0,1.0,20.0,5,Hailo-8,0.5155516760
+Latency-first / Variable / Extended,4.0,1.0,20.0,1,DeepX M1,0.7157656820
+Latency-first / Variable / Extended,4.0,1.0,20.0,2,Mobilint-ARIES,0.6775043156
+Latency-first / Variable / Extended,4.0,1.0,20.0,3,Hailo-8,0.5912334633
+Latency-first / Variable / Extended,4.0,1.0,20.0,4,RTX PRO 6000 Max-Q,0.5224544090
+Latency-first / Variable / Extended,4.0,1.0,20.0,5,Qualcomm QCS6490,0.5224266690
+Latency-first / Fixed / Base,4.0,1.0,20.0,1,RTX PRO 6000 Max-Q,0.7865929763
+Latency-first / Fixed / Base,4.0,1.0,20.0,2,Mobilint-ARIES,0.7043851535
+Latency-first / Fixed / Base,4.0,1.0,20.0,3,DeepX M1,0.6090506160
+Latency-first / Fixed / Base,4.0,1.0,20.0,4,Hailo-8,0.5802199131
+Latency-first / Fixed / Base,4.0,1.0,20.0,5,Qualcomm QCS6490,0.4755025919
+Latency-first / Fixed / Extended,4.0,1.0,20.0,1,Mobilint-ARIES,0.6925601301
+Latency-first / Fixed / Extended,4.0,1.0,20.0,2,DeepX M1,0.6872404913
+Latency-first / Fixed / Extended,4.0,1.0,20.0,3,Hailo-8,0.6429680530
+Latency-first / Fixed / Extended,4.0,1.0,20.0,4,RTX PRO 6000 Max-Q,0.6292743810
+Latency-first / Fixed / Extended,4.0,1.0,20.0,5,Qualcomm QCS6490,0.4767505236
+Throughput-first / Variable / Base,4.0,1.0,20.0,1,Mobilint-ARIES,0.6923408400
+Throughput-first / Variable / Base,4.0,1.0,20.0,2,RTX PRO 6000 Max-Q,0.6622189224
+Throughput-first / Variable / Base,4.0,1.0,20.0,3,DeepX M1,0.6455228690
+Throughput-first / Variable / Base,4.0,1.0,20.0,4,Hailo-8,0.5274297197
+Throughput-first / Variable / Base,4.0,1.0,20.0,5,Qualcomm QCS6490,0.5009172637
+Throughput-first / Variable / Extended,4.0,1.0,20.0,1,DeepX M1,0.7164182937
+Throughput-first / Variable / Extended,4.0,1.0,20.0,2,Mobilint-ARIES,0.6829246794
+Throughput-first / Variable / Extended,4.0,1.0,20.0,3,Hailo-8,0.6007358983
+Throughput-first / Variable / Extended,4.0,1.0,20.0,4,RTX PRO 6000 Max-Q,0.5297751379
+Throughput-first / Variable / Extended,4.0,1.0,20.0,5,Qualcomm QCS6490,0.4970822610
+Throughput-first / Fixed / Base,4.0,1.0,20.0,1,RTX PRO 6000 Max-Q,0.7957438874
+Throughput-first / Fixed / Base,4.0,1.0,20.0,2,Mobilint-ARIES,0.7111606082
+Throughput-first / Fixed / Base,4.0,1.0,20.0,3,DeepX M1,0.6098663807
+Throughput-first / Fixed / Base,4.0,1.0,20.0,4,Hailo-8,0.5920979567
+Throughput-first / Fixed / Base,4.0,1.0,20.0,5,Qualcomm QCS6490,0.4438220818
+Throughput-first / Fixed / Extended,4.0,1.0,20.0,1,Mobilint-ARIES,0.6979804939
+Throughput-first / Fixed / Extended,4.0,1.0,20.0,2,DeepX M1,0.6878931031
+Throughput-first / Fixed / Extended,4.0,1.0,20.0,3,Hailo-8,0.6524704879
+Throughput-first / Fixed / Extended,4.0,1.0,20.0,4,RTX PRO 6000 Max-Q,0.6365951099
+Throughput-first / Fixed / Extended,4.0,1.0,20.0,5,Qualcomm QCS6490,0.4514061155
+Concurrency-first / Variable / Base,4.0,1.0,20.0,1,RTX PRO 6000 Max-Q,0.6973641932
+Concurrency-first / Variable / Base,4.0,1.0,20.0,2,Mobilint-ARIES,0.6842822705
+Concurrency-first / Variable / Base,4.0,1.0,20.0,3,DeepX M1,0.6555193902
+Concurrency-first / Variable / Base,4.0,1.0,20.0,4,Hailo-8,0.5391079593
+Concurrency-first / Variable / Base,4.0,1.0,20.0,5,Qualcomm QCS6490,0.4575392697
+Concurrency-first / Variable / Extended,4.0,1.0,20.0,1,DeepX M1,0.7244155107
+Concurrency-first / Variable / Extended,4.0,1.0,20.0,2,Mobilint-ARIES,0.6764778237
+Concurrency-first / Variable / Extended,4.0,1.0,20.0,3,Hailo-8,0.6100784900
+Concurrency-first / Variable / Extended,4.0,1.0,20.0,4,RTX PRO 6000 Max-Q,0.5578913546
+Concurrency-first / Variable / Extended,4.0,1.0,20.0,5,Qualcomm QCS6490,0.4623798658
+Concurrency-first / Fixed / Base,4.0,1.0,20.0,1,RTX PRO 6000 Max-Q,0.8072235958
+Concurrency-first / Fixed / Base,4.0,1.0,20.0,2,Mobilint-ARIES,0.7157940255
+Concurrency-first / Fixed / Base,4.0,1.0,20.0,3,DeepX M1,0.6177833245
+Concurrency-first / Fixed / Base,4.0,1.0,20.0,4,Hailo-8,0.5891930384
+Concurrency-first / Fixed / Base,4.0,1.0,20.0,5,Qualcomm QCS6490,0.4199762269
+Concurrency-first / Fixed / Extended,4.0,1.0,20.0,1,Mobilint-ARIES,0.7016872278
+Concurrency-first / Fixed / Extended,4.0,1.0,20.0,2,DeepX M1,0.6942266581
+Concurrency-first / Fixed / Extended,4.0,1.0,20.0,3,Hailo-8,0.6501465533
+Concurrency-first / Fixed / Extended,4.0,1.0,20.0,4,RTX PRO 6000 Max-Q,0.6457788766
+Concurrency-first / Fixed / Extended,4.0,1.0,20.0,5,Qualcomm QCS6490,0.4323294315
+Accuracy-first / Variable / Base,4.0,1.2,10.0,1,Mobilint-ARIES,0.7663873258
+Accuracy-first / Variable / Base,4.0,1.2,10.0,2,DeepX M1,0.7503210754
+Accuracy-first / Variable / Base,4.0,1.2,10.0,3,RTX PRO 6000 Max-Q,0.7417462989
+Accuracy-first / Variable / Base,4.0,1.2,10.0,4,Qualcomm QCS6490,0.6735050240
+Accuracy-first / Variable / Base,4.0,1.2,10.0,5,Hailo-8,0.6204183685
+Accuracy-first / Variable / Extended,4.0,1.2,10.0,1,DeepX M1,0.8002568588
+Accuracy-first / Variable / Extended,4.0,1.2,10.0,2,Mobilint-ARIES,0.7421618680
+Accuracy-first / Variable / Extended,4.0,1.2,10.0,3,Hailo-8,0.6750469533
+Accuracy-first / Variable / Extended,4.0,1.2,10.0,4,Qualcomm QCS6490,0.6323893598
+Accuracy-first / Variable / Extended,4.0,1.2,10.0,5,RTX PRO 6000 Max-Q,0.5933970391
+Accuracy-first / Fixed / Base,4.0,1.2,10.0,1,RTX PRO 6000 Max-Q,0.8418062431
+Accuracy-first / Fixed / Base,4.0,1.2,10.0,2,Mobilint-ARIES,0.7366629749
+Accuracy-first / Fixed / Base,4.0,1.2,10.0,3,DeepX M1,0.6602690029
+Accuracy-first / Fixed / Base,4.0,1.2,10.0,4,Hailo-8,0.6446868410
+Accuracy-first / Fixed / Base,4.0,1.2,10.0,5,Qualcomm QCS6490,0.5299781032
+Accuracy-first / Fixed / Extended,4.0,1.2,10.0,1,DeepX M1,0.7282152008
+Accuracy-first / Fixed / Extended,4.0,1.2,10.0,2,Mobilint-ARIES,0.7183823873
+Accuracy-first / Fixed / Extended,4.0,1.2,10.0,3,Hailo-8,0.6944617313
+Accuracy-first / Fixed / Extended,4.0,1.2,10.0,4,RTX PRO 6000 Max-Q,0.6734449945
+Accuracy-first / Fixed / Extended,4.0,1.2,10.0,5,Qualcomm QCS6490,0.5175678232
+Latency-first / Variable / Base,4.0,1.2,10.0,1,Mobilint-ARIES,0.6795225489
+Latency-first / Variable / Base,4.0,1.2,10.0,2,RTX PRO 6000 Max-Q,0.6473631792
+Latency-first / Variable / Base,4.0,1.2,10.0,3,DeepX M1,0.6369850860
+Latency-first / Variable / Base,4.0,1.2,10.0,4,Qualcomm QCS6490,0.5278416085
+Latency-first / Variable / Base,4.0,1.2,10.0,5,Hailo-8,0.5087595362
+Latency-first / Variable / Extended,4.0,1.2,10.0,1,DeepX M1,0.7095880673
+Latency-first / Variable / Extended,4.0,1.2,10.0,2,Mobilint-ARIES,0.6726700465
+Latency-first / Variable / Extended,4.0,1.2,10.0,3,Hailo-8,0.5857198875
+Latency-first / Variable / Extended,4.0,1.2,10.0,4,RTX PRO 6000 Max-Q,0.5178905434
+Latency-first / Variable / Extended,4.0,1.2,10.0,5,Qualcomm QCS6490,0.5158586275
+Latency-first / Fixed / Base,4.0,1.2,10.0,1,RTX PRO 6000 Max-Q,0.7808881442
+Latency-first / Fixed / Base,4.0,1.2,10.0,2,Mobilint-ARIES,0.6983423171
+Latency-first / Fixed / Base,4.0,1.2,10.0,3,DeepX M1,0.6013285977
+Latency-first / Fixed / Base,4.0,1.2,10.0,4,Hailo-8,0.5718485022
+Latency-first / Fixed / Base,4.0,1.2,10.0,5,Qualcomm QCS6490,0.4696282537
+Latency-first / Fixed / Extended,4.0,1.2,10.0,1,Mobilint-ARIES,0.6877258610
+Latency-first / Fixed / Extended,4.0,1.2,10.0,2,DeepX M1,0.6810628767
+Latency-first / Fixed / Extended,4.0,1.2,10.0,3,Hailo-8,0.6361910603
+Latency-first / Fixed / Extended,4.0,1.2,10.0,4,RTX PRO 6000 Max-Q,0.6247105154
+Latency-first / Fixed / Extended,4.0,1.2,10.0,5,Qualcomm QCS6490,0.4692879436
+Throughput-first / Variable / Base,4.0,1.2,10.0,1,Mobilint-ARIES,0.6893194218
+Throughput-first / Variable / Base,4.0,1.2,10.0,2,RTX PRO 6000 Max-Q,0.6593665064
+Throughput-first / Variable / Base,4.0,1.2,10.0,3,DeepX M1,0.6416618598
+Throughput-first / Variable / Base,4.0,1.2,10.0,4,Hailo-8,0.5243777394
+Throughput-first / Variable / Base,4.0,1.2,10.0,5,Qualcomm QCS6490,0.4994789134
+Throughput-first / Variable / Extended,4.0,1.2,10.0,1,DeepX M1,0.7133294864
+Throughput-first / Variable / Extended,4.0,1.2,10.0,2,Mobilint-ARIES,0.6805075448
+Throughput-first / Variable / Extended,4.0,1.2,10.0,3,Hailo-8,0.5982144501
+Throughput-first / Variable / Extended,4.0,1.2,10.0,4,RTX PRO 6000 Max-Q,0.5274932051
+Throughput-first / Variable / Extended,4.0,1.2,10.0,5,Qualcomm QCS6490,0.4931684714
+Throughput-first / Fixed / Base,4.0,1.2,10.0,1,RTX PRO 6000 Max-Q,0.7928914713
+Throughput-first / Fixed / Base,4.0,1.2,10.0,2,Mobilint-ARIES,0.7081391900
+Throughput-first / Fixed / Base,4.0,1.2,10.0,3,DeepX M1,0.6060053716
+Throughput-first / Fixed / Base,4.0,1.2,10.0,4,Hailo-8,0.5874667053
+Throughput-first / Fixed / Base,4.0,1.2,10.0,5,Qualcomm QCS6490,0.4412655585
+Throughput-first / Fixed / Extended,4.0,1.2,10.0,1,Mobilint-ARIES,0.6955633593
+Throughput-first / Fixed / Extended,4.0,1.2,10.0,2,DeepX M1,0.6848042958
+Throughput-first / Fixed / Extended,4.0,1.2,10.0,3,Hailo-8,0.6486856228
+Throughput-first / Fixed / Extended,4.0,1.2,10.0,4,RTX PRO 6000 Max-Q,0.6343131771
+Throughput-first / Fixed / Extended,4.0,1.2,10.0,5,Qualcomm QCS6490,0.4465977875
+Concurrency-first / Variable / Base,4.0,1.2,10.0,1,RTX PRO 6000 Max-Q,0.6954625825
+Concurrency-first / Variable / Base,4.0,1.2,10.0,2,Mobilint-ARIES,0.6822679917
+Concurrency-first / Variable / Base,4.0,1.2,10.0,3,DeepX M1,0.6529453841
+Concurrency-first / Variable / Base,4.0,1.2,10.0,4,Hailo-8,0.5365179708
+Concurrency-first / Variable / Base,4.0,1.2,10.0,5,Qualcomm QCS6490,0.4563324333
+Concurrency-first / Variable / Extended,4.0,1.2,10.0,1,DeepX M1,0.7223563058
+Concurrency-first / Variable / Extended,4.0,1.2,10.0,2,Mobilint-ARIES,0.6748664007
+Concurrency-first / Variable / Extended,4.0,1.2,10.0,3,Hailo-8,0.6079266352
+Concurrency-first / Variable / Extended,4.0,1.2,10.0,4,RTX PRO 6000 Max-Q,0.5563700660
+Concurrency-first / Variable / Extended,4.0,1.2,10.0,5,Qualcomm QCS6490,0.4586512873
+Concurrency-first / Fixed / Base,4.0,1.2,10.0,1,RTX PRO 6000 Max-Q,0.8053219851
+Concurrency-first / Fixed / Base,4.0,1.2,10.0,2,Mobilint-ARIES,0.7137797467
+Concurrency-first / Fixed / Base,4.0,1.2,10.0,3,DeepX M1,0.6152093184
+Concurrency-first / Fixed / Base,4.0,1.2,10.0,4,Hailo-8,0.5846258200
+Concurrency-first / Fixed / Base,4.0,1.2,10.0,5,Qualcomm QCS6490,0.4168220593
+Concurrency-first / Fixed / Extended,4.0,1.2,10.0,1,Mobilint-ARIES,0.7000758047
+Concurrency-first / Fixed / Extended,4.0,1.2,10.0,2,DeepX M1,0.6921674533
+Concurrency-first / Fixed / Extended,4.0,1.2,10.0,3,Hailo-8,0.6464129146
+Concurrency-first / Fixed / Extended,4.0,1.2,10.0,4,RTX PRO 6000 Max-Q,0.6442575881
+Concurrency-first / Fixed / Extended,4.0,1.2,10.0,5,Qualcomm QCS6490,0.4270429881
+Accuracy-first / Variable / Base,4.0,1.2,15.0,1,Mobilint-ARIES,0.7663873258
+Accuracy-first / Variable / Base,4.0,1.2,15.0,2,DeepX M1,0.7503210754
+Accuracy-first / Variable / Base,4.0,1.2,15.0,3,RTX PRO 6000 Max-Q,0.7417462989
+Accuracy-first / Variable / Base,4.0,1.2,15.0,4,Qualcomm QCS6490,0.6735050240
+Accuracy-first / Variable / Base,4.0,1.2,15.0,5,Hailo-8,0.6204183685
+Accuracy-first / Variable / Extended,4.0,1.2,15.0,1,DeepX M1,0.8002568588
+Accuracy-first / Variable / Extended,4.0,1.2,15.0,2,Mobilint-ARIES,0.7421618680
+Accuracy-first / Variable / Extended,4.0,1.2,15.0,3,Hailo-8,0.6750469533
+Accuracy-first / Variable / Extended,4.0,1.2,15.0,4,Qualcomm QCS6490,0.6323893598
+Accuracy-first / Variable / Extended,4.0,1.2,15.0,5,RTX PRO 6000 Max-Q,0.5933970391
+Accuracy-first / Fixed / Base,4.0,1.2,15.0,1,RTX PRO 6000 Max-Q,0.8418062431
+Accuracy-first / Fixed / Base,4.0,1.2,15.0,2,Mobilint-ARIES,0.7366629749
+Accuracy-first / Fixed / Base,4.0,1.2,15.0,3,DeepX M1,0.6602690029
+Accuracy-first / Fixed / Base,4.0,1.2,15.0,4,Hailo-8,0.6446868410
+Accuracy-first / Fixed / Base,4.0,1.2,15.0,5,Qualcomm QCS6490,0.5299781032
+Accuracy-first / Fixed / Extended,4.0,1.2,15.0,1,DeepX M1,0.7282152008
+Accuracy-first / Fixed / Extended,4.0,1.2,15.0,2,Mobilint-ARIES,0.7183823873
+Accuracy-first / Fixed / Extended,4.0,1.2,15.0,3,Hailo-8,0.6944617313
+Accuracy-first / Fixed / Extended,4.0,1.2,15.0,4,RTX PRO 6000 Max-Q,0.6734449945
+Accuracy-first / Fixed / Extended,4.0,1.2,15.0,5,Qualcomm QCS6490,0.5175678232
+Latency-first / Variable / Base,4.0,1.2,15.0,1,Mobilint-ARIES,0.6795225489
+Latency-first / Variable / Base,4.0,1.2,15.0,2,RTX PRO 6000 Max-Q,0.6473631792
+Latency-first / Variable / Base,4.0,1.2,15.0,3,DeepX M1,0.6369850860
+Latency-first / Variable / Base,4.0,1.2,15.0,4,Qualcomm QCS6490,0.5278416085
+Latency-first / Variable / Base,4.0,1.2,15.0,5,Hailo-8,0.5087595362
+Latency-first / Variable / Extended,4.0,1.2,15.0,1,DeepX M1,0.7095880673
+Latency-first / Variable / Extended,4.0,1.2,15.0,2,Mobilint-ARIES,0.6726700465
+Latency-first / Variable / Extended,4.0,1.2,15.0,3,Hailo-8,0.5857198875
+Latency-first / Variable / Extended,4.0,1.2,15.0,4,RTX PRO 6000 Max-Q,0.5178905434
+Latency-first / Variable / Extended,4.0,1.2,15.0,5,Qualcomm QCS6490,0.5158586275
+Latency-first / Fixed / Base,4.0,1.2,15.0,1,RTX PRO 6000 Max-Q,0.7808881442
+Latency-first / Fixed / Base,4.0,1.2,15.0,2,Mobilint-ARIES,0.6983423171
+Latency-first / Fixed / Base,4.0,1.2,15.0,3,DeepX M1,0.6013285977
+Latency-first / Fixed / Base,4.0,1.2,15.0,4,Hailo-8,0.5718485022
+Latency-first / Fixed / Base,4.0,1.2,15.0,5,Qualcomm QCS6490,0.4696282537
+Latency-first / Fixed / Extended,4.0,1.2,15.0,1,Mobilint-ARIES,0.6877258610
+Latency-first / Fixed / Extended,4.0,1.2,15.0,2,DeepX M1,0.6810628767
+Latency-first / Fixed / Extended,4.0,1.2,15.0,3,Hailo-8,0.6361910603
+Latency-first / Fixed / Extended,4.0,1.2,15.0,4,RTX PRO 6000 Max-Q,0.6247105154
+Latency-first / Fixed / Extended,4.0,1.2,15.0,5,Qualcomm QCS6490,0.4692879436
+Throughput-first / Variable / Base,4.0,1.2,15.0,1,Mobilint-ARIES,0.6893194218
+Throughput-first / Variable / Base,4.0,1.2,15.0,2,RTX PRO 6000 Max-Q,0.6593665064
+Throughput-first / Variable / Base,4.0,1.2,15.0,3,DeepX M1,0.6416618598
+Throughput-first / Variable / Base,4.0,1.2,15.0,4,Hailo-8,0.5243777394
+Throughput-first / Variable / Base,4.0,1.2,15.0,5,Qualcomm QCS6490,0.4994789134
+Throughput-first / Variable / Extended,4.0,1.2,15.0,1,DeepX M1,0.7133294864
+Throughput-first / Variable / Extended,4.0,1.2,15.0,2,Mobilint-ARIES,0.6805075448
+Throughput-first / Variable / Extended,4.0,1.2,15.0,3,Hailo-8,0.5982144501
+Throughput-first / Variable / Extended,4.0,1.2,15.0,4,RTX PRO 6000 Max-Q,0.5274932051
+Throughput-first / Variable / Extended,4.0,1.2,15.0,5,Qualcomm QCS6490,0.4931684714
+Throughput-first / Fixed / Base,4.0,1.2,15.0,1,RTX PRO 6000 Max-Q,0.7928914713
+Throughput-first / Fixed / Base,4.0,1.2,15.0,2,Mobilint-ARIES,0.7081391900
+Throughput-first / Fixed / Base,4.0,1.2,15.0,3,DeepX M1,0.6060053716
+Throughput-first / Fixed / Base,4.0,1.2,15.0,4,Hailo-8,0.5874667053
+Throughput-first / Fixed / Base,4.0,1.2,15.0,5,Qualcomm QCS6490,0.4412655585
+Throughput-first / Fixed / Extended,4.0,1.2,15.0,1,Mobilint-ARIES,0.6955633593
+Throughput-first / Fixed / Extended,4.0,1.2,15.0,2,DeepX M1,0.6848042958
+Throughput-first / Fixed / Extended,4.0,1.2,15.0,3,Hailo-8,0.6486856228
+Throughput-first / Fixed / Extended,4.0,1.2,15.0,4,RTX PRO 6000 Max-Q,0.6343131771
+Throughput-first / Fixed / Extended,4.0,1.2,15.0,5,Qualcomm QCS6490,0.4465977875
+Concurrency-first / Variable / Base,4.0,1.2,15.0,1,RTX PRO 6000 Max-Q,0.6954625825
+Concurrency-first / Variable / Base,4.0,1.2,15.0,2,Mobilint-ARIES,0.6822679917
+Concurrency-first / Variable / Base,4.0,1.2,15.0,3,DeepX M1,0.6529453841
+Concurrency-first / Variable / Base,4.0,1.2,15.0,4,Hailo-8,0.5365179708
+Concurrency-first / Variable / Base,4.0,1.2,15.0,5,Qualcomm QCS6490,0.4563324333
+Concurrency-first / Variable / Extended,4.0,1.2,15.0,1,DeepX M1,0.7223563058
+Concurrency-first / Variable / Extended,4.0,1.2,15.0,2,Mobilint-ARIES,0.6748664007
+Concurrency-first / Variable / Extended,4.0,1.2,15.0,3,Hailo-8,0.6079266352
+Concurrency-first / Variable / Extended,4.0,1.2,15.0,4,RTX PRO 6000 Max-Q,0.5563700660
+Concurrency-first / Variable / Extended,4.0,1.2,15.0,5,Qualcomm QCS6490,0.4586512873
+Concurrency-first / Fixed / Base,4.0,1.2,15.0,1,RTX PRO 6000 Max-Q,0.8053219851
+Concurrency-first / Fixed / Base,4.0,1.2,15.0,2,Mobilint-ARIES,0.7137797467
+Concurrency-first / Fixed / Base,4.0,1.2,15.0,3,DeepX M1,0.6152093184
+Concurrency-first / Fixed / Base,4.0,1.2,15.0,4,Hailo-8,0.5846258200
+Concurrency-first / Fixed / Base,4.0,1.2,15.0,5,Qualcomm QCS6490,0.4168220593
+Concurrency-first / Fixed / Extended,4.0,1.2,15.0,1,Mobilint-ARIES,0.7000758047
+Concurrency-first / Fixed / Extended,4.0,1.2,15.0,2,DeepX M1,0.6921674533
+Concurrency-first / Fixed / Extended,4.0,1.2,15.0,3,Hailo-8,0.6464129146
+Concurrency-first / Fixed / Extended,4.0,1.2,15.0,4,RTX PRO 6000 Max-Q,0.6442575881
+Concurrency-first / Fixed / Extended,4.0,1.2,15.0,5,Qualcomm QCS6490,0.4270429881
+Accuracy-first / Variable / Base,4.0,1.2,20.0,1,Mobilint-ARIES,0.7663873258
+Accuracy-first / Variable / Base,4.0,1.2,20.0,2,DeepX M1,0.7503210754
+Accuracy-first / Variable / Base,4.0,1.2,20.0,3,RTX PRO 6000 Max-Q,0.7417462989
+Accuracy-first / Variable / Base,4.0,1.2,20.0,4,Qualcomm QCS6490,0.6735050240
+Accuracy-first / Variable / Base,4.0,1.2,20.0,5,Hailo-8,0.6204183685
+Accuracy-first / Variable / Extended,4.0,1.2,20.0,1,DeepX M1,0.8002568588
+Accuracy-first / Variable / Extended,4.0,1.2,20.0,2,Mobilint-ARIES,0.7421618680
+Accuracy-first / Variable / Extended,4.0,1.2,20.0,3,Hailo-8,0.6750469533
+Accuracy-first / Variable / Extended,4.0,1.2,20.0,4,Qualcomm QCS6490,0.6323893598
+Accuracy-first / Variable / Extended,4.0,1.2,20.0,5,RTX PRO 6000 Max-Q,0.5933970391
+Accuracy-first / Fixed / Base,4.0,1.2,20.0,1,RTX PRO 6000 Max-Q,0.8418062431
+Accuracy-first / Fixed / Base,4.0,1.2,20.0,2,Mobilint-ARIES,0.7366629749
+Accuracy-first / Fixed / Base,4.0,1.2,20.0,3,DeepX M1,0.6602690029
+Accuracy-first / Fixed / Base,4.0,1.2,20.0,4,Hailo-8,0.6446868410
+Accuracy-first / Fixed / Base,4.0,1.2,20.0,5,Qualcomm QCS6490,0.5299781032
+Accuracy-first / Fixed / Extended,4.0,1.2,20.0,1,DeepX M1,0.7282152008
+Accuracy-first / Fixed / Extended,4.0,1.2,20.0,2,Mobilint-ARIES,0.7183823873
+Accuracy-first / Fixed / Extended,4.0,1.2,20.0,3,Hailo-8,0.6944617313
+Accuracy-first / Fixed / Extended,4.0,1.2,20.0,4,RTX PRO 6000 Max-Q,0.6734449945
+Accuracy-first / Fixed / Extended,4.0,1.2,20.0,5,Qualcomm QCS6490,0.5175678232
+Latency-first / Variable / Base,4.0,1.2,20.0,1,Mobilint-ARIES,0.6795225489
+Latency-first / Variable / Base,4.0,1.2,20.0,2,RTX PRO 6000 Max-Q,0.6473631792
+Latency-first / Variable / Base,4.0,1.2,20.0,3,DeepX M1,0.6369850860
+Latency-first / Variable / Base,4.0,1.2,20.0,4,Qualcomm QCS6490,0.5278416085
+Latency-first / Variable / Base,4.0,1.2,20.0,5,Hailo-8,0.5087595362
+Latency-first / Variable / Extended,4.0,1.2,20.0,1,DeepX M1,0.7095880673
+Latency-first / Variable / Extended,4.0,1.2,20.0,2,Mobilint-ARIES,0.6726700465
+Latency-first / Variable / Extended,4.0,1.2,20.0,3,Hailo-8,0.5857198875
+Latency-first / Variable / Extended,4.0,1.2,20.0,4,RTX PRO 6000 Max-Q,0.5178905434
+Latency-first / Variable / Extended,4.0,1.2,20.0,5,Qualcomm QCS6490,0.5158586275
+Latency-first / Fixed / Base,4.0,1.2,20.0,1,RTX PRO 6000 Max-Q,0.7808881442
+Latency-first / Fixed / Base,4.0,1.2,20.0,2,Mobilint-ARIES,0.6983423171
+Latency-first / Fixed / Base,4.0,1.2,20.0,3,DeepX M1,0.6013285977
+Latency-first / Fixed / Base,4.0,1.2,20.0,4,Hailo-8,0.5718485022
+Latency-first / Fixed / Base,4.0,1.2,20.0,5,Qualcomm QCS6490,0.4696282537
+Latency-first / Fixed / Extended,4.0,1.2,20.0,1,Mobilint-ARIES,0.6877258610
+Latency-first / Fixed / Extended,4.0,1.2,20.0,2,DeepX M1,0.6810628767
+Latency-first / Fixed / Extended,4.0,1.2,20.0,3,Hailo-8,0.6361910603
+Latency-first / Fixed / Extended,4.0,1.2,20.0,4,RTX PRO 6000 Max-Q,0.6247105154
+Latency-first / Fixed / Extended,4.0,1.2,20.0,5,Qualcomm QCS6490,0.4692879436
+Throughput-first / Variable / Base,4.0,1.2,20.0,1,Mobilint-ARIES,0.6893194218
+Throughput-first / Variable / Base,4.0,1.2,20.0,2,RTX PRO 6000 Max-Q,0.6593665064
+Throughput-first / Variable / Base,4.0,1.2,20.0,3,DeepX M1,0.6416618598
+Throughput-first / Variable / Base,4.0,1.2,20.0,4,Hailo-8,0.5243777394
+Throughput-first / Variable / Base,4.0,1.2,20.0,5,Qualcomm QCS6490,0.4994789134
+Throughput-first / Variable / Extended,4.0,1.2,20.0,1,DeepX M1,0.7133294864
+Throughput-first / Variable / Extended,4.0,1.2,20.0,2,Mobilint-ARIES,0.6805075448
+Throughput-first / Variable / Extended,4.0,1.2,20.0,3,Hailo-8,0.5982144501
+Throughput-first / Variable / Extended,4.0,1.2,20.0,4,RTX PRO 6000 Max-Q,0.5274932051
+Throughput-first / Variable / Extended,4.0,1.2,20.0,5,Qualcomm QCS6490,0.4931684714
+Throughput-first / Fixed / Base,4.0,1.2,20.0,1,RTX PRO 6000 Max-Q,0.7928914713
+Throughput-first / Fixed / Base,4.0,1.2,20.0,2,Mobilint-ARIES,0.7081391900
+Throughput-first / Fixed / Base,4.0,1.2,20.0,3,DeepX M1,0.6060053716
+Throughput-first / Fixed / Base,4.0,1.2,20.0,4,Hailo-8,0.5874667053
+Throughput-first / Fixed / Base,4.0,1.2,20.0,5,Qualcomm QCS6490,0.4412655585
+Throughput-first / Fixed / Extended,4.0,1.2,20.0,1,Mobilint-ARIES,0.6955633593
+Throughput-first / Fixed / Extended,4.0,1.2,20.0,2,DeepX M1,0.6848042958
+Throughput-first / Fixed / Extended,4.0,1.2,20.0,3,Hailo-8,0.6486856228
+Throughput-first / Fixed / Extended,4.0,1.2,20.0,4,RTX PRO 6000 Max-Q,0.6343131771
+Throughput-first / Fixed / Extended,4.0,1.2,20.0,5,Qualcomm QCS6490,0.4465977875
+Concurrency-first / Variable / Base,4.0,1.2,20.0,1,RTX PRO 6000 Max-Q,0.6954625825
+Concurrency-first / Variable / Base,4.0,1.2,20.0,2,Mobilint-ARIES,0.6822679917
+Concurrency-first / Variable / Base,4.0,1.2,20.0,3,DeepX M1,0.6529453841
+Concurrency-first / Variable / Base,4.0,1.2,20.0,4,Hailo-8,0.5365179708
+Concurrency-first / Variable / Base,4.0,1.2,20.0,5,Qualcomm QCS6490,0.4563324333
+Concurrency-first / Variable / Extended,4.0,1.2,20.0,1,DeepX M1,0.7223563058
+Concurrency-first / Variable / Extended,4.0,1.2,20.0,2,Mobilint-ARIES,0.6748664007
+Concurrency-first / Variable / Extended,4.0,1.2,20.0,3,Hailo-8,0.6079266352
+Concurrency-first / Variable / Extended,4.0,1.2,20.0,4,RTX PRO 6000 Max-Q,0.5563700660
+Concurrency-first / Variable / Extended,4.0,1.2,20.0,5,Qualcomm QCS6490,0.4586512873
+Concurrency-first / Fixed / Base,4.0,1.2,20.0,1,RTX PRO 6000 Max-Q,0.8053219851
+Concurrency-first / Fixed / Base,4.0,1.2,20.0,2,Mobilint-ARIES,0.7137797467
+Concurrency-first / Fixed / Base,4.0,1.2,20.0,3,DeepX M1,0.6152093184
+Concurrency-first / Fixed / Base,4.0,1.2,20.0,4,Hailo-8,0.5846258200
+Concurrency-first / Fixed / Base,4.0,1.2,20.0,5,Qualcomm QCS6490,0.4168220593
+Concurrency-first / Fixed / Extended,4.0,1.2,20.0,1,Mobilint-ARIES,0.7000758047
+Concurrency-first / Fixed / Extended,4.0,1.2,20.0,2,DeepX M1,0.6921674533
+Concurrency-first / Fixed / Extended,4.0,1.2,20.0,3,Hailo-8,0.6464129146
+Concurrency-first / Fixed / Extended,4.0,1.2,20.0,4,RTX PRO 6000 Max-Q,0.6442575881
+Concurrency-first / Fixed / Extended,4.0,1.2,20.0,5,Qualcomm QCS6490,0.4270429881
+Accuracy-first / Variable / Base,6.0,0.8,10.0,1,Mobilint-ARIES,0.7882146115
+Accuracy-first / Variable / Base,6.0,0.8,10.0,2,DeepX M1,0.7698723237
+Accuracy-first / Variable / Base,6.0,0.8,10.0,3,RTX PRO 6000 Max-Q,0.7457460750
+Accuracy-first / Variable / Base,6.0,0.8,10.0,4,Qualcomm QCS6490,0.6958541509
+Accuracy-first / Variable / Base,6.0,0.8,10.0,5,Hailo-8,0.6374803694
+Accuracy-first / Variable / Extended,6.0,0.8,10.0,1,DeepX M1,0.8158978576
+Accuracy-first / Variable / Extended,6.0,0.8,10.0,2,Mobilint-ARIES,0.7602554826
+Accuracy-first / Variable / Extended,6.0,0.8,10.0,3,Hailo-8,0.6882206877
+Accuracy-first / Variable / Extended,6.0,0.8,10.0,4,Qualcomm QCS6490,0.6453950312
+Accuracy-first / Variable / Extended,6.0,0.8,10.0,5,RTX PRO 6000 Max-Q,0.5965968600
+Accuracy-first / Fixed / Base,6.0,0.8,10.0,1,RTX PRO 6000 Max-Q,0.8478059074
+Accuracy-first / Fixed / Base,6.0,0.8,10.0,2,Mobilint-ARIES,0.7607553498
+Accuracy-first / Fixed / Base,6.0,0.8,10.0,3,DeepX M1,0.6830685955
+Accuracy-first / Fixed / Base,6.0,0.8,10.0,4,Hailo-8,0.6630274712
+Accuracy-first / Fixed / Base,6.0,0.8,10.0,5,Qualcomm QCS6490,0.5504853247
+Accuracy-first / Fixed / Extended,6.0,0.8,10.0,1,DeepX M1,0.7464548750
+Accuracy-first / Fixed / Extended,6.0,0.8,10.0,2,Mobilint-ARIES,0.7382880732
+Accuracy-first / Fixed / Extended,6.0,0.8,10.0,3,Hailo-8,0.7086583691
+Accuracy-first / Fixed / Extended,6.0,0.8,10.0,4,RTX PRO 6000 Max-Q,0.6782447259
+Accuracy-first / Fixed / Extended,6.0,0.8,10.0,5,Qualcomm QCS6490,0.5290999702
+Latency-first / Variable / Base,6.0,0.8,10.0,1,Mobilint-ARIES,0.6988853955
+Latency-first / Variable / Base,6.0,0.8,10.0,2,DeepX M1,0.6600707661
+Latency-first / Variable / Base,6.0,0.8,10.0,3,RTX PRO 6000 Max-Q,0.6593625078
+Latency-first / Variable / Base,6.0,0.8,10.0,4,Qualcomm QCS6490,0.5381179872
+Latency-first / Variable / Base,6.0,0.8,10.0,5,Hailo-8,0.5278762173
+Latency-first / Variable / Extended,6.0,0.8,10.0,1,DeepX M1,0.7280566115
+Latency-first / Variable / Extended,6.0,0.8,10.0,2,Mobilint-ARIES,0.6887921098
+Latency-first / Variable / Extended,6.0,0.8,10.0,3,Hailo-8,0.6005373660
+Latency-first / Variable / Extended,6.0,0.8,10.0,4,RTX PRO 6000 Max-Q,0.5274900062
+Latency-first / Variable / Extended,6.0,0.8,10.0,5,Qualcomm QCS6490,0.5192061002
+Latency-first / Fixed / Base,6.0,0.8,10.0,1,RTX PRO 6000 Max-Q,0.7928874727
+Latency-first / Fixed / Base,6.0,0.8,10.0,2,Mobilint-ARIES,0.7216137212
+Latency-first / Fixed / Base,6.0,0.8,10.0,3,DeepX M1,0.6286895207
+Latency-first / Fixed / Base,6.0,0.8,10.0,4,Hailo-8,0.5981001128
+Latency-first / Fixed / Base,6.0,0.8,10.0,5,Qualcomm QCS6490,0.4885834170
+Latency-first / Fixed / Extended,6.0,0.8,10.0,1,Mobilint-ARIES,0.7069747703
+Latency-first / Fixed / Extended,6.0,0.8,10.0,2,DeepX M1,0.7029516151
+Latency-first / Fixed / Extended,6.0,0.8,10.0,3,Hailo-8,0.6567164824
+Latency-first / Fixed / Extended,6.0,0.8,10.0,4,RTX PRO 6000 Max-Q,0.6343099782
+Latency-first / Fixed / Extended,6.0,0.8,10.0,5,Qualcomm QCS6490,0.4795784441
+Throughput-first / Variable / Base,6.0,0.8,10.0,1,Mobilint-ARIES,0.7024392671
+Throughput-first / Variable / Base,6.0,0.8,10.0,2,RTX PRO 6000 Max-Q,0.6653661706
+Throughput-first / Variable / Base,6.0,0.8,10.0,3,DeepX M1,0.6569723039
+Throughput-first / Variable / Base,6.0,0.8,10.0,4,Hailo-8,0.5350208000
+Throughput-first / Variable / Base,6.0,0.8,10.0,5,Qualcomm QCS6490,0.5038480798
+Throughput-first / Variable / Extended,6.0,0.8,10.0,1,DeepX M1,0.7255778417
+Throughput-first / Variable / Extended,6.0,0.8,10.0,2,Mobilint-ARIES,0.6916352070
+Throughput-first / Variable / Extended,6.0,0.8,10.0,3,Hailo-8,0.6062530322
+Throughput-first / Variable / Extended,6.0,0.8,10.0,4,RTX PRO 6000 Max-Q,0.5322929365
+Throughput-first / Variable / Extended,6.0,0.8,10.0,5,Qualcomm QCS6490,0.4917901744
+Throughput-first / Fixed / Base,6.0,0.8,10.0,1,RTX PRO 6000 Max-Q,0.7988911356
+Throughput-first / Fixed / Base,6.0,0.8,10.0,2,Mobilint-ARIES,0.7251675929
+Throughput-first / Fixed / Base,6.0,0.8,10.0,3,DeepX M1,0.6255910585
+Throughput-first / Fixed / Base,6.0,0.8,10.0,4,Hailo-8,0.6052446956
+Throughput-first / Fixed / Base,6.0,0.8,10.0,5,Qualcomm QCS6490,0.4543135097
+Throughput-first / Fixed / Extended,6.0,0.8,10.0,1,Mobilint-ARIES,0.7098178676
+Throughput-first / Fixed / Extended,6.0,0.8,10.0,2,DeepX M1,0.7004728454
+Throughput-first / Fixed / Extended,6.0,0.8,10.0,3,Hailo-8,0.6624321486
+Throughput-first / Fixed / Extended,6.0,0.8,10.0,4,RTX PRO 6000 Max-Q,0.6391129085
+Throughput-first / Fixed / Extended,6.0,0.8,10.0,5,Qualcomm QCS6490,0.4521625182
+Concurrency-first / Variable / Base,6.0,0.8,10.0,1,RTX PRO 6000 Max-Q,0.6994623587
+Concurrency-first / Variable / Base,6.0,0.8,10.0,2,Mobilint-ARIES,0.6931227478
+Concurrency-first / Variable / Base,6.0,0.8,10.0,3,DeepX M1,0.6650074839
+Concurrency-first / Variable / Base,6.0,0.8,10.0,4,Hailo-8,0.5458824021
+Concurrency-first / Variable / Base,6.0,0.8,10.0,5,Qualcomm QCS6490,0.4625435052
+Concurrency-first / Variable / Extended,6.0,0.8,10.0,1,DeepX M1,0.7320059857
+Concurrency-first / Variable / Extended,6.0,0.8,10.0,2,Mobilint-ARIES,0.6841819916
+Concurrency-first / Variable / Extended,6.0,0.8,10.0,3,Hailo-8,0.6149423138
+Concurrency-first / Variable / Extended,6.0,0.8,10.0,4,RTX PRO 6000 Max-Q,0.5595698870
+Concurrency-first / Variable / Extended,6.0,0.8,10.0,5,Qualcomm QCS6490,0.4587465146
+Concurrency-first / Fixed / Base,6.0,0.8,10.0,1,RTX PRO 6000 Max-Q,0.8093217613
+Concurrency-first / Fixed / Base,6.0,0.8,10.0,2,Mobilint-ARIES,0.7269346718
+Concurrency-first / Fixed / Base,6.0,0.8,10.0,3,DeepX M1,0.6319678964
+Concurrency-first / Fixed / Base,6.0,0.8,10.0,4,Hailo-8,0.6046689775
+Concurrency-first / Fixed / Base,6.0,0.8,10.0,5,Qualcomm QCS6490,0.4329568356
+Concurrency-first / Fixed / Extended,6.0,0.8,10.0,1,Mobilint-ARIES,0.7112315307
+Concurrency-first / Fixed / Extended,6.0,0.8,10.0,2,DeepX M1,0.7055743157
+Concurrency-first / Fixed / Extended,6.0,0.8,10.0,3,Hailo-8,0.6619715742
+Concurrency-first / Fixed / Extended,6.0,0.8,10.0,4,RTX PRO 6000 Max-Q,0.6474574090
+Concurrency-first / Fixed / Extended,6.0,0.8,10.0,5,Qualcomm QCS6490,0.4350771790
+Accuracy-first / Variable / Base,6.0,0.8,15.0,1,Mobilint-ARIES,0.7882146115
+Accuracy-first / Variable / Base,6.0,0.8,15.0,2,DeepX M1,0.7698723237
+Accuracy-first / Variable / Base,6.0,0.8,15.0,3,RTX PRO 6000 Max-Q,0.7457460750
+Accuracy-first / Variable / Base,6.0,0.8,15.0,4,Qualcomm QCS6490,0.6958541509
+Accuracy-first / Variable / Base,6.0,0.8,15.0,5,Hailo-8,0.6374803694
+Accuracy-first / Variable / Extended,6.0,0.8,15.0,1,DeepX M1,0.8158978576
+Accuracy-first / Variable / Extended,6.0,0.8,15.0,2,Mobilint-ARIES,0.7602554826
+Accuracy-first / Variable / Extended,6.0,0.8,15.0,3,Hailo-8,0.6882206877
+Accuracy-first / Variable / Extended,6.0,0.8,15.0,4,Qualcomm QCS6490,0.6453950312
+Accuracy-first / Variable / Extended,6.0,0.8,15.0,5,RTX PRO 6000 Max-Q,0.5965968600
+Accuracy-first / Fixed / Base,6.0,0.8,15.0,1,RTX PRO 6000 Max-Q,0.8478059074
+Accuracy-first / Fixed / Base,6.0,0.8,15.0,2,Mobilint-ARIES,0.7607553498
+Accuracy-first / Fixed / Base,6.0,0.8,15.0,3,DeepX M1,0.6830685955
+Accuracy-first / Fixed / Base,6.0,0.8,15.0,4,Hailo-8,0.6630274712
+Accuracy-first / Fixed / Base,6.0,0.8,15.0,5,Qualcomm QCS6490,0.5504853247
+Accuracy-first / Fixed / Extended,6.0,0.8,15.0,1,DeepX M1,0.7464548750
+Accuracy-first / Fixed / Extended,6.0,0.8,15.0,2,Mobilint-ARIES,0.7382880732
+Accuracy-first / Fixed / Extended,6.0,0.8,15.0,3,Hailo-8,0.7086583691
+Accuracy-first / Fixed / Extended,6.0,0.8,15.0,4,RTX PRO 6000 Max-Q,0.6782447259
+Accuracy-first / Fixed / Extended,6.0,0.8,15.0,5,Qualcomm QCS6490,0.5290999702
+Latency-first / Variable / Base,6.0,0.8,15.0,1,Mobilint-ARIES,0.6988853955
+Latency-first / Variable / Base,6.0,0.8,15.0,2,DeepX M1,0.6600707661
+Latency-first / Variable / Base,6.0,0.8,15.0,3,RTX PRO 6000 Max-Q,0.6593625078
+Latency-first / Variable / Base,6.0,0.8,15.0,4,Qualcomm QCS6490,0.5381179872
+Latency-first / Variable / Base,6.0,0.8,15.0,5,Hailo-8,0.5278762173
+Latency-first / Variable / Extended,6.0,0.8,15.0,1,DeepX M1,0.7280566115
+Latency-first / Variable / Extended,6.0,0.8,15.0,2,Mobilint-ARIES,0.6887921098
+Latency-first / Variable / Extended,6.0,0.8,15.0,3,Hailo-8,0.6005373660
+Latency-first / Variable / Extended,6.0,0.8,15.0,4,RTX PRO 6000 Max-Q,0.5274900062
+Latency-first / Variable / Extended,6.0,0.8,15.0,5,Qualcomm QCS6490,0.5192061002
+Latency-first / Fixed / Base,6.0,0.8,15.0,1,RTX PRO 6000 Max-Q,0.7928874727
+Latency-first / Fixed / Base,6.0,0.8,15.0,2,Mobilint-ARIES,0.7216137212
+Latency-first / Fixed / Base,6.0,0.8,15.0,3,DeepX M1,0.6286895207
+Latency-first / Fixed / Base,6.0,0.8,15.0,4,Hailo-8,0.5981001128
+Latency-first / Fixed / Base,6.0,0.8,15.0,5,Qualcomm QCS6490,0.4885834170
+Latency-first / Fixed / Extended,6.0,0.8,15.0,1,Mobilint-ARIES,0.7069747703
+Latency-first / Fixed / Extended,6.0,0.8,15.0,2,DeepX M1,0.7029516151
+Latency-first / Fixed / Extended,6.0,0.8,15.0,3,Hailo-8,0.6567164824
+Latency-first / Fixed / Extended,6.0,0.8,15.0,4,RTX PRO 6000 Max-Q,0.6343099782
+Latency-first / Fixed / Extended,6.0,0.8,15.0,5,Qualcomm QCS6490,0.4795784441
+Throughput-first / Variable / Base,6.0,0.8,15.0,1,Mobilint-ARIES,0.7024392671
+Throughput-first / Variable / Base,6.0,0.8,15.0,2,RTX PRO 6000 Max-Q,0.6653661706
+Throughput-first / Variable / Base,6.0,0.8,15.0,3,DeepX M1,0.6569723039
+Throughput-first / Variable / Base,6.0,0.8,15.0,4,Hailo-8,0.5350208000
+Throughput-first / Variable / Base,6.0,0.8,15.0,5,Qualcomm QCS6490,0.5038480798
+Throughput-first / Variable / Extended,6.0,0.8,15.0,1,DeepX M1,0.7255778417
+Throughput-first / Variable / Extended,6.0,0.8,15.0,2,Mobilint-ARIES,0.6916352070
+Throughput-first / Variable / Extended,6.0,0.8,15.0,3,Hailo-8,0.6062530322
+Throughput-first / Variable / Extended,6.0,0.8,15.0,4,RTX PRO 6000 Max-Q,0.5322929365
+Throughput-first / Variable / Extended,6.0,0.8,15.0,5,Qualcomm QCS6490,0.4917901744
+Throughput-first / Fixed / Base,6.0,0.8,15.0,1,RTX PRO 6000 Max-Q,0.7988911356
+Throughput-first / Fixed / Base,6.0,0.8,15.0,2,Mobilint-ARIES,0.7251675929
+Throughput-first / Fixed / Base,6.0,0.8,15.0,3,DeepX M1,0.6255910585
+Throughput-first / Fixed / Base,6.0,0.8,15.0,4,Hailo-8,0.6052446956
+Throughput-first / Fixed / Base,6.0,0.8,15.0,5,Qualcomm QCS6490,0.4543135097
+Throughput-first / Fixed / Extended,6.0,0.8,15.0,1,Mobilint-ARIES,0.7098178676
+Throughput-first / Fixed / Extended,6.0,0.8,15.0,2,DeepX M1,0.7004728454
+Throughput-first / Fixed / Extended,6.0,0.8,15.0,3,Hailo-8,0.6624321486
+Throughput-first / Fixed / Extended,6.0,0.8,15.0,4,RTX PRO 6000 Max-Q,0.6391129085
+Throughput-first / Fixed / Extended,6.0,0.8,15.0,5,Qualcomm QCS6490,0.4521625182
+Concurrency-first / Variable / Base,6.0,0.8,15.0,1,RTX PRO 6000 Max-Q,0.6994623587
+Concurrency-first / Variable / Base,6.0,0.8,15.0,2,Mobilint-ARIES,0.6931227478
+Concurrency-first / Variable / Base,6.0,0.8,15.0,3,DeepX M1,0.6650074839
+Concurrency-first / Variable / Base,6.0,0.8,15.0,4,Hailo-8,0.5458824021
+Concurrency-first / Variable / Base,6.0,0.8,15.0,5,Qualcomm QCS6490,0.4625435052
+Concurrency-first / Variable / Extended,6.0,0.8,15.0,1,DeepX M1,0.7320059857
+Concurrency-first / Variable / Extended,6.0,0.8,15.0,2,Mobilint-ARIES,0.6841819916
+Concurrency-first / Variable / Extended,6.0,0.8,15.0,3,Hailo-8,0.6149423138
+Concurrency-first / Variable / Extended,6.0,0.8,15.0,4,RTX PRO 6000 Max-Q,0.5595698870
+Concurrency-first / Variable / Extended,6.0,0.8,15.0,5,Qualcomm QCS6490,0.4587465146
+Concurrency-first / Fixed / Base,6.0,0.8,15.0,1,RTX PRO 6000 Max-Q,0.8093217613
+Concurrency-first / Fixed / Base,6.0,0.8,15.0,2,Mobilint-ARIES,0.7269346718
+Concurrency-first / Fixed / Base,6.0,0.8,15.0,3,DeepX M1,0.6319678964
+Concurrency-first / Fixed / Base,6.0,0.8,15.0,4,Hailo-8,0.6046689775
+Concurrency-first / Fixed / Base,6.0,0.8,15.0,5,Qualcomm QCS6490,0.4329568356
+Concurrency-first / Fixed / Extended,6.0,0.8,15.0,1,Mobilint-ARIES,0.7112315307
+Concurrency-first / Fixed / Extended,6.0,0.8,15.0,2,DeepX M1,0.7055743157
+Concurrency-first / Fixed / Extended,6.0,0.8,15.0,3,Hailo-8,0.6619715742
+Concurrency-first / Fixed / Extended,6.0,0.8,15.0,4,RTX PRO 6000 Max-Q,0.6474574090
+Concurrency-first / Fixed / Extended,6.0,0.8,15.0,5,Qualcomm QCS6490,0.4350771790
+Accuracy-first / Variable / Base,6.0,0.8,20.0,1,Mobilint-ARIES,0.7882146115
+Accuracy-first / Variable / Base,6.0,0.8,20.0,2,DeepX M1,0.7698723237
+Accuracy-first / Variable / Base,6.0,0.8,20.0,3,RTX PRO 6000 Max-Q,0.7457460750
+Accuracy-first / Variable / Base,6.0,0.8,20.0,4,Qualcomm QCS6490,0.6958541509
+Accuracy-first / Variable / Base,6.0,0.8,20.0,5,Hailo-8,0.6374803694
+Accuracy-first / Variable / Extended,6.0,0.8,20.0,1,DeepX M1,0.8158978576
+Accuracy-first / Variable / Extended,6.0,0.8,20.0,2,Mobilint-ARIES,0.7602554826
+Accuracy-first / Variable / Extended,6.0,0.8,20.0,3,Hailo-8,0.6882206877
+Accuracy-first / Variable / Extended,6.0,0.8,20.0,4,Qualcomm QCS6490,0.6453950312
+Accuracy-first / Variable / Extended,6.0,0.8,20.0,5,RTX PRO 6000 Max-Q,0.5965968600
+Accuracy-first / Fixed / Base,6.0,0.8,20.0,1,RTX PRO 6000 Max-Q,0.8478059074
+Accuracy-first / Fixed / Base,6.0,0.8,20.0,2,Mobilint-ARIES,0.7607553498
+Accuracy-first / Fixed / Base,6.0,0.8,20.0,3,DeepX M1,0.6830685955
+Accuracy-first / Fixed / Base,6.0,0.8,20.0,4,Hailo-8,0.6630274712
+Accuracy-first / Fixed / Base,6.0,0.8,20.0,5,Qualcomm QCS6490,0.5504853247
+Accuracy-first / Fixed / Extended,6.0,0.8,20.0,1,DeepX M1,0.7464548750
+Accuracy-first / Fixed / Extended,6.0,0.8,20.0,2,Mobilint-ARIES,0.7382880732
+Accuracy-first / Fixed / Extended,6.0,0.8,20.0,3,Hailo-8,0.7086583691
+Accuracy-first / Fixed / Extended,6.0,0.8,20.0,4,RTX PRO 6000 Max-Q,0.6782447259
+Accuracy-first / Fixed / Extended,6.0,0.8,20.0,5,Qualcomm QCS6490,0.5290999702
+Latency-first / Variable / Base,6.0,0.8,20.0,1,Mobilint-ARIES,0.6988853955
+Latency-first / Variable / Base,6.0,0.8,20.0,2,DeepX M1,0.6600707661
+Latency-first / Variable / Base,6.0,0.8,20.0,3,RTX PRO 6000 Max-Q,0.6593625078
+Latency-first / Variable / Base,6.0,0.8,20.0,4,Qualcomm QCS6490,0.5381179872
+Latency-first / Variable / Base,6.0,0.8,20.0,5,Hailo-8,0.5278762173
+Latency-first / Variable / Extended,6.0,0.8,20.0,1,DeepX M1,0.7280566115
+Latency-first / Variable / Extended,6.0,0.8,20.0,2,Mobilint-ARIES,0.6887921098
+Latency-first / Variable / Extended,6.0,0.8,20.0,3,Hailo-8,0.6005373660
+Latency-first / Variable / Extended,6.0,0.8,20.0,4,RTX PRO 6000 Max-Q,0.5274900062
+Latency-first / Variable / Extended,6.0,0.8,20.0,5,Qualcomm QCS6490,0.5192061002
+Latency-first / Fixed / Base,6.0,0.8,20.0,1,RTX PRO 6000 Max-Q,0.7928874727
+Latency-first / Fixed / Base,6.0,0.8,20.0,2,Mobilint-ARIES,0.7216137212
+Latency-first / Fixed / Base,6.0,0.8,20.0,3,DeepX M1,0.6286895207
+Latency-first / Fixed / Base,6.0,0.8,20.0,4,Hailo-8,0.5981001128
+Latency-first / Fixed / Base,6.0,0.8,20.0,5,Qualcomm QCS6490,0.4885834170
+Latency-first / Fixed / Extended,6.0,0.8,20.0,1,Mobilint-ARIES,0.7069747703
+Latency-first / Fixed / Extended,6.0,0.8,20.0,2,DeepX M1,0.7029516151
+Latency-first / Fixed / Extended,6.0,0.8,20.0,3,Hailo-8,0.6567164824
+Latency-first / Fixed / Extended,6.0,0.8,20.0,4,RTX PRO 6000 Max-Q,0.6343099782
+Latency-first / Fixed / Extended,6.0,0.8,20.0,5,Qualcomm QCS6490,0.4795784441
+Throughput-first / Variable / Base,6.0,0.8,20.0,1,Mobilint-ARIES,0.7024392671
+Throughput-first / Variable / Base,6.0,0.8,20.0,2,RTX PRO 6000 Max-Q,0.6653661706
+Throughput-first / Variable / Base,6.0,0.8,20.0,3,DeepX M1,0.6569723039
+Throughput-first / Variable / Base,6.0,0.8,20.0,4,Hailo-8,0.5350208000
+Throughput-first / Variable / Base,6.0,0.8,20.0,5,Qualcomm QCS6490,0.5038480798
+Throughput-first / Variable / Extended,6.0,0.8,20.0,1,DeepX M1,0.7255778417
+Throughput-first / Variable / Extended,6.0,0.8,20.0,2,Mobilint-ARIES,0.6916352070
+Throughput-first / Variable / Extended,6.0,0.8,20.0,3,Hailo-8,0.6062530322
+Throughput-first / Variable / Extended,6.0,0.8,20.0,4,RTX PRO 6000 Max-Q,0.5322929365
+Throughput-first / Variable / Extended,6.0,0.8,20.0,5,Qualcomm QCS6490,0.4917901744
+Throughput-first / Fixed / Base,6.0,0.8,20.0,1,RTX PRO 6000 Max-Q,0.7988911356
+Throughput-first / Fixed / Base,6.0,0.8,20.0,2,Mobilint-ARIES,0.7251675929
+Throughput-first / Fixed / Base,6.0,0.8,20.0,3,DeepX M1,0.6255910585
+Throughput-first / Fixed / Base,6.0,0.8,20.0,4,Hailo-8,0.6052446956
+Throughput-first / Fixed / Base,6.0,0.8,20.0,5,Qualcomm QCS6490,0.4543135097
+Throughput-first / Fixed / Extended,6.0,0.8,20.0,1,Mobilint-ARIES,0.7098178676
+Throughput-first / Fixed / Extended,6.0,0.8,20.0,2,DeepX M1,0.7004728454
+Throughput-first / Fixed / Extended,6.0,0.8,20.0,3,Hailo-8,0.6624321486
+Throughput-first / Fixed / Extended,6.0,0.8,20.0,4,RTX PRO 6000 Max-Q,0.6391129085
+Throughput-first / Fixed / Extended,6.0,0.8,20.0,5,Qualcomm QCS6490,0.4521625182
+Concurrency-first / Variable / Base,6.0,0.8,20.0,1,RTX PRO 6000 Max-Q,0.6994623587
+Concurrency-first / Variable / Base,6.0,0.8,20.0,2,Mobilint-ARIES,0.6931227478
+Concurrency-first / Variable / Base,6.0,0.8,20.0,3,DeepX M1,0.6650074839
+Concurrency-first / Variable / Base,6.0,0.8,20.0,4,Hailo-8,0.5458824021
+Concurrency-first / Variable / Base,6.0,0.8,20.0,5,Qualcomm QCS6490,0.4625435052
+Concurrency-first / Variable / Extended,6.0,0.8,20.0,1,DeepX M1,0.7320059857
+Concurrency-first / Variable / Extended,6.0,0.8,20.0,2,Mobilint-ARIES,0.6841819916
+Concurrency-first / Variable / Extended,6.0,0.8,20.0,3,Hailo-8,0.6149423138
+Concurrency-first / Variable / Extended,6.0,0.8,20.0,4,RTX PRO 6000 Max-Q,0.5595698870
+Concurrency-first / Variable / Extended,6.0,0.8,20.0,5,Qualcomm QCS6490,0.4587465146
+Concurrency-first / Fixed / Base,6.0,0.8,20.0,1,RTX PRO 6000 Max-Q,0.8093217613
+Concurrency-first / Fixed / Base,6.0,0.8,20.0,2,Mobilint-ARIES,0.7269346718
+Concurrency-first / Fixed / Base,6.0,0.8,20.0,3,DeepX M1,0.6319678964
+Concurrency-first / Fixed / Base,6.0,0.8,20.0,4,Hailo-8,0.6046689775
+Concurrency-first / Fixed / Base,6.0,0.8,20.0,5,Qualcomm QCS6490,0.4329568356
+Concurrency-first / Fixed / Extended,6.0,0.8,20.0,1,Mobilint-ARIES,0.7112315307
+Concurrency-first / Fixed / Extended,6.0,0.8,20.0,2,DeepX M1,0.7055743157
+Concurrency-first / Fixed / Extended,6.0,0.8,20.0,3,Hailo-8,0.6619715742
+Concurrency-first / Fixed / Extended,6.0,0.8,20.0,4,RTX PRO 6000 Max-Q,0.6474574090
+Concurrency-first / Fixed / Extended,6.0,0.8,20.0,5,Qualcomm QCS6490,0.4350771790
+Accuracy-first / Variable / Base,6.0,1.0,10.0,1,Mobilint-ARIES,0.7859948813
+Accuracy-first / Variable / Base,6.0,1.0,10.0,2,DeepX M1,0.7670441341
+Accuracy-first / Variable / Base,6.0,1.0,10.0,3,RTX PRO 6000 Max-Q,0.7436479096
+Accuracy-first / Variable / Base,6.0,1.0,10.0,4,Qualcomm QCS6490,0.6892941374
+Accuracy-first / Variable / Base,6.0,1.0,10.0,5,Hailo-8,0.6320635049
+Accuracy-first / Variable / Extended,6.0,1.0,10.0,1,DeepX M1,0.8136353059
+Accuracy-first / Variable / Extended,6.0,1.0,10.0,2,Mobilint-ARIES,0.7584796984
+Accuracy-first / Variable / Extended,6.0,1.0,10.0,3,Hailo-8,0.6832501207
+Accuracy-first / Variable / Extended,6.0,1.0,10.0,4,Qualcomm QCS6490,0.6468906253
+Accuracy-first / Variable / Extended,6.0,1.0,10.0,5,RTX PRO 6000 Max-Q,0.5949183276
+Accuracy-first / Fixed / Base,6.0,1.0,10.0,1,RTX PRO 6000 Max-Q,0.8446586591
+Accuracy-first / Fixed / Base,6.0,1.0,10.0,2,Mobilint-ARIES,0.7574257544
+Accuracy-first / Fixed / Base,6.0,1.0,10.0,3,DeepX M1,0.6788263111
+Accuracy-first / Fixed / Base,6.0,1.0,10.0,4,Hailo-8,0.6570652635
+Accuracy-first / Fixed / Base,6.0,1.0,10.0,5,Qualcomm QCS6490,0.5453779360
+Accuracy-first / Fixed / Extended,6.0,1.0,10.0,1,DeepX M1,0.7430610475
+Accuracy-first / Fixed / Extended,6.0,1.0,10.0,2,Mobilint-ARIES,0.7356243969
+Accuracy-first / Fixed / Extended,6.0,1.0,10.0,3,Hailo-8,0.7032515275
+Accuracy-first / Fixed / Extended,6.0,1.0,10.0,4,RTX PRO 6000 Max-Q,0.6757269273
+Accuracy-first / Fixed / Extended,6.0,1.0,10.0,5,Qualcomm QCS6490,0.5317576641
+Latency-first / Variable / Base,6.0,1.0,10.0,1,Mobilint-ARIES,0.6922262047
+Latency-first / Variable / Base,6.0,1.0,10.0,2,RTX PRO 6000 Max-Q,0.6530680113
+Latency-first / Variable / Base,6.0,1.0,10.0,3,DeepX M1,0.6515861973
+Latency-first / Variable / Base,6.0,1.0,10.0,4,Qualcomm QCS6490,0.5360236754
+Latency-first / Variable / Base,6.0,1.0,10.0,5,Hailo-8,0.5201930447
+Latency-first / Variable / Extended,6.0,1.0,10.0,1,DeepX M1,0.7212689565
+Latency-first / Variable / Extended,6.0,1.0,10.0,2,Mobilint-ARIES,0.6834647571
+Latency-first / Variable / Extended,6.0,1.0,10.0,3,Hailo-8,0.5937537525
+Latency-first / Variable / Extended,6.0,1.0,10.0,4,Qualcomm QCS6490,0.5242742557
+Latency-first / Variable / Extended,6.0,1.0,10.0,5,RTX PRO 6000 Max-Q,0.5224544090
+Latency-first / Fixed / Base,6.0,1.0,10.0,1,RTX PRO 6000 Max-Q,0.7865929763
+Latency-first / Fixed / Base,6.0,1.0,10.0,2,Mobilint-ARIES,0.7149545305
+Latency-first / Fixed / Base,6.0,1.0,10.0,3,DeepX M1,0.6202049519
+Latency-first / Fixed / Base,6.0,1.0,10.0,4,Hailo-8,0.5888553571
+Latency-first / Fixed / Base,6.0,1.0,10.0,5,Qualcomm QCS6490,0.4823116390
+Latency-first / Fixed / Extended,6.0,1.0,10.0,1,Mobilint-ARIES,0.7016474177
+Latency-first / Fixed / Extended,6.0,1.0,10.0,2,DeepX M1,0.6961639601
+Latency-first / Fixed / Extended,6.0,1.0,10.0,3,Hailo-8,0.6486836024
+Latency-first / Fixed / Extended,6.0,1.0,10.0,4,RTX PRO 6000 Max-Q,0.6292743810
+Latency-first / Fixed / Extended,6.0,1.0,10.0,5,Qualcomm QCS6490,0.4813046266
+Throughput-first / Variable / Base,6.0,1.0,10.0,1,Mobilint-ARIES,0.6991096717
+Throughput-first / Variable / Base,6.0,1.0,10.0,2,RTX PRO 6000 Max-Q,0.6622189224
+Throughput-first / Variable / Base,6.0,1.0,10.0,3,DeepX M1,0.6527300195
+Throughput-first / Variable / Base,6.0,1.0,10.0,4,Hailo-8,0.5317541412
+Throughput-first / Variable / Base,6.0,1.0,10.0,5,Qualcomm QCS6490,0.5043286336
+Throughput-first / Variable / Extended,6.0,1.0,10.0,1,DeepX M1,0.7221840142
+Throughput-first / Variable / Extended,6.0,1.0,10.0,2,Mobilint-ARIES,0.6889715307
+Throughput-first / Variable / Extended,6.0,1.0,10.0,3,Hailo-8,0.6030026297
+Throughput-first / Variable / Extended,6.0,1.0,10.0,4,RTX PRO 6000 Max-Q,0.5297751379
+Throughput-first / Variable / Extended,6.0,1.0,10.0,5,Qualcomm QCS6490,0.4989182222
+Throughput-first / Fixed / Base,6.0,1.0,10.0,1,RTX PRO 6000 Max-Q,0.7957438874
+Throughput-first / Fixed / Base,6.0,1.0,10.0,2,Mobilint-ARIES,0.7218379975
+Throughput-first / Fixed / Base,6.0,1.0,10.0,3,DeepX M1,0.6213487741
+Throughput-first / Fixed / Base,6.0,1.0,10.0,4,Hailo-8,0.6004164536
+Throughput-first / Fixed / Base,6.0,1.0,10.0,5,Qualcomm QCS6490,0.4506165972
+Throughput-first / Fixed / Extended,6.0,1.0,10.0,1,Mobilint-ARIES,0.7071541913
+Throughput-first / Fixed / Extended,6.0,1.0,10.0,2,DeepX M1,0.6970790179
+Throughput-first / Fixed / Extended,6.0,1.0,10.0,3,Hailo-8,0.6579324796
+Throughput-first / Fixed / Extended,6.0,1.0,10.0,4,RTX PRO 6000 Max-Q,0.6365951099
+Throughput-first / Fixed / Extended,6.0,1.0,10.0,5,Qualcomm QCS6490,0.4559485931
+Concurrency-first / Variable / Base,6.0,1.0,10.0,1,RTX PRO 6000 Max-Q,0.6973641932
+Concurrency-first / Variable / Base,6.0,1.0,10.0,2,Mobilint-ARIES,0.6909030176
+Concurrency-first / Variable / Base,6.0,1.0,10.0,3,DeepX M1,0.6621792943
+Concurrency-first / Variable / Base,6.0,1.0,10.0,4,Hailo-8,0.5431610865
+Concurrency-first / Variable / Base,6.0,1.0,10.0,5,Qualcomm QCS6490,0.4615714342
+Concurrency-first / Variable / Extended,6.0,1.0,10.0,1,DeepX M1,0.7297434340
+Concurrency-first / Variable / Extended,6.0,1.0,10.0,2,Mobilint-ARIES,0.6824062074
+Concurrency-first / Variable / Extended,6.0,1.0,10.0,3,Hailo-8,0.6121281860
+Concurrency-first / Variable / Extended,6.0,1.0,10.0,4,RTX PRO 6000 Max-Q,0.5578913546
+Concurrency-first / Variable / Extended,6.0,1.0,10.0,5,Qualcomm QCS6490,0.4647124627
+Concurrency-first / Fixed / Base,6.0,1.0,10.0,1,RTX PRO 6000 Max-Q,0.8072235958
+Concurrency-first / Fixed / Base,6.0,1.0,10.0,2,Mobilint-ARIES,0.7247149415
+Concurrency-first / Fixed / Base,6.0,1.0,10.0,3,DeepX M1,0.6291397068
+Concurrency-first / Fixed / Base,6.0,1.0,10.0,4,Hailo-8,0.6000177987
+Concurrency-first / Fixed / Base,6.0,1.0,10.0,5,Qualcomm QCS6490,0.4260386511
+Concurrency-first / Fixed / Extended,6.0,1.0,10.0,1,Mobilint-ARIES,0.7094557465
+Concurrency-first / Fixed / Extended,6.0,1.0,10.0,2,DeepX M1,0.7033117641
+Concurrency-first / Fixed / Extended,6.0,1.0,10.0,3,Hailo-8,0.6576135557
+Concurrency-first / Fixed / Extended,6.0,1.0,10.0,4,RTX PRO 6000 Max-Q,0.6457788766
+Concurrency-first / Fixed / Extended,6.0,1.0,10.0,5,Qualcomm QCS6490,0.4362862362
+Accuracy-first / Variable / Base,6.0,1.0,15.0,1,Mobilint-ARIES,0.7859948813
+Accuracy-first / Variable / Base,6.0,1.0,15.0,2,DeepX M1,0.7670441341
+Accuracy-first / Variable / Base,6.0,1.0,15.0,3,RTX PRO 6000 Max-Q,0.7436479096
+Accuracy-first / Variable / Base,6.0,1.0,15.0,4,Qualcomm QCS6490,0.6892941374
+Accuracy-first / Variable / Base,6.0,1.0,15.0,5,Hailo-8,0.6320635049
+Accuracy-first / Variable / Extended,6.0,1.0,15.0,1,DeepX M1,0.8136353059
+Accuracy-first / Variable / Extended,6.0,1.0,15.0,2,Mobilint-ARIES,0.7584796984
+Accuracy-first / Variable / Extended,6.0,1.0,15.0,3,Hailo-8,0.6832501207
+Accuracy-first / Variable / Extended,6.0,1.0,15.0,4,Qualcomm QCS6490,0.6468906253
+Accuracy-first / Variable / Extended,6.0,1.0,15.0,5,RTX PRO 6000 Max-Q,0.5949183276
+Accuracy-first / Fixed / Base,6.0,1.0,15.0,1,RTX PRO 6000 Max-Q,0.8446586591
+Accuracy-first / Fixed / Base,6.0,1.0,15.0,2,Mobilint-ARIES,0.7574257544
+Accuracy-first / Fixed / Base,6.0,1.0,15.0,3,DeepX M1,0.6788263111
+Accuracy-first / Fixed / Base,6.0,1.0,15.0,4,Hailo-8,0.6570652635
+Accuracy-first / Fixed / Base,6.0,1.0,15.0,5,Qualcomm QCS6490,0.5453779360
+Accuracy-first / Fixed / Extended,6.0,1.0,15.0,1,DeepX M1,0.7430610475
+Accuracy-first / Fixed / Extended,6.0,1.0,15.0,2,Mobilint-ARIES,0.7356243969
+Accuracy-first / Fixed / Extended,6.0,1.0,15.0,3,Hailo-8,0.7032515275
+Accuracy-first / Fixed / Extended,6.0,1.0,15.0,4,RTX PRO 6000 Max-Q,0.6757269273
+Accuracy-first / Fixed / Extended,6.0,1.0,15.0,5,Qualcomm QCS6490,0.5317576641
+Latency-first / Variable / Base,6.0,1.0,15.0,1,Mobilint-ARIES,0.6922262047
+Latency-first / Variable / Base,6.0,1.0,15.0,2,RTX PRO 6000 Max-Q,0.6530680113
+Latency-first / Variable / Base,6.0,1.0,15.0,3,DeepX M1,0.6515861973
+Latency-first / Variable / Base,6.0,1.0,15.0,4,Qualcomm QCS6490,0.5360236754
+Latency-first / Variable / Base,6.0,1.0,15.0,5,Hailo-8,0.5201930447
+Latency-first / Variable / Extended,6.0,1.0,15.0,1,DeepX M1,0.7212689565
+Latency-first / Variable / Extended,6.0,1.0,15.0,2,Mobilint-ARIES,0.6834647571
+Latency-first / Variable / Extended,6.0,1.0,15.0,3,Hailo-8,0.5937537525
+Latency-first / Variable / Extended,6.0,1.0,15.0,4,Qualcomm QCS6490,0.5242742557
+Latency-first / Variable / Extended,6.0,1.0,15.0,5,RTX PRO 6000 Max-Q,0.5224544090
+Latency-first / Fixed / Base,6.0,1.0,15.0,1,RTX PRO 6000 Max-Q,0.7865929763
+Latency-first / Fixed / Base,6.0,1.0,15.0,2,Mobilint-ARIES,0.7149545305
+Latency-first / Fixed / Base,6.0,1.0,15.0,3,DeepX M1,0.6202049519
+Latency-first / Fixed / Base,6.0,1.0,15.0,4,Hailo-8,0.5888553571
+Latency-first / Fixed / Base,6.0,1.0,15.0,5,Qualcomm QCS6490,0.4823116390
+Latency-first / Fixed / Extended,6.0,1.0,15.0,1,Mobilint-ARIES,0.7016474177
+Latency-first / Fixed / Extended,6.0,1.0,15.0,2,DeepX M1,0.6961639601
+Latency-first / Fixed / Extended,6.0,1.0,15.0,3,Hailo-8,0.6486836024
+Latency-first / Fixed / Extended,6.0,1.0,15.0,4,RTX PRO 6000 Max-Q,0.6292743810
+Latency-first / Fixed / Extended,6.0,1.0,15.0,5,Qualcomm QCS6490,0.4813046266
+Throughput-first / Variable / Base,6.0,1.0,15.0,1,Mobilint-ARIES,0.6991096717
+Throughput-first / Variable / Base,6.0,1.0,15.0,2,RTX PRO 6000 Max-Q,0.6622189224
+Throughput-first / Variable / Base,6.0,1.0,15.0,3,DeepX M1,0.6527300195
+Throughput-first / Variable / Base,6.0,1.0,15.0,4,Hailo-8,0.5317541412
+Throughput-first / Variable / Base,6.0,1.0,15.0,5,Qualcomm QCS6490,0.5043286336
+Throughput-first / Variable / Extended,6.0,1.0,15.0,1,DeepX M1,0.7221840142
+Throughput-first / Variable / Extended,6.0,1.0,15.0,2,Mobilint-ARIES,0.6889715307
+Throughput-first / Variable / Extended,6.0,1.0,15.0,3,Hailo-8,0.6030026297
+Throughput-first / Variable / Extended,6.0,1.0,15.0,4,RTX PRO 6000 Max-Q,0.5297751379
+Throughput-first / Variable / Extended,6.0,1.0,15.0,5,Qualcomm QCS6490,0.4989182222
+Throughput-first / Fixed / Base,6.0,1.0,15.0,1,RTX PRO 6000 Max-Q,0.7957438874
+Throughput-first / Fixed / Base,6.0,1.0,15.0,2,Mobilint-ARIES,0.7218379975
+Throughput-first / Fixed / Base,6.0,1.0,15.0,3,DeepX M1,0.6213487741
+Throughput-first / Fixed / Base,6.0,1.0,15.0,4,Hailo-8,0.6004164536
+Throughput-first / Fixed / Base,6.0,1.0,15.0,5,Qualcomm QCS6490,0.4506165972
+Throughput-first / Fixed / Extended,6.0,1.0,15.0,1,Mobilint-ARIES,0.7071541913
+Throughput-first / Fixed / Extended,6.0,1.0,15.0,2,DeepX M1,0.6970790179
+Throughput-first / Fixed / Extended,6.0,1.0,15.0,3,Hailo-8,0.6579324796
+Throughput-first / Fixed / Extended,6.0,1.0,15.0,4,RTX PRO 6000 Max-Q,0.6365951099
+Throughput-first / Fixed / Extended,6.0,1.0,15.0,5,Qualcomm QCS6490,0.4559485931
+Concurrency-first / Variable / Base,6.0,1.0,15.0,1,RTX PRO 6000 Max-Q,0.6973641932
+Concurrency-first / Variable / Base,6.0,1.0,15.0,2,Mobilint-ARIES,0.6909030176
+Concurrency-first / Variable / Base,6.0,1.0,15.0,3,DeepX M1,0.6621792943
+Concurrency-first / Variable / Base,6.0,1.0,15.0,4,Hailo-8,0.5431610865
+Concurrency-first / Variable / Base,6.0,1.0,15.0,5,Qualcomm QCS6490,0.4615714342
+Concurrency-first / Variable / Extended,6.0,1.0,15.0,1,DeepX M1,0.7297434340
+Concurrency-first / Variable / Extended,6.0,1.0,15.0,2,Mobilint-ARIES,0.6824062074
+Concurrency-first / Variable / Extended,6.0,1.0,15.0,3,Hailo-8,0.6121281860
+Concurrency-first / Variable / Extended,6.0,1.0,15.0,4,RTX PRO 6000 Max-Q,0.5578913546
+Concurrency-first / Variable / Extended,6.0,1.0,15.0,5,Qualcomm QCS6490,0.4647124627
+Concurrency-first / Fixed / Base,6.0,1.0,15.0,1,RTX PRO 6000 Max-Q,0.8072235958
+Concurrency-first / Fixed / Base,6.0,1.0,15.0,2,Mobilint-ARIES,0.7247149415
+Concurrency-first / Fixed / Base,6.0,1.0,15.0,3,DeepX M1,0.6291397068
+Concurrency-first / Fixed / Base,6.0,1.0,15.0,4,Hailo-8,0.6000177987
+Concurrency-first / Fixed / Base,6.0,1.0,15.0,5,Qualcomm QCS6490,0.4260386511
+Concurrency-first / Fixed / Extended,6.0,1.0,15.0,1,Mobilint-ARIES,0.7094557465
+Concurrency-first / Fixed / Extended,6.0,1.0,15.0,2,DeepX M1,0.7033117641
+Concurrency-first / Fixed / Extended,6.0,1.0,15.0,3,Hailo-8,0.6576135557
+Concurrency-first / Fixed / Extended,6.0,1.0,15.0,4,RTX PRO 6000 Max-Q,0.6457788766
+Concurrency-first / Fixed / Extended,6.0,1.0,15.0,5,Qualcomm QCS6490,0.4362862362
+Accuracy-first / Variable / Base,6.0,1.0,20.0,1,Mobilint-ARIES,0.7859948813
+Accuracy-first / Variable / Base,6.0,1.0,20.0,2,DeepX M1,0.7670441341
+Accuracy-first / Variable / Base,6.0,1.0,20.0,3,RTX PRO 6000 Max-Q,0.7436479096
+Accuracy-first / Variable / Base,6.0,1.0,20.0,4,Qualcomm QCS6490,0.6892941374
+Accuracy-first / Variable / Base,6.0,1.0,20.0,5,Hailo-8,0.6320635049
+Accuracy-first / Variable / Extended,6.0,1.0,20.0,1,DeepX M1,0.8136353059
+Accuracy-first / Variable / Extended,6.0,1.0,20.0,2,Mobilint-ARIES,0.7584796984
+Accuracy-first / Variable / Extended,6.0,1.0,20.0,3,Hailo-8,0.6832501207
+Accuracy-first / Variable / Extended,6.0,1.0,20.0,4,Qualcomm QCS6490,0.6468906253
+Accuracy-first / Variable / Extended,6.0,1.0,20.0,5,RTX PRO 6000 Max-Q,0.5949183276
+Accuracy-first / Fixed / Base,6.0,1.0,20.0,1,RTX PRO 6000 Max-Q,0.8446586591
+Accuracy-first / Fixed / Base,6.0,1.0,20.0,2,Mobilint-ARIES,0.7574257544
+Accuracy-first / Fixed / Base,6.0,1.0,20.0,3,DeepX M1,0.6788263111
+Accuracy-first / Fixed / Base,6.0,1.0,20.0,4,Hailo-8,0.6570652635
+Accuracy-first / Fixed / Base,6.0,1.0,20.0,5,Qualcomm QCS6490,0.5453779360
+Accuracy-first / Fixed / Extended,6.0,1.0,20.0,1,DeepX M1,0.7430610475
+Accuracy-first / Fixed / Extended,6.0,1.0,20.0,2,Mobilint-ARIES,0.7356243969
+Accuracy-first / Fixed / Extended,6.0,1.0,20.0,3,Hailo-8,0.7032515275
+Accuracy-first / Fixed / Extended,6.0,1.0,20.0,4,RTX PRO 6000 Max-Q,0.6757269273
+Accuracy-first / Fixed / Extended,6.0,1.0,20.0,5,Qualcomm QCS6490,0.5317576641
+Latency-first / Variable / Base,6.0,1.0,20.0,1,Mobilint-ARIES,0.6922262047
+Latency-first / Variable / Base,6.0,1.0,20.0,2,RTX PRO 6000 Max-Q,0.6530680113
+Latency-first / Variable / Base,6.0,1.0,20.0,3,DeepX M1,0.6515861973
+Latency-first / Variable / Base,6.0,1.0,20.0,4,Qualcomm QCS6490,0.5360236754
+Latency-first / Variable / Base,6.0,1.0,20.0,5,Hailo-8,0.5201930447
+Latency-first / Variable / Extended,6.0,1.0,20.0,1,DeepX M1,0.7212689565
+Latency-first / Variable / Extended,6.0,1.0,20.0,2,Mobilint-ARIES,0.6834647571
+Latency-first / Variable / Extended,6.0,1.0,20.0,3,Hailo-8,0.5937537525
+Latency-first / Variable / Extended,6.0,1.0,20.0,4,Qualcomm QCS6490,0.5242742557
+Latency-first / Variable / Extended,6.0,1.0,20.0,5,RTX PRO 6000 Max-Q,0.5224544090
+Latency-first / Fixed / Base,6.0,1.0,20.0,1,RTX PRO 6000 Max-Q,0.7865929763
+Latency-first / Fixed / Base,6.0,1.0,20.0,2,Mobilint-ARIES,0.7149545305
+Latency-first / Fixed / Base,6.0,1.0,20.0,3,DeepX M1,0.6202049519
+Latency-first / Fixed / Base,6.0,1.0,20.0,4,Hailo-8,0.5888553571
+Latency-first / Fixed / Base,6.0,1.0,20.0,5,Qualcomm QCS6490,0.4823116390
+Latency-first / Fixed / Extended,6.0,1.0,20.0,1,Mobilint-ARIES,0.7016474177
+Latency-first / Fixed / Extended,6.0,1.0,20.0,2,DeepX M1,0.6961639601
+Latency-first / Fixed / Extended,6.0,1.0,20.0,3,Hailo-8,0.6486836024
+Latency-first / Fixed / Extended,6.0,1.0,20.0,4,RTX PRO 6000 Max-Q,0.6292743810
+Latency-first / Fixed / Extended,6.0,1.0,20.0,5,Qualcomm QCS6490,0.4813046266
+Throughput-first / Variable / Base,6.0,1.0,20.0,1,Mobilint-ARIES,0.6991096717
+Throughput-first / Variable / Base,6.0,1.0,20.0,2,RTX PRO 6000 Max-Q,0.6622189224
+Throughput-first / Variable / Base,6.0,1.0,20.0,3,DeepX M1,0.6527300195
+Throughput-first / Variable / Base,6.0,1.0,20.0,4,Hailo-8,0.5317541412
+Throughput-first / Variable / Base,6.0,1.0,20.0,5,Qualcomm QCS6490,0.5043286336
+Throughput-first / Variable / Extended,6.0,1.0,20.0,1,DeepX M1,0.7221840142
+Throughput-first / Variable / Extended,6.0,1.0,20.0,2,Mobilint-ARIES,0.6889715307
+Throughput-first / Variable / Extended,6.0,1.0,20.0,3,Hailo-8,0.6030026297
+Throughput-first / Variable / Extended,6.0,1.0,20.0,4,RTX PRO 6000 Max-Q,0.5297751379
+Throughput-first / Variable / Extended,6.0,1.0,20.0,5,Qualcomm QCS6490,0.4989182222
+Throughput-first / Fixed / Base,6.0,1.0,20.0,1,RTX PRO 6000 Max-Q,0.7957438874
+Throughput-first / Fixed / Base,6.0,1.0,20.0,2,Mobilint-ARIES,0.7218379975
+Throughput-first / Fixed / Base,6.0,1.0,20.0,3,DeepX M1,0.6213487741
+Throughput-first / Fixed / Base,6.0,1.0,20.0,4,Hailo-8,0.6004164536
+Throughput-first / Fixed / Base,6.0,1.0,20.0,5,Qualcomm QCS6490,0.4506165972
+Throughput-first / Fixed / Extended,6.0,1.0,20.0,1,Mobilint-ARIES,0.7071541913
+Throughput-first / Fixed / Extended,6.0,1.0,20.0,2,DeepX M1,0.6970790179
+Throughput-first / Fixed / Extended,6.0,1.0,20.0,3,Hailo-8,0.6579324796
+Throughput-first / Fixed / Extended,6.0,1.0,20.0,4,RTX PRO 6000 Max-Q,0.6365951099
+Throughput-first / Fixed / Extended,6.0,1.0,20.0,5,Qualcomm QCS6490,0.4559485931
+Concurrency-first / Variable / Base,6.0,1.0,20.0,1,RTX PRO 6000 Max-Q,0.6973641932
+Concurrency-first / Variable / Base,6.0,1.0,20.0,2,Mobilint-ARIES,0.6909030176
+Concurrency-first / Variable / Base,6.0,1.0,20.0,3,DeepX M1,0.6621792943
+Concurrency-first / Variable / Base,6.0,1.0,20.0,4,Hailo-8,0.5431610865
+Concurrency-first / Variable / Base,6.0,1.0,20.0,5,Qualcomm QCS6490,0.4615714342
+Concurrency-first / Variable / Extended,6.0,1.0,20.0,1,DeepX M1,0.7297434340
+Concurrency-first / Variable / Extended,6.0,1.0,20.0,2,Mobilint-ARIES,0.6824062074
+Concurrency-first / Variable / Extended,6.0,1.0,20.0,3,Hailo-8,0.6121281860
+Concurrency-first / Variable / Extended,6.0,1.0,20.0,4,RTX PRO 6000 Max-Q,0.5578913546
+Concurrency-first / Variable / Extended,6.0,1.0,20.0,5,Qualcomm QCS6490,0.4647124627
+Concurrency-first / Fixed / Base,6.0,1.0,20.0,1,RTX PRO 6000 Max-Q,0.8072235958
+Concurrency-first / Fixed / Base,6.0,1.0,20.0,2,Mobilint-ARIES,0.7247149415
+Concurrency-first / Fixed / Base,6.0,1.0,20.0,3,DeepX M1,0.6291397068
+Concurrency-first / Fixed / Base,6.0,1.0,20.0,4,Hailo-8,0.6000177987
+Concurrency-first / Fixed / Base,6.0,1.0,20.0,5,Qualcomm QCS6490,0.4260386511
+Concurrency-first / Fixed / Extended,6.0,1.0,20.0,1,Mobilint-ARIES,0.7094557465
+Concurrency-first / Fixed / Extended,6.0,1.0,20.0,2,DeepX M1,0.7033117641
+Concurrency-first / Fixed / Extended,6.0,1.0,20.0,3,Hailo-8,0.6576135557
+Concurrency-first / Fixed / Extended,6.0,1.0,20.0,4,RTX PRO 6000 Max-Q,0.6457788766
+Concurrency-first / Fixed / Extended,6.0,1.0,20.0,5,Qualcomm QCS6490,0.4362862362
+Accuracy-first / Variable / Base,6.0,1.2,10.0,1,Mobilint-ARIES,0.7839830939
+Accuracy-first / Variable / Base,6.0,1.2,10.0,2,DeepX M1,0.7644808875
+Accuracy-first / Variable / Base,6.0,1.2,10.0,3,RTX PRO 6000 Max-Q,0.7417462989
+Accuracy-first / Variable / Base,6.0,1.2,10.0,4,Qualcomm QCS6490,0.6863040772
+Accuracy-first / Variable / Base,6.0,1.2,10.0,5,Hailo-8,0.6267055127
+Accuracy-first / Variable / Extended,6.0,1.2,10.0,1,DeepX M1,0.8115847086
+Accuracy-first / Variable / Extended,6.0,1.2,10.0,2,Mobilint-ARIES,0.7568702685
+Accuracy-first / Variable / Extended,6.0,1.2,10.0,3,Hailo-8,0.6789190876
+Accuracy-first / Variable / Extended,6.0,1.2,10.0,4,Qualcomm QCS6490,0.6418696902
+Accuracy-first / Variable / Extended,6.0,1.2,10.0,5,RTX PRO 6000 Max-Q,0.5933970391
+Accuracy-first / Fixed / Base,6.0,1.2,10.0,1,RTX PRO 6000 Max-Q,0.8418062431
+Accuracy-first / Fixed / Base,6.0,1.2,10.0,2,Mobilint-ARIES,0.7544080734
+Accuracy-first / Fixed / Base,6.0,1.2,10.0,3,DeepX M1,0.6749814412
+Accuracy-first / Fixed / Base,6.0,1.2,10.0,4,Hailo-8,0.6512009582
+Accuracy-first / Fixed / Base,6.0,1.2,10.0,5,Qualcomm QCS6490,0.5421072407
+Accuracy-first / Fixed / Extended,6.0,1.2,10.0,1,DeepX M1,0.7399851516
+Accuracy-first / Fixed / Extended,6.0,1.2,10.0,2,Mobilint-ARIES,0.7332102520
+Accuracy-first / Fixed / Extended,6.0,1.2,10.0,3,Hailo-8,0.6985154440
+Accuracy-first / Fixed / Extended,6.0,1.2,10.0,4,RTX PRO 6000 Max-Q,0.6734449945
+Accuracy-first / Fixed / Extended,6.0,1.2,10.0,5,Qualcomm QCS6490,0.5265122211
+Latency-first / Variable / Base,6.0,1.2,10.0,1,Mobilint-ARIES,0.6861908427
+Latency-first / Variable / Base,6.0,1.2,10.0,2,RTX PRO 6000 Max-Q,0.6473631792
+Latency-first / Variable / Base,6.0,1.2,10.0,3,DeepX M1,0.6438964575
+Latency-first / Variable / Base,6.0,1.2,10.0,4,Qualcomm QCS6490,0.5307918706
+Latency-first / Variable / Base,6.0,1.2,10.0,5,Hailo-8,0.5132333120
+Latency-first / Variable / Extended,6.0,1.2,10.0,1,DeepX M1,0.7151171646
+Latency-first / Variable / Extended,6.0,1.2,10.0,2,Mobilint-ARIES,0.6786364675
+Latency-first / Variable / Extended,6.0,1.2,10.0,3,Hailo-8,0.5881413270
+Latency-first / Variable / Extended,6.0,1.2,10.0,4,RTX PRO 6000 Max-Q,0.5178905434
+Latency-first / Variable / Extended,6.0,1.2,10.0,5,Qualcomm QCS6490,0.5174599250
+Latency-first / Fixed / Base,6.0,1.2,10.0,1,RTX PRO 6000 Max-Q,0.7808881442
+Latency-first / Fixed / Base,6.0,1.2,10.0,2,Mobilint-ARIES,0.7089191684
+Latency-first / Fixed / Base,6.0,1.2,10.0,3,DeepX M1,0.6125152121
+Latency-first / Fixed / Base,6.0,1.2,10.0,4,Hailo-8,0.5802998647
+Latency-first / Fixed / Base,6.0,1.2,10.0,5,Qualcomm QCS6490,0.4758200663
+Latency-first / Fixed / Extended,6.0,1.2,10.0,1,Mobilint-ARIES,0.6968191281
+Latency-first / Fixed / Extended,6.0,1.2,10.0,2,DeepX M1,0.6900121682
+Latency-first / Fixed / Extended,6.0,1.2,10.0,3,Hailo-8,0.6417945692
+Latency-first / Fixed / Extended,6.0,1.2,10.0,4,RTX PRO 6000 Max-Q,0.6247105154
+Latency-first / Fixed / Extended,6.0,1.2,10.0,5,Qualcomm QCS6490,0.4734824816
+Throughput-first / Variable / Base,6.0,1.2,10.0,1,Mobilint-ARIES,0.6960919907
+Throughput-first / Variable / Base,6.0,1.2,10.0,2,RTX PRO 6000 Max-Q,0.6593665064
+Throughput-first / Variable / Base,6.0,1.2,10.0,3,DeepX M1,0.6488851496
+Throughput-first / Variable / Base,6.0,1.2,10.0,4,Hailo-8,0.5285362198
+Throughput-first / Variable / Base,6.0,1.2,10.0,5,Qualcomm QCS6490,0.5024597301
+Throughput-first / Variable / Extended,6.0,1.2,10.0,1,DeepX M1,0.7191081183
+Throughput-first / Variable / Extended,6.0,1.2,10.0,2,Mobilint-ARIES,0.6865573859
+Throughput-first / Variable / Extended,6.0,1.2,10.0,3,Hailo-8,0.6003836533
+Throughput-first / Variable / Extended,6.0,1.2,10.0,4,RTX PRO 6000 Max-Q,0.5274932051
+Throughput-first / Variable / Extended,6.0,1.2,10.0,5,Qualcomm QCS6490,0.4947942126
+Throughput-first / Fixed / Base,6.0,1.2,10.0,1,RTX PRO 6000 Max-Q,0.7928914713
+Throughput-first / Fixed / Base,6.0,1.2,10.0,2,Mobilint-ARIES,0.7188203164
+Throughput-first / Fixed / Base,6.0,1.2,10.0,3,DeepX M1,0.6175039042
+Throughput-first / Fixed / Base,6.0,1.2,10.0,4,Hailo-8,0.5956027725
+Throughput-first / Fixed / Base,6.0,1.2,10.0,5,Qualcomm QCS6490,0.4474879258
+Throughput-first / Fixed / Extended,6.0,1.2,10.0,1,Mobilint-ARIES,0.7047400465
+Throughput-first / Fixed / Extended,6.0,1.2,10.0,2,DeepX M1,0.6940031219
+Throughput-first / Fixed / Extended,6.0,1.2,10.0,3,Hailo-8,0.6540368955
+Throughput-first / Fixed / Extended,6.0,1.2,10.0,4,RTX PRO 6000 Max-Q,0.6343131771
+Throughput-first / Fixed / Extended,6.0,1.2,10.0,5,Qualcomm QCS6490,0.4508167691
+Concurrency-first / Variable / Base,6.0,1.2,10.0,1,RTX PRO 6000 Max-Q,0.6954625825
+Concurrency-first / Variable / Base,6.0,1.2,10.0,2,Mobilint-ARIES,0.6888912302
+Concurrency-first / Variable / Base,6.0,1.2,10.0,3,DeepX M1,0.6596160477
+Concurrency-first / Variable / Base,6.0,1.2,10.0,4,Hailo-8,0.5404494783
+Concurrency-first / Variable / Base,6.0,1.2,10.0,5,Qualcomm QCS6490,0.4599831657
+Concurrency-first / Variable / Extended,6.0,1.2,10.0,1,DeepX M1,0.7276928367
+Concurrency-first / Variable / Extended,6.0,1.2,10.0,2,Mobilint-ARIES,0.6807967775
+Concurrency-first / Variable / Extended,6.0,1.2,10.0,3,Hailo-8,0.6099142600
+Concurrency-first / Variable / Extended,6.0,1.2,10.0,4,RTX PRO 6000 Max-Q,0.5563700660
+Concurrency-first / Variable / Extended,6.0,1.2,10.0,5,Qualcomm QCS6490,0.4608129611
+Concurrency-first / Fixed / Base,6.0,1.2,10.0,1,RTX PRO 6000 Max-Q,0.8053219851
+Concurrency-first / Fixed / Base,6.0,1.2,10.0,2,Mobilint-ARIES,0.7227031541
+Concurrency-first / Fixed / Base,6.0,1.2,10.0,3,DeepX M1,0.6265764602
+Concurrency-first / Fixed / Base,6.0,1.2,10.0,4,Hailo-8,0.5953143702
+Concurrency-first / Fixed / Base,6.0,1.2,10.0,5,Qualcomm QCS6490,0.4224916874
+Concurrency-first / Fixed / Extended,6.0,1.2,10.0,1,Mobilint-ARIES,0.7078463167
+Concurrency-first / Fixed / Extended,6.0,1.2,10.0,2,DeepX M1,0.7012611668
+Concurrency-first / Fixed / Extended,6.0,1.2,10.0,3,Hailo-8,0.6538061736
+Concurrency-first / Fixed / Extended,6.0,1.2,10.0,4,RTX PRO 6000 Max-Q,0.6442575881
+Concurrency-first / Fixed / Extended,6.0,1.2,10.0,5,Qualcomm QCS6490,0.4308197784
+Accuracy-first / Variable / Base,6.0,1.2,15.0,1,Mobilint-ARIES,0.7839830939
+Accuracy-first / Variable / Base,6.0,1.2,15.0,2,DeepX M1,0.7644808875
+Accuracy-first / Variable / Base,6.0,1.2,15.0,3,RTX PRO 6000 Max-Q,0.7417462989
+Accuracy-first / Variable / Base,6.0,1.2,15.0,4,Qualcomm QCS6490,0.6863040772
+Accuracy-first / Variable / Base,6.0,1.2,15.0,5,Hailo-8,0.6267055127
+Accuracy-first / Variable / Extended,6.0,1.2,15.0,1,DeepX M1,0.8115847086
+Accuracy-first / Variable / Extended,6.0,1.2,15.0,2,Mobilint-ARIES,0.7568702685
+Accuracy-first / Variable / Extended,6.0,1.2,15.0,3,Hailo-8,0.6789190876
+Accuracy-first / Variable / Extended,6.0,1.2,15.0,4,Qualcomm QCS6490,0.6418696902
+Accuracy-first / Variable / Extended,6.0,1.2,15.0,5,RTX PRO 6000 Max-Q,0.5933970391
+Accuracy-first / Fixed / Base,6.0,1.2,15.0,1,RTX PRO 6000 Max-Q,0.8418062431
+Accuracy-first / Fixed / Base,6.0,1.2,15.0,2,Mobilint-ARIES,0.7544080734
+Accuracy-first / Fixed / Base,6.0,1.2,15.0,3,DeepX M1,0.6749814412
+Accuracy-first / Fixed / Base,6.0,1.2,15.0,4,Hailo-8,0.6512009582
+Accuracy-first / Fixed / Base,6.0,1.2,15.0,5,Qualcomm QCS6490,0.5421072407
+Accuracy-first / Fixed / Extended,6.0,1.2,15.0,1,DeepX M1,0.7399851516
+Accuracy-first / Fixed / Extended,6.0,1.2,15.0,2,Mobilint-ARIES,0.7332102520
+Accuracy-first / Fixed / Extended,6.0,1.2,15.0,3,Hailo-8,0.6985154440
+Accuracy-first / Fixed / Extended,6.0,1.2,15.0,4,RTX PRO 6000 Max-Q,0.6734449945
+Accuracy-first / Fixed / Extended,6.0,1.2,15.0,5,Qualcomm QCS6490,0.5265122211
+Latency-first / Variable / Base,6.0,1.2,15.0,1,Mobilint-ARIES,0.6861908427
+Latency-first / Variable / Base,6.0,1.2,15.0,2,RTX PRO 6000 Max-Q,0.6473631792
+Latency-first / Variable / Base,6.0,1.2,15.0,3,DeepX M1,0.6438964575
+Latency-first / Variable / Base,6.0,1.2,15.0,4,Qualcomm QCS6490,0.5307918706
+Latency-first / Variable / Base,6.0,1.2,15.0,5,Hailo-8,0.5132333120
+Latency-first / Variable / Extended,6.0,1.2,15.0,1,DeepX M1,0.7151171646
+Latency-first / Variable / Extended,6.0,1.2,15.0,2,Mobilint-ARIES,0.6786364675
+Latency-first / Variable / Extended,6.0,1.2,15.0,3,Hailo-8,0.5881413270
+Latency-first / Variable / Extended,6.0,1.2,15.0,4,RTX PRO 6000 Max-Q,0.5178905434
+Latency-first / Variable / Extended,6.0,1.2,15.0,5,Qualcomm QCS6490,0.5174599250
+Latency-first / Fixed / Base,6.0,1.2,15.0,1,RTX PRO 6000 Max-Q,0.7808881442
+Latency-first / Fixed / Base,6.0,1.2,15.0,2,Mobilint-ARIES,0.7089191684
+Latency-first / Fixed / Base,6.0,1.2,15.0,3,DeepX M1,0.6125152121
+Latency-first / Fixed / Base,6.0,1.2,15.0,4,Hailo-8,0.5802998647
+Latency-first / Fixed / Base,6.0,1.2,15.0,5,Qualcomm QCS6490,0.4758200663
+Latency-first / Fixed / Extended,6.0,1.2,15.0,1,Mobilint-ARIES,0.6968191281
+Latency-first / Fixed / Extended,6.0,1.2,15.0,2,DeepX M1,0.6900121682
+Latency-first / Fixed / Extended,6.0,1.2,15.0,3,Hailo-8,0.6417945692
+Latency-first / Fixed / Extended,6.0,1.2,15.0,4,RTX PRO 6000 Max-Q,0.6247105154
+Latency-first / Fixed / Extended,6.0,1.2,15.0,5,Qualcomm QCS6490,0.4734824816
+Throughput-first / Variable / Base,6.0,1.2,15.0,1,Mobilint-ARIES,0.6960919907
+Throughput-first / Variable / Base,6.0,1.2,15.0,2,RTX PRO 6000 Max-Q,0.6593665064
+Throughput-first / Variable / Base,6.0,1.2,15.0,3,DeepX M1,0.6488851496
+Throughput-first / Variable / Base,6.0,1.2,15.0,4,Hailo-8,0.5285362198
+Throughput-first / Variable / Base,6.0,1.2,15.0,5,Qualcomm QCS6490,0.5024597301
+Throughput-first / Variable / Extended,6.0,1.2,15.0,1,DeepX M1,0.7191081183
+Throughput-first / Variable / Extended,6.0,1.2,15.0,2,Mobilint-ARIES,0.6865573859
+Throughput-first / Variable / Extended,6.0,1.2,15.0,3,Hailo-8,0.6003836533
+Throughput-first / Variable / Extended,6.0,1.2,15.0,4,RTX PRO 6000 Max-Q,0.5274932051
+Throughput-first / Variable / Extended,6.0,1.2,15.0,5,Qualcomm QCS6490,0.4947942126
+Throughput-first / Fixed / Base,6.0,1.2,15.0,1,RTX PRO 6000 Max-Q,0.7928914713
+Throughput-first / Fixed / Base,6.0,1.2,15.0,2,Mobilint-ARIES,0.7188203164
+Throughput-first / Fixed / Base,6.0,1.2,15.0,3,DeepX M1,0.6175039042
+Throughput-first / Fixed / Base,6.0,1.2,15.0,4,Hailo-8,0.5956027725
+Throughput-first / Fixed / Base,6.0,1.2,15.0,5,Qualcomm QCS6490,0.4474879258
+Throughput-first / Fixed / Extended,6.0,1.2,15.0,1,Mobilint-ARIES,0.7047400465
+Throughput-first / Fixed / Extended,6.0,1.2,15.0,2,DeepX M1,0.6940031219
+Throughput-first / Fixed / Extended,6.0,1.2,15.0,3,Hailo-8,0.6540368955
+Throughput-first / Fixed / Extended,6.0,1.2,15.0,4,RTX PRO 6000 Max-Q,0.6343131771
+Throughput-first / Fixed / Extended,6.0,1.2,15.0,5,Qualcomm QCS6490,0.4508167691
+Concurrency-first / Variable / Base,6.0,1.2,15.0,1,RTX PRO 6000 Max-Q,0.6954625825
+Concurrency-first / Variable / Base,6.0,1.2,15.0,2,Mobilint-ARIES,0.6888912302
+Concurrency-first / Variable / Base,6.0,1.2,15.0,3,DeepX M1,0.6596160477
+Concurrency-first / Variable / Base,6.0,1.2,15.0,4,Hailo-8,0.5404494783
+Concurrency-first / Variable / Base,6.0,1.2,15.0,5,Qualcomm QCS6490,0.4599831657
+Concurrency-first / Variable / Extended,6.0,1.2,15.0,1,DeepX M1,0.7276928367
+Concurrency-first / Variable / Extended,6.0,1.2,15.0,2,Mobilint-ARIES,0.6807967775
+Concurrency-first / Variable / Extended,6.0,1.2,15.0,3,Hailo-8,0.6099142600
+Concurrency-first / Variable / Extended,6.0,1.2,15.0,4,RTX PRO 6000 Max-Q,0.5563700660
+Concurrency-first / Variable / Extended,6.0,1.2,15.0,5,Qualcomm QCS6490,0.4608129611
+Concurrency-first / Fixed / Base,6.0,1.2,15.0,1,RTX PRO 6000 Max-Q,0.8053219851
+Concurrency-first / Fixed / Base,6.0,1.2,15.0,2,Mobilint-ARIES,0.7227031541
+Concurrency-first / Fixed / Base,6.0,1.2,15.0,3,DeepX M1,0.6265764602
+Concurrency-first / Fixed / Base,6.0,1.2,15.0,4,Hailo-8,0.5953143702
+Concurrency-first / Fixed / Base,6.0,1.2,15.0,5,Qualcomm QCS6490,0.4224916874
+Concurrency-first / Fixed / Extended,6.0,1.2,15.0,1,Mobilint-ARIES,0.7078463167
+Concurrency-first / Fixed / Extended,6.0,1.2,15.0,2,DeepX M1,0.7012611668
+Concurrency-first / Fixed / Extended,6.0,1.2,15.0,3,Hailo-8,0.6538061736
+Concurrency-first / Fixed / Extended,6.0,1.2,15.0,4,RTX PRO 6000 Max-Q,0.6442575881
+Concurrency-first / Fixed / Extended,6.0,1.2,15.0,5,Qualcomm QCS6490,0.4308197784
+Accuracy-first / Variable / Base,6.0,1.2,20.0,1,Mobilint-ARIES,0.7839830939
+Accuracy-first / Variable / Base,6.0,1.2,20.0,2,DeepX M1,0.7644808875
+Accuracy-first / Variable / Base,6.0,1.2,20.0,3,RTX PRO 6000 Max-Q,0.7417462989
+Accuracy-first / Variable / Base,6.0,1.2,20.0,4,Qualcomm QCS6490,0.6863040772
+Accuracy-first / Variable / Base,6.0,1.2,20.0,5,Hailo-8,0.6267055127
+Accuracy-first / Variable / Extended,6.0,1.2,20.0,1,DeepX M1,0.8115847086
+Accuracy-first / Variable / Extended,6.0,1.2,20.0,2,Mobilint-ARIES,0.7568702685
+Accuracy-first / Variable / Extended,6.0,1.2,20.0,3,Hailo-8,0.6789190876
+Accuracy-first / Variable / Extended,6.0,1.2,20.0,4,Qualcomm QCS6490,0.6418696902
+Accuracy-first / Variable / Extended,6.0,1.2,20.0,5,RTX PRO 6000 Max-Q,0.5933970391
+Accuracy-first / Fixed / Base,6.0,1.2,20.0,1,RTX PRO 6000 Max-Q,0.8418062431
+Accuracy-first / Fixed / Base,6.0,1.2,20.0,2,Mobilint-ARIES,0.7544080734
+Accuracy-first / Fixed / Base,6.0,1.2,20.0,3,DeepX M1,0.6749814412
+Accuracy-first / Fixed / Base,6.0,1.2,20.0,4,Hailo-8,0.6512009582
+Accuracy-first / Fixed / Base,6.0,1.2,20.0,5,Qualcomm QCS6490,0.5421072407
+Accuracy-first / Fixed / Extended,6.0,1.2,20.0,1,DeepX M1,0.7399851516
+Accuracy-first / Fixed / Extended,6.0,1.2,20.0,2,Mobilint-ARIES,0.7332102520
+Accuracy-first / Fixed / Extended,6.0,1.2,20.0,3,Hailo-8,0.6985154440
+Accuracy-first / Fixed / Extended,6.0,1.2,20.0,4,RTX PRO 6000 Max-Q,0.6734449945
+Accuracy-first / Fixed / Extended,6.0,1.2,20.0,5,Qualcomm QCS6490,0.5265122211
+Latency-first / Variable / Base,6.0,1.2,20.0,1,Mobilint-ARIES,0.6861908427
+Latency-first / Variable / Base,6.0,1.2,20.0,2,RTX PRO 6000 Max-Q,0.6473631792
+Latency-first / Variable / Base,6.0,1.2,20.0,3,DeepX M1,0.6438964575
+Latency-first / Variable / Base,6.0,1.2,20.0,4,Qualcomm QCS6490,0.5307918706
+Latency-first / Variable / Base,6.0,1.2,20.0,5,Hailo-8,0.5132333120
+Latency-first / Variable / Extended,6.0,1.2,20.0,1,DeepX M1,0.7151171646
+Latency-first / Variable / Extended,6.0,1.2,20.0,2,Mobilint-ARIES,0.6786364675
+Latency-first / Variable / Extended,6.0,1.2,20.0,3,Hailo-8,0.5881413270
+Latency-first / Variable / Extended,6.0,1.2,20.0,4,RTX PRO 6000 Max-Q,0.5178905434
+Latency-first / Variable / Extended,6.0,1.2,20.0,5,Qualcomm QCS6490,0.5174599250
+Latency-first / Fixed / Base,6.0,1.2,20.0,1,RTX PRO 6000 Max-Q,0.7808881442
+Latency-first / Fixed / Base,6.0,1.2,20.0,2,Mobilint-ARIES,0.7089191684
+Latency-first / Fixed / Base,6.0,1.2,20.0,3,DeepX M1,0.6125152121
+Latency-first / Fixed / Base,6.0,1.2,20.0,4,Hailo-8,0.5802998647
+Latency-first / Fixed / Base,6.0,1.2,20.0,5,Qualcomm QCS6490,0.4758200663
+Latency-first / Fixed / Extended,6.0,1.2,20.0,1,Mobilint-ARIES,0.6968191281
+Latency-first / Fixed / Extended,6.0,1.2,20.0,2,DeepX M1,0.6900121682
+Latency-first / Fixed / Extended,6.0,1.2,20.0,3,Hailo-8,0.6417945692
+Latency-first / Fixed / Extended,6.0,1.2,20.0,4,RTX PRO 6000 Max-Q,0.6247105154
+Latency-first / Fixed / Extended,6.0,1.2,20.0,5,Qualcomm QCS6490,0.4734824816
+Throughput-first / Variable / Base,6.0,1.2,20.0,1,Mobilint-ARIES,0.6960919907
+Throughput-first / Variable / Base,6.0,1.2,20.0,2,RTX PRO 6000 Max-Q,0.6593665064
+Throughput-first / Variable / Base,6.0,1.2,20.0,3,DeepX M1,0.6488851496
+Throughput-first / Variable / Base,6.0,1.2,20.0,4,Hailo-8,0.5285362198
+Throughput-first / Variable / Base,6.0,1.2,20.0,5,Qualcomm QCS6490,0.5024597301
+Throughput-first / Variable / Extended,6.0,1.2,20.0,1,DeepX M1,0.7191081183
+Throughput-first / Variable / Extended,6.0,1.2,20.0,2,Mobilint-ARIES,0.6865573859
+Throughput-first / Variable / Extended,6.0,1.2,20.0,3,Hailo-8,0.6003836533
+Throughput-first / Variable / Extended,6.0,1.2,20.0,4,RTX PRO 6000 Max-Q,0.5274932051
+Throughput-first / Variable / Extended,6.0,1.2,20.0,5,Qualcomm QCS6490,0.4947942126
+Throughput-first / Fixed / Base,6.0,1.2,20.0,1,RTX PRO 6000 Max-Q,0.7928914713
+Throughput-first / Fixed / Base,6.0,1.2,20.0,2,Mobilint-ARIES,0.7188203164
+Throughput-first / Fixed / Base,6.0,1.2,20.0,3,DeepX M1,0.6175039042
+Throughput-first / Fixed / Base,6.0,1.2,20.0,4,Hailo-8,0.5956027725
+Throughput-first / Fixed / Base,6.0,1.2,20.0,5,Qualcomm QCS6490,0.4474879258
+Throughput-first / Fixed / Extended,6.0,1.2,20.0,1,Mobilint-ARIES,0.7047400465
+Throughput-first / Fixed / Extended,6.0,1.2,20.0,2,DeepX M1,0.6940031219
+Throughput-first / Fixed / Extended,6.0,1.2,20.0,3,Hailo-8,0.6540368955
+Throughput-first / Fixed / Extended,6.0,1.2,20.0,4,RTX PRO 6000 Max-Q,0.6343131771
+Throughput-first / Fixed / Extended,6.0,1.2,20.0,5,Qualcomm QCS6490,0.4508167691
+Concurrency-first / Variable / Base,6.0,1.2,20.0,1,RTX PRO 6000 Max-Q,0.6954625825
+Concurrency-first / Variable / Base,6.0,1.2,20.0,2,Mobilint-ARIES,0.6888912302
+Concurrency-first / Variable / Base,6.0,1.2,20.0,3,DeepX M1,0.6596160477
+Concurrency-first / Variable / Base,6.0,1.2,20.0,4,Hailo-8,0.5404494783
+Concurrency-first / Variable / Base,6.0,1.2,20.0,5,Qualcomm QCS6490,0.4599831657
+Concurrency-first / Variable / Extended,6.0,1.2,20.0,1,DeepX M1,0.7276928367
+Concurrency-first / Variable / Extended,6.0,1.2,20.0,2,Mobilint-ARIES,0.6807967775
+Concurrency-first / Variable / Extended,6.0,1.2,20.0,3,Hailo-8,0.6099142600
+Concurrency-first / Variable / Extended,6.0,1.2,20.0,4,RTX PRO 6000 Max-Q,0.5563700660
+Concurrency-first / Variable / Extended,6.0,1.2,20.0,5,Qualcomm QCS6490,0.4608129611
+Concurrency-first / Fixed / Base,6.0,1.2,20.0,1,RTX PRO 6000 Max-Q,0.8053219851
+Concurrency-first / Fixed / Base,6.0,1.2,20.0,2,Mobilint-ARIES,0.7227031541
+Concurrency-first / Fixed / Base,6.0,1.2,20.0,3,DeepX M1,0.6265764602
+Concurrency-first / Fixed / Base,6.0,1.2,20.0,4,Hailo-8,0.5953143702
+Concurrency-first / Fixed / Base,6.0,1.2,20.0,5,Qualcomm QCS6490,0.4224916874
+Concurrency-first / Fixed / Extended,6.0,1.2,20.0,1,Mobilint-ARIES,0.7078463167
+Concurrency-first / Fixed / Extended,6.0,1.2,20.0,2,DeepX M1,0.7012611668
+Concurrency-first / Fixed / Extended,6.0,1.2,20.0,3,Hailo-8,0.6538061736
+Concurrency-first / Fixed / Extended,6.0,1.2,20.0,4,RTX PRO 6000 Max-Q,0.6442575881
+Concurrency-first / Fixed / Extended,6.0,1.2,20.0,5,Qualcomm QCS6490,0.4308197784

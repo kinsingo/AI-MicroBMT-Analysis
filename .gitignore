@@ -1,0 +1,13 @@
+.DS_Store
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.coverage
+build/
+dist/
+*.egg-info/
+
+# Reproduction writes only below artifacts/.  The release keeps the verified
+# artifacts, so this directory is intentionally not ignored.

@@ -1,0 +1,68 @@
+Model,Membership,MissingMeasurements
+convnext_base,included,
+convnext_small,included,
+convnext_tiny,included,
+densenet121,excluded,DeepX M1:Single-Stream|DeepX M1:Offline|Hailo-8:Single-Stream|Hailo-8:Offline
+densenet169,excluded,DeepX M1:Single-Stream|DeepX M1:Offline|Hailo-8:Single-Stream|Hailo-8:Offline
+densenet201,excluded,DeepX M1:Single-Stream|DeepX M1:Offline|Hailo-8:Single-Stream|Hailo-8:Offline
+hf_vit_base_patch16_224,included,
+hf_vit_small_patch16_224,included,
+hf_vit_tiny_patch16_224,included,
+mobilenetv2_elu_w1_0,excluded,DeepX M1:Single-Stream|DeepX M1:Offline
+mobilenetv2_gelu_w1_0,included,
+mobilenetv2_hardswish_w1_0,included,
+mobilenetv2_leakyrelu_w1_0,included,
+mobilenetv2_mish_w1_0,included,
+mobilenetv2_prelu_w1_0,included,
+mobilenetv2_relu6_w1_0,included,
+mobilenetv2_relu_w1_0,included,
+mobilenetv2_selu_w1_0,excluded,Hailo-8:Single-Stream|Hailo-8:Offline
+mobilenetv2_silu_w1_0,included,
+mobilenetv2_w0_25,included,
+mobilenetv2_w0_5,included,
+mobilenetv2_w0_75,included,
+mobilenetv2_w1_0,included,
+mobilenetv2_w1_5,included,
+mobilenetv2_w2_0,included,
+regnet_x_1_6gf,included,
+regnet_x_3_2gf,included,
+regnet_x_400mf,included,
+regnet_x_800mf,included,
+regnet_x_8gf,included,
+regnet_y_1_6gf,excluded,Hailo-8:Single-Stream|Hailo-8:Offline
+regnet_y_3_2gf,included,
+regnet_y_400mf,excluded,Hailo-8:Single-Stream|Hailo-8:Offline
+regnet_y_800mf,included,
+regnet_y_8gf,excluded,Hailo-8:Single-Stream|Hailo-8:Offline
+resnet101_w1_0,included,
+resnet10_w1_0,included,
+resnet18_elu_w1_0,excluded,DeepX M1:Single-Stream|DeepX M1:Offline
+resnet18_gelu_w1_0,included,
+resnet18_hardswish_w1_0,included,
+resnet18_leakyrelu_w1_0,included,
+resnet18_mish_w1_0,included,
+resnet18_prelu_w1_0,included,
+resnet18_relu6_w1_0,included,
+resnet18_relu_w1_0,included,
+resnet18_selu_w1_0,excluded,Hailo-8:Single-Stream|Hailo-8:Offline
+resnet18_silu_w1_0,included,
+resnet18_w0_25,included,
+resnet18_w0_5,included,
+resnet18_w0_75,included,
+resnet18_w1_0,included,
+resnet18_w1_5,included,
+resnet18_w2_0,included,
+resnet34_w1_0,included,
+resnet50_w0_25,included,
+resnet50_w0_5,included,
+resnet50_w0_75,included,
+resnet50_w1_0,included,
+resnet50_w1_5,included,
+resnet50_w2_0,included,
+resnext50_c16_w1_0,included,
+resnext50_c32_w1_0,included,
+resnext50_c64_w1_0,excluded,DeepX M1:Single-Stream|DeepX M1:Offline
+resnext50_c8_w1_0,included,
+shufflenet_v2_x1_0,included,
+shufflenet_v2_x1_5,included,
+shufflenet_v2_x2_0,included,

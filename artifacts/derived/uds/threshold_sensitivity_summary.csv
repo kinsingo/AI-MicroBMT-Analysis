@@ -1,0 +1,17 @@
+Profile,Canonical_winner,Canonical_runner_up,Alternate_threshold_cases,Winner_retained,Top_two_set_retained
+Accuracy-first / Variable / Base,Mobilint-ARIES,DeepX M1,26,17,17
+Accuracy-first / Variable / Extended,DeepX M1,Mobilint-ARIES,26,26,26
+Accuracy-first / Fixed / Base,RTX PRO 6000 Max-Q,Mobilint-ARIES,26,26,26
+Accuracy-first / Fixed / Extended,DeepX M1,Mobilint-ARIES,26,26,26
+Latency-first / Variable / Base,Mobilint-ARIES,RTX PRO 6000 Max-Q,26,26,23
+Latency-first / Variable / Extended,DeepX M1,Mobilint-ARIES,26,26,26
+Latency-first / Fixed / Base,RTX PRO 6000 Max-Q,Mobilint-ARIES,26,26,26
+Latency-first / Fixed / Extended,Mobilint-ARIES,DeepX M1,26,17,26
+Throughput-first / Variable / Base,Mobilint-ARIES,RTX PRO 6000 Max-Q,26,26,26
+Throughput-first / Variable / Extended,DeepX M1,Mobilint-ARIES,26,26,26
+Throughput-first / Fixed / Base,RTX PRO 6000 Max-Q,Mobilint-ARIES,26,26,26
+Throughput-first / Fixed / Extended,Mobilint-ARIES,DeepX M1,26,17,26
+Concurrency-first / Variable / Base,RTX PRO 6000 Max-Q,Mobilint-ARIES,26,26,26
+Concurrency-first / Variable / Extended,DeepX M1,Mobilint-ARIES,26,26,26
+Concurrency-first / Fixed / Base,RTX PRO 6000 Max-Q,Mobilint-ARIES,26,26,26
+Concurrency-first / Fixed / Extended,Mobilint-ARIES,DeepX M1,26,17,26

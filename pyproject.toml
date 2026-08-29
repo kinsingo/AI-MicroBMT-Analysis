@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "microbmt-analysis"
+version = "1.0.0"
+description = "Reproducible logged-result analysis for the AI-MicroBMT JPDC manuscript"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "matplotlib==3.11.1",
+  "numpy==2.4.6",
+  "pandas==3.0.5",
+  "seaborn==0.13.2",
+]
+
+[project.optional-dependencies]
+test = ["pytest==9.0.2"]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+pythonpath = ["src"]

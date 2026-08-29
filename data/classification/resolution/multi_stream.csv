@@ -1,0 +1,253 @@
+task,scenario,query_samples,accuracy,samples_per_second,accelerator_type,input_resolution,benchmark_model
+Image Classification,Multi-Stream,8,74.2,170.1456053,Apple M4 ANE,inputResolution:448,resnet101_w1_0
+Image Classification,Multi-Stream,8,72.07,268.5379113,Apple M4 ANE,inputResolution:448,resnet50_w1_0
+Image Classification,Multi-Stream,8,59.45,644.3115569,Apple M4 ANE,inputResolution:448,mobilenetv2_w1_0
+Image Classification,Multi-Stream,4,74.2,169.8350768,Apple M4 ANE,inputResolution:448,resnet101_w1_0
+Image Classification,Multi-Stream,4,72.07,268.0400361,Apple M4 ANE,inputResolution:448,resnet50_w1_0
+Image Classification,Multi-Stream,4,59.45,644.1350573,Apple M4 ANE,inputResolution:448,mobilenetv2_w1_0
+Image Classification,Multi-Stream,3,74.2,169.9972142,Apple M4 ANE,inputResolution:448,resnet101_w1_0
+Image Classification,Multi-Stream,3,72.07,268.6551012,Apple M4 ANE,inputResolution:448,resnet50_w1_0
+Image Classification,Multi-Stream,3,59.45,641.7644242,Apple M4 ANE,inputResolution:448,mobilenetv2_w1_0
+Image Classification,Multi-Stream,2,74.2,169.7755739,Apple M4 ANE,inputResolution:448,resnet101_w1_0
+Image Classification,Multi-Stream,2,72.07,268.3521146,Apple M4 ANE,inputResolution:448,resnet50_w1_0
+Image Classification,Multi-Stream,2,59.45,641.6194738,Apple M4 ANE,inputResolution:448,mobilenetv2_w1_0
+Image Classification,Multi-Stream,8,79.22,551.0665769,Apple M4 ANE,inputResolution:224,resnet101_w1_0
+Image Classification,Multi-Stream,8,76.91,799.3241145,Apple M4 ANE,inputResolution:224,resnet50_w1_0
+Image Classification,Multi-Stream,8,68.18,2253.288375,Apple M4 ANE,inputResolution:224,mobilenetv2_w1_0
+Image Classification,Multi-Stream,4,79.22,550.9122362,Apple M4 ANE,inputResolution:224,resnet101_w1_0
+Image Classification,Multi-Stream,4,76.91,800.0197467,Apple M4 ANE,inputResolution:224,resnet50_w1_0
+Image Classification,Multi-Stream,4,68.18,2250.419567,Apple M4 ANE,inputResolution:224,mobilenetv2_w1_0
+Image Classification,Multi-Stream,3,79.22,550.7740454,Apple M4 ANE,inputResolution:224,resnet101_w1_0
+Image Classification,Multi-Stream,3,76.91,797.5350191,Apple M4 ANE,inputResolution:224,resnet50_w1_0
+Image Classification,Multi-Stream,3,68.18,2246.325031,Apple M4 ANE,inputResolution:224,mobilenetv2_w1_0
+Image Classification,Multi-Stream,2,79.22,550.513263,Apple M4 ANE,inputResolution:224,resnet101_w1_0
+Image Classification,Multi-Stream,2,76.91,799.0863606,Apple M4 ANE,inputResolution:224,resnet50_w1_0
+Image Classification,Multi-Stream,2,68.18,2232.760676,Apple M4 ANE,inputResolution:224,mobilenetv2_w1_0
+Image Classification,Multi-Stream,8,65.32,652.8253244,Apple M4 ANE,inputResolution:112,resnet101_w1_0
+Image Classification,Multi-Stream,8,62.48,1032.250255,Apple M4 ANE,inputResolution:112,resnet50_w1_0
+Image Classification,Multi-Stream,8,48.88,3724.378695,Apple M4 ANE,inputResolution:112,mobilenetv2_w1_0
+Image Classification,Multi-Stream,4,65.32,653.1086059,Apple M4 ANE,inputResolution:112,resnet101_w1_0
+Image Classification,Multi-Stream,4,62.48,1032.969955,Apple M4 ANE,inputResolution:112,resnet50_w1_0
+Image Classification,Multi-Stream,4,48.88,3713.402017,Apple M4 ANE,inputResolution:112,mobilenetv2_w1_0
+Image Classification,Multi-Stream,3,65.32,652.6170626,Apple M4 ANE,inputResolution:112,resnet101_w1_0
+Image Classification,Multi-Stream,3,62.48,1030.043067,Apple M4 ANE,inputResolution:112,resnet50_w1_0
+Image Classification,Multi-Stream,3,48.88,3703.787271,Apple M4 ANE,inputResolution:112,mobilenetv2_w1_0
+Image Classification,Multi-Stream,2,65.32,652.3238699,Apple M4 ANE,inputResolution:112,resnet101_w1_0
+Image Classification,Multi-Stream,2,62.48,1023.561345,Apple M4 ANE,inputResolution:112,resnet50_w1_0
+Image Classification,Multi-Stream,2,48.88,3691.704123,Apple M4 ANE,inputResolution:112,mobilenetv2_w1_0
+Image Classification,Multi-Stream,8,74.21,8.82813352,Apple M4 CPU,inputResolution:448,resnet101_w1_0
+Image Classification,Multi-Stream,8,72.05,16.18920066,Apple M4 CPU,inputResolution:448,resnet50_w1_0
+Image Classification,Multi-Stream,8,59.46,114.2614304,Apple M4 CPU,inputResolution:448,mobilenetv2_w1_0
+Image Classification,Multi-Stream,4,74.21,7.805489548,Apple M4 CPU,inputResolution:448,resnet101_w1_0
+Image Classification,Multi-Stream,4,72.05,14.4883109,Apple M4 CPU,inputResolution:448,resnet50_w1_0
+Image Classification,Multi-Stream,4,59.46,100.7403559,Apple M4 CPU,inputResolution:448,mobilenetv2_w1_0
+Image Classification,Multi-Stream,3,74.21,7.151512294,Apple M4 CPU,inputResolution:448,resnet101_w1_0
+Image Classification,Multi-Stream,3,72.05,13.31001923,Apple M4 CPU,inputResolution:448,resnet50_w1_0
+Image Classification,Multi-Stream,3,59.46,86.05996436,Apple M4 CPU,inputResolution:448,mobilenetv2_w1_0
+Image Classification,Multi-Stream,2,74.21,6.140542191,Apple M4 CPU,inputResolution:448,resnet101_w1_0
+Image Classification,Multi-Stream,2,72.05,11.31679986,Apple M4 CPU,inputResolution:448,resnet50_w1_0
+Image Classification,Multi-Stream,2,59.46,67.87030373,Apple M4 CPU,inputResolution:448,mobilenetv2_w1_0
+Image Classification,Multi-Stream,8,79.21,30.41810409,Apple M4 CPU,inputResolution:224,resnet101_w1_0
+Image Classification,Multi-Stream,8,76.88,58.36695263,Apple M4 CPU,inputResolution:224,resnet50_w1_0
+Image Classification,Multi-Stream,8,68.22,380.2202434,Apple M4 CPU,inputResolution:224,mobilenetv2_w1_0
+Image Classification,Multi-Stream,4,79.21,28.45712374,Apple M4 CPU,inputResolution:224,resnet101_w1_0
+Image Classification,Multi-Stream,4,76.88,54.25363817,Apple M4 CPU,inputResolution:224,resnet50_w1_0
+Image Classification,Multi-Stream,4,68.22,300.3268414,Apple M4 CPU,inputResolution:224,mobilenetv2_w1_0
+Image Classification,Multi-Stream,3,79.21,25.99467508,Apple M4 CPU,inputResolution:224,resnet101_w1_0
+Image Classification,Multi-Stream,3,76.88,50.12127205,Apple M4 CPU,inputResolution:224,resnet50_w1_0
+Image Classification,Multi-Stream,3,68.22,239.5267315,Apple M4 CPU,inputResolution:224,mobilenetv2_w1_0
+Image Classification,Multi-Stream,2,79.21,22.51491474,Apple M4 CPU,inputResolution:224,resnet101_w1_0
+Image Classification,Multi-Stream,2,76.88,42.38222822,Apple M4 CPU,inputResolution:224,resnet50_w1_0
+Image Classification,Multi-Stream,2,68.22,171.291749,Apple M4 CPU,inputResolution:224,mobilenetv2_w1_0
+Image Classification,Multi-Stream,8,65.36,103.4156311,Apple M4 CPU,inputResolution:112,resnet101_w1_0
+Image Classification,Multi-Stream,8,62.46,204.3189091,Apple M4 CPU,inputResolution:112,resnet50_w1_0
+Image Classification,Multi-Stream,8,48.95,1108.655427,Apple M4 CPU,inputResolution:112,mobilenetv2_w1_0
+Image Classification,Multi-Stream,4,65.36,98.33664557,Apple M4 CPU,inputResolution:112,resnet101_w1_0
+Image Classification,Multi-Stream,4,62.46,190.3009703,Apple M4 CPU,inputResolution:112,resnet50_w1_0
+Image Classification,Multi-Stream,4,48.95,871.1673356,Apple M4 CPU,inputResolution:112,mobilenetv2_w1_0
+Image Classification,Multi-Stream,3,65.36,87.15414558,Apple M4 CPU,inputResolution:112,resnet101_w1_0
+Image Classification,Multi-Stream,3,62.46,172.7125802,Apple M4 CPU,inputResolution:112,resnet50_w1_0
+Image Classification,Multi-Stream,3,48.95,665.1305311,Apple M4 CPU,inputResolution:112,mobilenetv2_w1_0
+Image Classification,Multi-Stream,2,65.36,74.94447055,Apple M4 CPU,inputResolution:112,resnet101_w1_0
+Image Classification,Multi-Stream,2,62.46,141.7391881,Apple M4 CPU,inputResolution:112,resnet50_w1_0
+Image Classification,Multi-Stream,2,48.95,457.1701824,Apple M4 CPU,inputResolution:112,mobilenetv2_w1_0
+Image Classification,Multi-Stream,8,72.49,255.5932081,DeepX M1,inputResolution:448,resnet50_w1_0
+Image Classification,Multi-Stream,8,74.15,169.3122397,DeepX M1,inputResolution:448,resnet101_w1_0
+Image Classification,Multi-Stream,8,60.22,533.1890828,DeepX M1,inputResolution:448,mobilenetv2_w1_0
+Image Classification,Multi-Stream,4,72.49,218.6698782,DeepX M1,inputResolution:448,resnet50_w1_0
+Image Classification,Multi-Stream,4,74.15,136.1989058,DeepX M1,inputResolution:448,resnet101_w1_0
+Image Classification,Multi-Stream,4,60.22,426.8306684,DeepX M1,inputResolution:448,mobilenetv2_w1_0
+Image Classification,Multi-Stream,3,72.49,213.9101995,DeepX M1,inputResolution:448,resnet50_w1_0
+Image Classification,Multi-Stream,3,74.15,144.9447385,DeepX M1,inputResolution:448,resnet101_w1_0
+Image Classification,Multi-Stream,3,60.22,382.9774821,DeepX M1,inputResolution:448,mobilenetv2_w1_0
+Image Classification,Multi-Stream,2,72.49,172.4020768,DeepX M1,inputResolution:448,resnet50_w1_0
+Image Classification,Multi-Stream,2,74.15,114.5165627,DeepX M1,inputResolution:448,resnet101_w1_0
+Image Classification,Multi-Stream,2,60.22,306.7971147,DeepX M1,inputResolution:448,mobilenetv2_w1_0
+Image Classification,Multi-Stream,8,77.02,816.9985645,DeepX M1,inputResolution:224,resnet50_w1_0
+Image Classification,Multi-Stream,8,79.11,495.5963439,DeepX M1,inputResolution:224,resnet101_w1_0
+Image Classification,Multi-Stream,8,68.28,2387.366272,DeepX M1,inputResolution:224,mobilenetv2_w1_0
+Image Classification,Multi-Stream,4,77.02,638.6989867,DeepX M1,inputResolution:224,resnet50_w1_0
+Image Classification,Multi-Stream,4,79.11,384.0597637,DeepX M1,inputResolution:224,resnet101_w1_0
+Image Classification,Multi-Stream,4,68.28,1720.136977,DeepX M1,inputResolution:224,mobilenetv2_w1_0
+Image Classification,Multi-Stream,3,77.02,633.6852801,DeepX M1,inputResolution:224,resnet50_w1_0
+Image Classification,Multi-Stream,3,79.11,419.650695,DeepX M1,inputResolution:224,resnet101_w1_0
+Image Classification,Multi-Stream,3,68.28,1555.901122,DeepX M1,inputResolution:224,mobilenetv2_w1_0
+Image Classification,Multi-Stream,2,77.02,467.9005761,DeepX M1,inputResolution:224,resnet50_w1_0
+Image Classification,Multi-Stream,2,79.11,313.1096701,DeepX M1,inputResolution:224,resnet101_w1_0
+Image Classification,Multi-Stream,2,68.28,1050.374781,DeepX M1,inputResolution:224,mobilenetv2_w1_0
+Image Classification,Multi-Stream,8,62.59,1176.959789,DeepX M1,inputResolution:112,resnet50_w1_0
+Image Classification,Multi-Stream,8,65.07,696.4393193,DeepX M1,inputResolution:112,resnet101_w1_0
+Image Classification,Multi-Stream,8,48.67,3834.82329,DeepX M1,inputResolution:112,mobilenetv2_w1_0
+Image Classification,Multi-Stream,4,62.59,982.9642521,DeepX M1,inputResolution:112,resnet50_w1_0
+Image Classification,Multi-Stream,4,65.07,597.5403148,DeepX M1,inputResolution:112,resnet101_w1_0
+Image Classification,Multi-Stream,4,48.67,2971.929058,DeepX M1,inputResolution:112,mobilenetv2_w1_0
+Image Classification,Multi-Stream,3,62.59,893.1913431,DeepX M1,inputResolution:112,resnet50_w1_0
+Image Classification,Multi-Stream,3,48.67,2546.015772,DeepX M1,inputResolution:112,mobilenetv2_w1_0
+Image Classification,Multi-Stream,3,65.07,553.9182605,DeepX M1,inputResolution:112,resnet101_w1_0
+Image Classification,Multi-Stream,2,62.59,687.4521128,DeepX M1,inputResolution:112,resnet50_w1_0
+Image Classification,Multi-Stream,2,65.07,446.7655634,DeepX M1,inputResolution:112,resnet101_w1_0
+Image Classification,Multi-Stream,2,48.67,1746.06466,DeepX M1,inputResolution:112,mobilenetv2_w1_0
+Image Classification,Multi-Stream,8,74.21,345.0235793,RTX PRO 6000 Max-Q,inputResolution:448,resnet101_w1_0
+Image Classification,Multi-Stream,8,72.05,513.5525388,RTX PRO 6000 Max-Q,inputResolution:448,resnet50_w1_0
+Image Classification,Multi-Stream,8,59.46,1007.107133,RTX PRO 6000 Max-Q,inputResolution:448,mobilenetv2_w1_0
+Image Classification,Multi-Stream,4,74.21,258.0851185,RTX PRO 6000 Max-Q,inputResolution:448,resnet101_w1_0
+Image Classification,Multi-Stream,4,72.05,419.3721014,RTX PRO 6000 Max-Q,inputResolution:448,resnet50_w1_0
+Image Classification,Multi-Stream,4,59.46,869.1549485,RTX PRO 6000 Max-Q,inputResolution:448,mobilenetv2_w1_0
+Image Classification,Multi-Stream,3,74.21,176.4938892,RTX PRO 6000 Max-Q,inputResolution:448,resnet101_w1_0
+Image Classification,Multi-Stream,3,72.05,347.8921552,RTX PRO 6000 Max-Q,inputResolution:448,resnet50_w1_0
+Image Classification,Multi-Stream,3,59.46,796.7853746,RTX PRO 6000 Max-Q,inputResolution:448,mobilenetv2_w1_0
+Image Classification,Multi-Stream,2,74.21,159.3363605,RTX PRO 6000 Max-Q,inputResolution:448,resnet101_w1_0
+Image Classification,Multi-Stream,2,72.05,304.7770692,RTX PRO 6000 Max-Q,inputResolution:448,resnet50_w1_0
+Image Classification,Multi-Stream,2,59.46,775.3259266,RTX PRO 6000 Max-Q,inputResolution:448,mobilenetv2_w1_0
+Image Classification,Multi-Stream,8,79.21,868.2005571,RTX PRO 6000 Max-Q,inputResolution:224,resnet101_w1_0
+Image Classification,Multi-Stream,8,76.88,1477.858543,RTX PRO 6000 Max-Q,inputResolution:224,resnet50_w1_0
+Image Classification,Multi-Stream,8,68.22,3523.293019,RTX PRO 6000 Max-Q,inputResolution:224,mobilenetv2_w1_0
+Image Classification,Multi-Stream,4,79.21,512.6274386,RTX PRO 6000 Max-Q,inputResolution:224,resnet101_w1_0
+Image Classification,Multi-Stream,4,76.88,880.1087967,RTX PRO 6000 Max-Q,inputResolution:224,resnet50_w1_0
+Image Classification,Multi-Stream,4,68.22,2522.733415,RTX PRO 6000 Max-Q,inputResolution:224,mobilenetv2_w1_0
+Image Classification,Multi-Stream,3,79.21,409.7619943,RTX PRO 6000 Max-Q,inputResolution:224,resnet101_w1_0
+Image Classification,Multi-Stream,3,76.88,721.273928,RTX PRO 6000 Max-Q,inputResolution:224,resnet50_w1_0
+Image Classification,Multi-Stream,3,68.22,2259.512731,RTX PRO 6000 Max-Q,inputResolution:224,mobilenetv2_w1_0
+Image Classification,Multi-Stream,2,79.21,288.2391361,RTX PRO 6000 Max-Q,inputResolution:224,resnet101_w1_0
+Image Classification,Multi-Stream,2,76.88,531.7903404,RTX PRO 6000 Max-Q,inputResolution:224,resnet50_w1_0
+Image Classification,Multi-Stream,2,68.22,1700.820317,RTX PRO 6000 Max-Q,inputResolution:224,mobilenetv2_w1_0
+Image Classification,Multi-Stream,8,65.36,1177.439988,RTX PRO 6000 Max-Q,inputResolution:112,resnet101_w1_0
+Image Classification,Multi-Stream,8,62.46,2174.969289,RTX PRO 6000 Max-Q,inputResolution:112,resnet50_w1_0
+Image Classification,Multi-Stream,8,48.95,6205.781085,RTX PRO 6000 Max-Q,inputResolution:112,mobilenetv2_w1_0
+Image Classification,Multi-Stream,4,65.36,632.5793255,RTX PRO 6000 Max-Q,inputResolution:112,resnet101_w1_0
+Image Classification,Multi-Stream,4,62.46,1179.604354,RTX PRO 6000 Max-Q,inputResolution:112,resnet50_w1_0
+Image Classification,Multi-Stream,4,48.95,3385.499831,RTX PRO 6000 Max-Q,inputResolution:112,mobilenetv2_w1_0
+Image Classification,Multi-Stream,3,65.36,468.2773299,RTX PRO 6000 Max-Q,inputResolution:112,resnet101_w1_0
+Image Classification,Multi-Stream,3,62.46,900.7540598,RTX PRO 6000 Max-Q,inputResolution:112,resnet50_w1_0
+Image Classification,Multi-Stream,3,48.95,2792.682729,RTX PRO 6000 Max-Q,inputResolution:112,mobilenetv2_w1_0
+Image Classification,Multi-Stream,2,65.36,310.6825185,RTX PRO 6000 Max-Q,inputResolution:112,resnet101_w1_0
+Image Classification,Multi-Stream,2,62.46,585.4936365,RTX PRO 6000 Max-Q,inputResolution:112,resnet50_w1_0
+Image Classification,Multi-Stream,2,48.95,1705.889156,RTX PRO 6000 Max-Q,inputResolution:112,mobilenetv2_w1_0
+Image Classification,Multi-Stream,8,59.23,447.7031428,Hailo-8,inputResolution:448,mobilenetv2_w1_0
+Image Classification,Multi-Stream,8,73.5,59.24879524,Hailo-8,inputResolution:448,resnet101_w1_0
+Image Classification,Multi-Stream,8,71.98,117.4130282,Hailo-8,inputResolution:448,resnet50_w1_0
+Image Classification,Multi-Stream,4,59.23,367.1569729,Hailo-8,inputResolution:448,mobilenetv2_w1_0
+Image Classification,Multi-Stream,4,73.5,39.00300273,Hailo-8,inputResolution:448,resnet101_w1_0
+Image Classification,Multi-Stream,4,71.98,104.5278119,Hailo-8,inputResolution:448,resnet50_w1_0
+Image Classification,Multi-Stream,3,59.23,325.0079876,Hailo-8,inputResolution:448,mobilenetv2_w1_0
+Image Classification,Multi-Stream,3,73.5,31.28062815,Hailo-8,inputResolution:448,resnet101_w1_0
+Image Classification,Multi-Stream,3,71.98,96.69720727,Hailo-8,inputResolution:448,resnet50_w1_0
+Image Classification,Multi-Stream,2,59.23,274.0706951,Hailo-8,inputResolution:448,mobilenetv2_w1_0
+Image Classification,Multi-Stream,2,73.5,22.57112078,Hailo-8,inputResolution:448,resnet101_w1_0
+Image Classification,Multi-Stream,2,71.98,84.75041757,Hailo-8,inputResolution:448,resnet50_w1_0
+Image Classification,Multi-Stream,8,67.78,1365.999826,Hailo-8,inputResolution:224,mobilenetv2_w1_0
+Image Classification,Multi-Stream,8,79.21,90.13866988,Hailo-8,inputResolution:224,resnet101_w1_0
+Image Classification,Multi-Stream,8,76.94,632.4199884,Hailo-8,inputResolution:224,resnet50_w1_0
+Image Classification,Multi-Stream,4,67.78,900.4313742,Hailo-8,inputResolution:224,mobilenetv2_w1_0
+Image Classification,Multi-Stream,4,79.21,49.03229826,Hailo-8,inputResolution:224,resnet101_w1_0
+Image Classification,Multi-Stream,4,76.94,453.61372,Hailo-8,inputResolution:224,resnet50_w1_0
+Image Classification,Multi-Stream,3,67.78,811.6255858,Hailo-8,inputResolution:224,mobilenetv2_w1_0
+Image Classification,Multi-Stream,3,79.21,36.89730906,Hailo-8,inputResolution:224,resnet101_w1_0
+Image Classification,Multi-Stream,3,76.94,406.7132401,Hailo-8,inputResolution:224,resnet50_w1_0
+Image Classification,Multi-Stream,2,67.78,708.8608331,Hailo-8,inputResolution:224,mobilenetv2_w1_0
+Image Classification,Multi-Stream,2,79.21,24.93746794,Hailo-8,inputResolution:224,resnet101_w1_0
+Image Classification,Multi-Stream,2,76.94,353.7578503,Hailo-8,inputResolution:224,resnet50_w1_0
+Image Classification,Multi-Stream,8,48.42,2598.041366,Hailo-8,inputResolution:112,mobilenetv2_w1_0
+Image Classification,Multi-Stream,8,65.02,100.4721596,Hailo-8,inputResolution:112,resnet101_w1_0
+Image Classification,Multi-Stream,8,62.18,1462.166758,Hailo-8,inputResolution:112,resnet50_w1_0
+Image Classification,Multi-Stream,4,48.42,1469.784156,Hailo-8,inputResolution:112,mobilenetv2_w1_0
+Image Classification,Multi-Stream,4,65.02,50.85997444,Hailo-8,inputResolution:112,resnet101_w1_0
+Image Classification,Multi-Stream,4,62.18,783.7106033,Hailo-8,inputResolution:112,resnet50_w1_0
+Image Classification,Multi-Stream,3,48.42,1346.34585,Hailo-8,inputResolution:112,mobilenetv2_w1_0
+Image Classification,Multi-Stream,3,65.02,38.44716826,Hailo-8,inputResolution:112,resnet101_w1_0
+Image Classification,Multi-Stream,3,62.18,733.8769524,Hailo-8,inputResolution:112,resnet50_w1_0
+Image Classification,Multi-Stream,2,48.42,1183.816534,Hailo-8,inputResolution:112,mobilenetv2_w1_0
+Image Classification,Multi-Stream,2,65.02,25.79453244,Hailo-8,inputResolution:112,resnet101_w1_0
+Image Classification,Multi-Stream,2,62.18,662.8317847,Hailo-8,inputResolution:112,resnet50_w1_0
+Image Classification,Multi-Stream,8,60.06,2176.497043,Mobilint-ARIES,inputResolution:448,mobilenetv2_w1_0
+Image Classification,Multi-Stream,8,72.21,509.0852846,Mobilint-ARIES,inputResolution:448,resnet50_w1_0
+Image Classification,Multi-Stream,8,74.07,299.5756418,Mobilint-ARIES,inputResolution:448,resnet101_w1_0
+Image Classification,Multi-Stream,4,60.06,1110.935925,Mobilint-ARIES,inputResolution:448,mobilenetv2_w1_0
+Image Classification,Multi-Stream,4,72.21,353.7573658,Mobilint-ARIES,inputResolution:448,resnet50_w1_0
+Image Classification,Multi-Stream,4,74.07,223.9235315,Mobilint-ARIES,inputResolution:448,resnet101_w1_0
+Image Classification,Multi-Stream,3,60.06,899.6146385,Mobilint-ARIES,inputResolution:448,mobilenetv2_w1_0
+Image Classification,Multi-Stream,3,72.21,297.7316964,Mobilint-ARIES,inputResolution:448,resnet50_w1_0
+Image Classification,Multi-Stream,3,74.07,189.2566908,Mobilint-ARIES,inputResolution:448,resnet101_w1_0
+Image Classification,Multi-Stream,2,60.06,639.1973664,Mobilint-ARIES,inputResolution:448,mobilenetv2_w1_0
+Image Classification,Multi-Stream,2,72.21,219.1030926,Mobilint-ARIES,inputResolution:448,resnet50_w1_0
+Image Classification,Multi-Stream,2,74.07,140.1256445,Mobilint-ARIES,inputResolution:448,resnet101_w1_0
+Image Classification,Multi-Stream,8,79.24,1012.132699,Mobilint-ARIES,inputResolution:224,resnet101_w1_0
+Image Classification,Multi-Stream,8,76.83,1546.270293,Mobilint-ARIES,inputResolution:224,resnet50_w1_0
+Image Classification,Multi-Stream,8,67.57,4588.956539,Mobilint-ARIES,inputResolution:224,mobilenetv2_w1_0
+Image Classification,Multi-Stream,4,67.57,2671.864855,Mobilint-ARIES,inputResolution:224,mobilenetv2_w1_0
+Image Classification,Multi-Stream,4,76.83,1170.24969,Mobilint-ARIES,inputResolution:224,resnet50_w1_0
+Image Classification,Multi-Stream,4,79.24,837.2338,Mobilint-ARIES,inputResolution:224,resnet101_w1_0
+Image Classification,Multi-Stream,3,67.57,2147.988837,Mobilint-ARIES,inputResolution:224,mobilenetv2_w1_0
+Image Classification,Multi-Stream,3,76.83,1027.591809,Mobilint-ARIES,inputResolution:224,resnet50_w1_0
+Image Classification,Multi-Stream,3,79.24,757.7992797,Mobilint-ARIES,inputResolution:224,resnet101_w1_0
+Image Classification,Multi-Stream,2,67.57,1651.211753,Mobilint-ARIES,inputResolution:224,mobilenetv2_w1_0
+Image Classification,Multi-Stream,2,79.24,588.5778077,Mobilint-ARIES,inputResolution:224,resnet101_w1_0
+Image Classification,Multi-Stream,2,76.83,808.8569886,Mobilint-ARIES,inputResolution:224,resnet50_w1_0
+Image Classification,Multi-Stream,8,47.98,7145.128662,Mobilint-ARIES,inputResolution:112,mobilenetv2_w1_0
+Image Classification,Multi-Stream,8,62.3,2001.104765,Mobilint-ARIES,inputResolution:112,resnet50_w1_0
+Image Classification,Multi-Stream,8,64.71,1235.078462,Mobilint-ARIES,inputResolution:112,resnet101_w1_0
+Image Classification,Multi-Stream,4,47.98,5136.83215,Mobilint-ARIES,inputResolution:112,mobilenetv2_w1_0
+Image Classification,Multi-Stream,4,62.3,1773.416591,Mobilint-ARIES,inputResolution:112,resnet50_w1_0
+Image Classification,Multi-Stream,4,64.71,1127.689702,Mobilint-ARIES,inputResolution:112,resnet101_w1_0
+Image Classification,Multi-Stream,3,47.98,4202.903171,Mobilint-ARIES,inputResolution:112,mobilenetv2_w1_0
+Image Classification,Multi-Stream,3,62.3,1624.022877,Mobilint-ARIES,inputResolution:112,resnet50_w1_0
+Image Classification,Multi-Stream,3,64.71,1063.954931,Mobilint-ARIES,inputResolution:112,resnet101_w1_0
+Image Classification,Multi-Stream,2,47.98,3110.168227,Mobilint-ARIES,inputResolution:112,mobilenetv2_w1_0
+Image Classification,Multi-Stream,2,62.3,1389.770568,Mobilint-ARIES,inputResolution:112,resnet50_w1_0
+Image Classification,Multi-Stream,2,64.71,930.3893754,Mobilint-ARIES,inputResolution:112,resnet101_w1_0
+Image Classification,Multi-Stream,8,75.13,63.92777754,Qualcomm QCS6490,inputResolution:448,resnet101_w1_0
+Image Classification,Multi-Stream,8,72.57,107.1194454,Qualcomm QCS6490,inputResolution:448,resnet50_w1_0
+Image Classification,Multi-Stream,8,61.3,324.7713713,Qualcomm QCS6490,inputResolution:448,mobilenetv2_w1_0
+Image Classification,Multi-Stream,4,75.13,65.56064865,Qualcomm QCS6490,inputResolution:448,resnet101_w1_0
+Image Classification,Multi-Stream,4,72.57,99.48730614,Qualcomm QCS6490,inputResolution:448,resnet50_w1_0
+Image Classification,Multi-Stream,4,61.3,295.2708957,Qualcomm QCS6490,inputResolution:448,mobilenetv2_w1_0
+Image Classification,Multi-Stream,3,75.13,71.63462011,Qualcomm QCS6490,inputResolution:448,resnet101_w1_0
+Image Classification,Multi-Stream,3,72.57,97.06215559,Qualcomm QCS6490,inputResolution:448,resnet50_w1_0
+Image Classification,Multi-Stream,3,61.3,278.8577948,Qualcomm QCS6490,inputResolution:448,mobilenetv2_w1_0
+Image Classification,Multi-Stream,2,75.13,56.31785077,Qualcomm QCS6490,inputResolution:448,resnet101_w1_0
+Image Classification,Multi-Stream,2,72.57,90.14249078,Qualcomm QCS6490,inputResolution:448,resnet50_w1_0
+Image Classification,Multi-Stream,2,61.3,236.9705676,Qualcomm QCS6490,inputResolution:448,mobilenetv2_w1_0
+Image Classification,Multi-Stream,8,79.26,173.0064691,Qualcomm QCS6490,inputResolution:224,resnet101_w1_0
+Image Classification,Multi-Stream,8,76.62,256.1500908,Qualcomm QCS6490,inputResolution:224,resnet50_w1_0
+Image Classification,Multi-Stream,8,68.14,543.8710878,Qualcomm QCS6490,inputResolution:224,mobilenetv2_w1_0
+Image Classification,Multi-Stream,4,79.26,168.2496011,Qualcomm QCS6490,inputResolution:224,resnet101_w1_0
+Image Classification,Multi-Stream,4,76.62,267.2096767,Qualcomm QCS6490,inputResolution:224,resnet50_w1_0
+Image Classification,Multi-Stream,4,68.14,526.6564883,Qualcomm QCS6490,inputResolution:224,mobilenetv2_w1_0
+Image Classification,Multi-Stream,3,79.26,165.3661594,Qualcomm QCS6490,inputResolution:224,resnet101_w1_0
+Image Classification,Multi-Stream,3,76.62,256.7988344,Qualcomm QCS6490,inputResolution:224,resnet50_w1_0
+Image Classification,Multi-Stream,3,68.14,474.1306099,Qualcomm QCS6490,inputResolution:224,mobilenetv2_w1_0
+Image Classification,Multi-Stream,2,68.14,268.9396957,Qualcomm QCS6490,inputResolution:224,mobilenetv2_w1_0
+Image Classification,Multi-Stream,2,79.26,175.0629502,Qualcomm QCS6490,inputResolution:224,resnet101_w1_0
+Image Classification,Multi-Stream,2,76.62,262.4466959,Qualcomm QCS6490,inputResolution:224,resnet50_w1_0
+Image Classification,Multi-Stream,8,65.02,190.3341727,Qualcomm QCS6490,inputResolution:112,resnet101_w1_0
+Image Classification,Multi-Stream,8,62.33,278.4636566,Qualcomm QCS6490,inputResolution:112,resnet50_w1_0
+Image Classification,Multi-Stream,8,48.09,663.3876677,Qualcomm QCS6490,inputResolution:112,mobilenetv2_w1_0
+Image Classification,Multi-Stream,4,65.02,179.7321254,Qualcomm QCS6490,inputResolution:112,resnet101_w1_0
+Image Classification,Multi-Stream,4,62.33,250.5597753,Qualcomm QCS6490,inputResolution:112,resnet50_w1_0
+Image Classification,Multi-Stream,4,48.09,722.0506421,Qualcomm QCS6490,inputResolution:112,mobilenetv2_w1_0
+Image Classification,Multi-Stream,3,65.02,172.8073195,Qualcomm QCS6490,inputResolution:112,resnet101_w1_0
+Image Classification,Multi-Stream,3,62.33,254.8551175,Qualcomm QCS6490,inputResolution:112,resnet50_w1_0
+Image Classification,Multi-Stream,3,48.09,666.5419057,Qualcomm QCS6490,inputResolution:112,mobilenetv2_w1_0
+Image Classification,Multi-Stream,2,65.02,174.2390958,Qualcomm QCS6490,inputResolution:112,resnet101_w1_0
+Image Classification,Multi-Stream,2,62.33,245.5906359,Qualcomm QCS6490,inputResolution:112,resnet50_w1_0
+Image Classification,Multi-Stream,2,48.09,599.4224502,Qualcomm QCS6490,inputResolution:112,mobilenetv2_w1_0

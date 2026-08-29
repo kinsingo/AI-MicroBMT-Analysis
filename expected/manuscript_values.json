@@ -1,0 +1,766 @@
+{
+  "schema_version": "1.0",
+  "generated_from": {
+    "manuscript_compile_root": "Overleaf Projects/JPDC_MicroBMT",
+    "compile_entrypoint": "main.tex",
+    "excluded_tree": "src_edit/",
+    "scope": "Five data-derived figures and five data-derived tables in the final compile-target manuscript",
+    "snapshot_date": "2026-08-29"
+  },
+  "validation_policy": {
+    "exact_asset_sha256": "Required only when validation.mode is exact_sha256. Paths and hashes are listed in checksums.sha256.",
+    "structural_reference": "Validate the stated panel/category structure and the golden plot-data source. Informational manuscript-source hashes are not enforced.",
+    "table_numeric_absolute_tolerance": 1e-09,
+    "table_display_values": "Display strings must match exactly after applying each table's display_rounding rule.",
+    "missing_numeric_value": null
+  },
+  "known_mismatches": [
+    {
+      "id": "scenario_common_set_56_vs_caption_67",
+      "artifact_label": "tab:scenario_dependence",
+      "status": "unresolved_manuscript_caption_mismatch",
+      "manuscript_caption_claim": "median speedup vs. Apple M4 CPU over 67 models",
+      "actual_generation_rule": "strict intersection containing matched Single-Stream and Offline measurements for the CPU reference and all six reported non-CPU targets",
+      "actual_model_count": 56,
+      "caption_model_count": 67,
+      "impact": "The displayed values reproduce exactly from the 56-model common set, not a 67-model common set. Do not silently describe them as 67-model medians."
+    },
+    {
+      "id": "activation_publication_renderer_reconstructed",
+      "artifact_labels": [
+        "fig:activation_speedup",
+        "fig:activation_accuracy"
+      ],
+      "status": "reconstructed_renderer_structural_validation",
+      "impact": "The repository reproduces the underlying values, panel structure, and manuscript pixel dimensions. The historical publication renderer was absent, so byte-identical PNG hashes are not enforced."
+    },
+    {
+      "id": "radar_publication_renderer_reconstructed",
+      "artifact_label": "fig:combined_radar_chart_log10",
+      "status": "reconstructed_renderer_structural_validation",
+      "impact": "The repository now writes the manuscript filename and reproduces the plotted values, missing-value semantics, structure, and pixel dimensions. The historical publication renderer was absent, so a byte-identical PNG hash is not enforced."
+    }
+  ],
+  "figures": [
+    {
+      "label": "fig:activation_speedup",
+      "artifact": "artifacts/figures/activation_speedup_comparison.png",
+      "manuscript_asset": "analysis_charts/activation_sweep/activation_speedup_comparison.png",
+      "validation": {
+        "mode": "structural_golden_source",
+        "enforced_sha256": null,
+        "reason": "The historical publication renderer was unavailable; validate reproduced values, structure, and publication dimensions instead of a PNG byte hash."
+      },
+      "manuscript_golden_source_reference": {
+        "sha256_informational_only": "434df005ce95c92e064c2edb23306af7e94ae22374f04b412e71aee07b106881",
+        "format": "PNG",
+        "width_px": 2261,
+        "height_px": 2355
+      },
+      "structure": {
+        "layout": "2x1",
+        "panels": [
+          "MobileNetV2",
+          "ResNet-18"
+        ],
+        "activation_order": [
+          "ELU",
+          "GELU",
+          "HARDSWISH",
+          "LEAKYRELU",
+          "MISH",
+          "PRELU",
+          "RELU",
+          "RELU6",
+          "SELU",
+          "SILU"
+        ],
+        "non_cpu_target_count": 6,
+        "y_scale": "logarithmic",
+        "parity_line": 1,
+        "missing_bar_semantics": "compile/PTQ/runtime failure"
+      },
+      "golden_data_outputs": [
+        "artifacts/audits/activation_speedup_mobilenetv2.csv",
+        "artifacts/audits/activation_speedup_resnet18.csv"
+      ]
+    },
+    {
+      "label": "fig:activation_accuracy",
+      "artifact": "artifacts/figures/combined_accuracy_analysis.png",
+      "manuscript_asset": "analysis_charts/activation_sweep/combined_accuracy_analysis.png",
+      "validation": {
+        "mode": "structural_golden_source",
+        "enforced_sha256": null,
+        "reason": "The historical publication renderer was unavailable; validate reproduced values, structure, and publication dimensions instead of a PNG byte hash."
+      },
+      "manuscript_golden_source_reference": {
+        "sha256_informational_only": "b4f32c2615586b84bcf7b83b08cffda70838c9ca0ec687a25ab9e10d1b5a76e9",
+        "format": "PNG",
+        "width_px": 2262,
+        "height_px": 2356
+      },
+      "structure": {
+        "layout": "2x1 heatmaps",
+        "panels": [
+          "MobileNetV2",
+          "ResNet-18"
+        ],
+        "activation_count": 10,
+        "non_cpu_target_count": 6,
+        "metric": "relative accuracy degradation versus the matched Apple M4 CPU result, percent",
+        "missing_cell_semantics": "compile/PTQ/runtime failure"
+      },
+      "golden_data_outputs": [
+        "artifacts/audits/detailed_degradation_data.csv",
+        "artifacts/audits/activation_degradation_summary.csv",
+        "artifacts/audits/npu_platform_summary.csv"
+      ]
+    },
+    {
+      "label": "fig:resolution_scaling_combined",
+      "artifact": "artifacts/figures/resolution_scaling_combined.pdf",
+      "manuscript_asset": "analysis_charts/inputResolution_combined/resolution_scaling_combined.pdf",
+      "validation": {
+        "mode": "exact_sha256",
+        "enforced_sha256": "2369b10eafd655110c614b438bcfd3e7960b635f40032765283d13cd4dc0a6e4"
+      },
+      "asset_properties": {
+        "format": "PDF 1.4",
+        "pages": 1,
+        "media_box_points": [
+          518.2905123965,
+          333.65
+        ],
+        "page_size_inches": [
+          7.198479,
+          4.634028
+        ]
+      },
+      "structure": {
+        "layout": "2x3",
+        "models": [
+          "MobileNetV2",
+          "ResNet-50",
+          "ResNet-101"
+        ],
+        "resolution_count": 26,
+        "resolution_min": 48,
+        "resolution_max": 448,
+        "resolution_step": 16,
+        "top_row": "Single-Stream latency normalized to 224x224 with quadratic pixel-growth reference",
+        "bottom_row": "Offline-to-Single-Stream gain used as the direct S3 input"
+      },
+      "golden_data_outputs": [
+        "artifacts/audits/resolution_scaling_combined_data.csv"
+      ]
+    },
+    {
+      "label": "fig:classification_fixed_n_224",
+      "artifact": "artifacts/figures/classification_fixed_n_224.pdf",
+      "manuscript_asset": "analysis_charts/concurrency/classification_fixed_n_224.pdf",
+      "validation": {
+        "mode": "exact_sha256",
+        "enforced_sha256": "bc1921aeede06650b9997e82054b2e783a87b455ccd529dad8c4ead45af40174"
+      },
+      "asset_properties": {
+        "format": "PDF 1.4",
+        "pages": 1,
+        "media_box_points": [
+          509.4380066888,
+          333.95
+        ],
+        "page_size_inches": [
+          7.075528,
+          4.638194
+        ]
+      },
+      "structure": {
+        "layout": "2x3",
+        "models": [
+          "MobileNetV2",
+          "ResNet-50",
+          "ResNet-101"
+        ],
+        "resolution": 224,
+        "fixed_n_measured": [
+          2,
+          3,
+          4,
+          8
+        ],
+        "n1_reference": "derived from matched Single-Stream latency",
+        "top_row": "G(N)=Q(N)/Q(1), with ideal linear-growth reference",
+        "bottom_row": "raw aggregate throughput on a common logarithmic scale, with Offline as a disconnected measured endpoint"
+      },
+      "golden_data_outputs": [
+        "artifacts/audits/classification_fixed_n_224_plot_data.csv",
+        "artifacts/audits/classification_s6_workload.csv"
+      ]
+    },
+    {
+      "label": "fig:combined_radar_chart_log10",
+      "artifact": "artifacts/figures/combined_radar_chart_log10_single_column.png",
+      "manuscript_asset": "fig/combined_radar_chart_log10_single_column.png",
+      "validation": {
+        "mode": "structural_golden_source",
+        "enforced_sha256": null,
+        "reason": "The historical publication renderer was unavailable; validate the reconstructed filename, plotted data, missing-value policy, structure, and dimensions instead of a PNG byte hash."
+      },
+      "manuscript_golden_source_reference": {
+        "sha256_informational_only": "95e68c8f0341afcbdff1524d90b773ac93ce67892488e1e4ad5e9fe302cd95d1",
+        "format": "PNG",
+        "width_px": 4320,
+        "height_px": 2423
+      },
+      "structure": {
+        "layout": "1x2 polar charts",
+        "panels": [
+          "Single-Stream throughput",
+          "Offline throughput"
+        ],
+        "model_axis_count": 20,
+        "target_count": 6,
+        "targets": [
+          "Apple M4 CPU",
+          "Apple M4 ANE",
+          "Mobilint-ARIES",
+          "DeepX M1",
+          "Hailo-8",
+          "RTX PRO 6000 Max-Q"
+        ],
+        "normalization": "100 * log10(T + 1) / log10(T_max + 1), with one T_max shared by both panels",
+        "invalid_or_missing_throughput_value": 0
+      },
+      "golden_data_outputs": [
+        "artifacts/audits/detection_single_stream_throughput_data.csv",
+        "artifacts/audits/detection_offline_throughput_data.csv"
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "label": "tab:case_breakdown_67",
+      "artifact": "artifacts/tables/case_breakdown_67.csv",
+      "manuscript_source": "src/Results Subsection/Full-Suite Feasibility Under the UDS Gate.tex",
+      "validation": {
+        "mode": "parsed_values",
+        "display_rounding": "integer counts; exact comparison",
+        "columns": [
+          "Accelerator",
+          "C1",
+          "C2",
+          "C3",
+          "C4"
+        ]
+      },
+      "gate": {
+        "theta": 1,
+        "tau_accuracy_percent": 4,
+        "minimum_absolute_quality_percent": 15,
+        "intended_models_per_stack": 67
+      },
+      "rows": [
+        {
+          "Accelerator": "DeepX M1",
+          "C1": 48,
+          "C2": 5,
+          "C3": 3,
+          "C4": 11
+        },
+        {
+          "Accelerator": "Mobilint-ARIES",
+          "C1": 63,
+          "C2": 0,
+          "C3": 4,
+          "C4": 0
+        },
+        {
+          "Accelerator": "Hailo-8",
+          "C1": 48,
+          "C2": 1,
+          "C3": 6,
+          "C4": 12
+        },
+        {
+          "Accelerator": "Qualcomm QCS6490",
+          "C1": 44,
+          "C2": 9,
+          "C3": 12,
+          "C4": 2
+        },
+        {
+          "Accelerator": "Apple M4 ANE",
+          "C1": 54,
+          "C2": 13,
+          "C3": 0,
+          "C4": 0
+        },
+        {
+          "Accelerator": "RTX PRO 6000 Max-Q",
+          "C1": 67,
+          "C2": 0,
+          "C3": 0,
+          "C4": 0
+        }
+      ]
+    },
+    {
+      "label": "tab:scenario_dependence",
+      "artifact": "artifacts/tables/scenario_dependence.csv",
+      "manuscript_source": "src/Results Subsection/Scenario Dependence Motivates Decomposed UDS.tex",
+      "validation": {
+        "mode": "parsed_values_with_known_semantic_mismatch",
+        "display_rounding": "nearest 0.1, fixed one decimal",
+        "columns": [
+          "Accelerator",
+          "SingleStreamSpeedup",
+          "OfflineSpeedup"
+        ]
+      },
+      "population": {
+        "generated_strict_common_model_count": 56,
+        "manuscript_caption_model_count": 67,
+        "status": "mismatch; see known_mismatches"
+      },
+      "rows": [
+        {
+          "Accelerator": "Apple M4 ANE",
+          "full": {
+            "SingleStreamSpeedup": 21.93613811993401,
+            "OfflineSpeedup": 7.315291951625229
+          },
+          "display": {
+            "SingleStreamSpeedup": "21.9",
+            "OfflineSpeedup": "7.3"
+          }
+        },
+        {
+          "Accelerator": "RTX PRO 6000 Max-Q",
+          "full": {
+            "SingleStreamSpeedup": 12.669426832370384,
+            "OfflineSpeedup": 23.162636246206993
+          },
+          "display": {
+            "SingleStreamSpeedup": "12.7",
+            "OfflineSpeedup": "23.2"
+          }
+        },
+        {
+          "Accelerator": "Mobilint-ARIES",
+          "full": {
+            "SingleStreamSpeedup": 11.011673543846442,
+            "OfflineSpeedup": 18.038895749815584
+          },
+          "display": {
+            "SingleStreamSpeedup": "11.0",
+            "OfflineSpeedup": "18.0"
+          }
+        },
+        {
+          "Accelerator": "DeepX M1",
+          "full": {
+            "SingleStreamSpeedup": 6.097992825138551,
+            "OfflineSpeedup": 7.411583249736475
+          },
+          "display": {
+            "SingleStreamSpeedup": "6.1",
+            "OfflineSpeedup": "7.4"
+          }
+        },
+        {
+          "Accelerator": "Hailo-8",
+          "full": {
+            "SingleStreamSpeedup": 4.440479450298627,
+            "OfflineSpeedup": 7.506737865222184
+          },
+          "display": {
+            "SingleStreamSpeedup": "4.4",
+            "OfflineSpeedup": "7.5"
+          }
+        },
+        {
+          "Accelerator": "Qualcomm QCS6490",
+          "full": {
+            "SingleStreamSpeedup": 4.157670339708883,
+            "OfflineSpeedup": 1.9694273657973431
+          },
+          "display": {
+            "SingleStreamSpeedup": "4.2",
+            "OfflineSpeedup": "2.0"
+          }
+        }
+      ]
+    },
+    {
+      "label": "tab:uds_winner_summary",
+      "artifact": "artifacts/tables/uds_winner_summary.csv",
+      "manuscript_source": "src/Results Subsection/Extended UDS Comparison.tex",
+      "validation": {
+        "mode": "parsed_values",
+        "display_rounding": "score to nearest 0.001 with leading zero suppressed; weights shown to two decimals with exact component order",
+        "columns": [
+          "Profile",
+          "Input",
+          "BaseWinner",
+          "BaseScore",
+          "BaseWeights",
+          "ExtendedWinner",
+          "ExtendedScore",
+          "ExtendedWeights"
+        ]
+      },
+      "device_display_aliases": {
+        "Mobilint-ARIES": "ARIES",
+        "RTX PRO 6000 Max-Q": "RTX"
+      },
+      "rows": [
+        {
+          "Profile": "Accuracy-first",
+          "Input": "Variable",
+          "InputDisplay": "Var.",
+          "Base": {
+            "Winner": "Mobilint-ARIES",
+            "WinnerDisplay": "ARIES",
+            "ScoreFull": 0.7684016046,
+            "ScoreDisplay": ".768",
+            "Weights": [0.2, 0.1, 0.3, 0.3, 0.05, 0.05],
+            "WeightsDisplay": "(.20,.10,.30,.30,.05,.05)"
+          },
+          "Extended": {
+            "Winner": "DeepX M1",
+            "WinnerDisplay": "DeepX M1",
+            "ScoreFull": 0.8023160637,
+            "ScoreDisplay": ".802",
+            "Weights": [0.16, 0.08, 0.24, 0.24, 0.04, 0.04, 0.1, 0.1],
+            "WeightsDisplay": "(.16,.08,.24,.24,.04,.04,.10,.10)"
+          }
+        },
+        {
+          "Profile": "Accuracy-first",
+          "Input": "Fixed",
+          "InputDisplay": "Fixed",
+          "Base": {
+            "Winner": "RTX PRO 6000 Max-Q",
+            "WinnerDisplay": "RTX",
+            "ScoreFull": 0.8446586591,
+            "ScoreDisplay": ".845",
+            "Weights": [0.2, 0.15, 0, 0.3, 0.15, 0.2],
+            "WeightsDisplay": "(.20,.15,0,.30,.15,.20)"
+          },
+          "Extended": {
+            "Winner": "DeepX M1",
+            "WinnerDisplay": "DeepX M1",
+            "ScoreFull": 0.7313040081,
+            "ScoreDisplay": ".731",
+            "Weights": [0.16, 0.12, 0, 0.24, 0.12, 0.16, 0.1, 0.1],
+            "WeightsDisplay": "(.16,.12,0,.24,.12,.16,.10,.10)"
+          }
+        },
+        {
+          "Profile": "Latency-first",
+          "Input": "Variable",
+          "InputDisplay": "Var.",
+          "Base": {
+            "Winner": "Mobilint-ARIES",
+            "WinnerDisplay": "ARIES",
+            "ScoreFull": 0.6855653853,
+            "ScoreDisplay": ".686",
+            "Weights": [0.1, 0.3, 0.25, 0.1, 0.15, 0.1],
+            "WeightsDisplay": "(.10,.30,.25,.10,.15,.10)"
+          },
+          "Extended": {
+            "Winner": "DeepX M1",
+            "WinnerDisplay": "DeepX M1",
+            "ScoreFull": 0.715765682,
+            "ScoreDisplay": ".716",
+            "Weights": [0.08, 0.24, 0.2, 0.08, 0.12, 0.08, 0.1, 0.1],
+            "WeightsDisplay": "(.08,.24,.20,.08,.12,.08,.10,.10)"
+          }
+        },
+        {
+          "Profile": "Latency-first",
+          "Input": "Fixed",
+          "InputDisplay": "Fixed",
+          "Base": {
+            "Winner": "RTX PRO 6000 Max-Q",
+            "WinnerDisplay": "RTX",
+            "ScoreFull": 0.7865929763,
+            "ScoreDisplay": ".787",
+            "Weights": [0.2, 0.3, 0, 0.15, 0.15, 0.2],
+            "WeightsDisplay": "(.20,.30,0,.15,.15,.20)"
+          },
+          "Extended": {
+            "Winner": "Mobilint-ARIES",
+            "WinnerDisplay": "ARIES",
+            "ScoreFull": 0.6925601301,
+            "ScoreDisplay": ".693",
+            "Weights": [0.16, 0.24, 0, 0.12, 0.12, 0.16, 0.1, 0.1],
+            "WeightsDisplay": "(.16,.24,0,.12,.12,.16,.10,.10)"
+          }
+        },
+        {
+          "Profile": "Throughput-first",
+          "Input": "Variable",
+          "InputDisplay": "Var.",
+          "Base": {
+            "Winner": "Mobilint-ARIES",
+            "WinnerDisplay": "ARIES",
+            "ScoreFull": 0.69234084,
+            "ScoreDisplay": ".692",
+            "Weights": [0.1, 0.15, 0.25, 0.1, 0.3, 0.1],
+            "WeightsDisplay": "(.10,.15,.25,.10,.30,.10)"
+          },
+          "Extended": {
+            "Winner": "DeepX M1",
+            "WinnerDisplay": "DeepX M1",
+            "ScoreFull": 0.7164182937,
+            "ScoreDisplay": ".716",
+            "Weights": [0.08, 0.12, 0.2, 0.08, 0.24, 0.08, 0.1, 0.1],
+            "WeightsDisplay": "(.08,.12,.20,.08,.24,.08,.10,.10)"
+          }
+        },
+        {
+          "Profile": "Throughput-first",
+          "Input": "Fixed",
+          "InputDisplay": "Fixed",
+          "Base": {
+            "Winner": "RTX PRO 6000 Max-Q",
+            "WinnerDisplay": "RTX",
+            "ScoreFull": 0.7957438874,
+            "ScoreDisplay": ".796",
+            "Weights": [0.2, 0.15, 0, 0.15, 0.3, 0.2],
+            "WeightsDisplay": "(.20,.15,0,.15,.30,.20)"
+          },
+          "Extended": {
+            "Winner": "Mobilint-ARIES",
+            "WinnerDisplay": "ARIES",
+            "ScoreFull": 0.6979804939,
+            "ScoreDisplay": ".698",
+            "Weights": [0.16, 0.12, 0, 0.12, 0.24, 0.16, 0.1, 0.1],
+            "WeightsDisplay": "(.16,.12,0,.12,.24,.16,.10,.10)"
+          }
+        },
+        {
+          "Profile": "Concurrency-first",
+          "Input": "Variable",
+          "InputDisplay": "Var.",
+          "Base": {
+            "Winner": "RTX PRO 6000 Max-Q",
+            "WinnerDisplay": "RTX",
+            "ScoreFull": 0.6973641932,
+            "ScoreDisplay": ".697",
+            "Weights": [0.1, 0.1, 0.2, 0.1, 0.2, 0.3],
+            "WeightsDisplay": "(.10,.10,.20,.10,.20,.30)"
+          },
+          "Extended": {
+            "Winner": "DeepX M1",
+            "WinnerDisplay": "DeepX M1",
+            "ScoreFull": 0.7244155107,
+            "ScoreDisplay": ".724",
+            "Weights": [0.08, 0.08, 0.16, 0.08, 0.16, 0.24, 0.1, 0.1],
+            "WeightsDisplay": "(.08,.08,.16,.08,.16,.24,.10,.10)"
+          }
+        },
+        {
+          "Profile": "Concurrency-first",
+          "Input": "Fixed",
+          "InputDisplay": "Fixed",
+          "Base": {
+            "Winner": "RTX PRO 6000 Max-Q",
+            "WinnerDisplay": "RTX",
+            "ScoreFull": 0.8072235958,
+            "ScoreDisplay": ".807",
+            "Weights": [0.25, 0.1, 0, 0.1, 0.25, 0.3],
+            "WeightsDisplay": "(.25,.10,0,.10,.25,.30)"
+          },
+          "Extended": {
+            "Winner": "Mobilint-ARIES",
+            "WinnerDisplay": "ARIES",
+            "ScoreFull": 0.7016872278,
+            "ScoreDisplay": ".702",
+            "Weights": [0.2, 0.08, 0, 0.08, 0.2, 0.24, 0.1, 0.1],
+            "WeightsDisplay": "(.20,.08,0,.08,.20,.24,.10,.10)"
+          }
+        }
+      ]
+    },
+    {
+      "label": "tab:uds_subscores_summary",
+      "artifact": "artifacts/tables/uds_subscores_summary.csv",
+      "manuscript_source": "src/Results Subsection/Extended UDS Comparison.tex",
+      "validation": {
+        "mode": "parsed_values",
+        "display_rounding": "nearest 0.001; suppress leading zero for fractional values; render exact one as 1.000, exact zero as .000, and null as N/A",
+        "columns": [
+          "Device",
+          "S1",
+          "S2",
+          "S3",
+          "S4",
+          "S5",
+          "S6",
+          "S7",
+          "S8"
+        ]
+      },
+      "rows": [
+        {
+          "Device": "Apple M4 ANE",
+          "full": [0.8059701493, 0.7852364259, 0.9754485772, 1, 0.4716387803, 0.3025784889, null, null],
+          "display": [".806", ".785", ".975", "1.000", ".472", ".303", "N/A", "N/A"]
+        },
+        {
+          "Device": "DeepX M1",
+          "full": [0.7164179104, 0.4760181513, 0.8463579071, 0.8432141247, 0.4814565827, 0.6213049121, 0.999999986, 0.9999999992],
+          "display": [".716", ".476", ".846", ".843", ".481", ".621", "1.000", "1.000"]
+        },
+        {
+          "Device": "Hailo-8",
+          "full": [0.7164179104, 0.419651153, 0.4115975648, 0.8872718786, 0.498838111, 0.5156224331, 0.9448643868, 0.8430568385],
+          "display": [".716", ".420", ".412", ".887", ".499", ".516", ".945", ".843"]
+        },
+        {
+          "Device": "Mobilint-ARIES",
+          "DeviceDisplay": "ARIES",
+          "full": [0.9402985075, 0.589959975, 0.7064475235, 0.8252882391, 0.635129673, 0.6013738634, 0.5397504153, 0.750769658],
+          "display": [".940", ".590", ".706", ".825", ".635", ".601", ".540", ".751"]
+        },
+        {
+          "Device": "Qualcomm QCS6490",
+          "DeviceDisplay": "QCS6490",
+          "full": [0.6567164179, 0.461871741, 0.7430196129, 0.8404275145, 0.2506683404, 0.2096670391, 0.4746468325, 0.4888376679],
+          "display": [".657", ".462", ".743", ".840", ".251", ".210", ".475", ".489"]
+        },
+        {
+          "Device": "RTX PRO 6000 Max-Q",
+          "DeviceDisplay": "RTX",
+          "full": [1, 0.6128954477, 0.3691783676, 1, 0.6739015217, 0.7581955686, 0, 0],
+          "display": ["1.000", ".613", ".369", "1.000", ".674", ".758", ".000", ".000"]
+        }
+      ]
+    },
+    {
+      "label": "tab:det_case_summary",
+      "artifact": "artifacts/tables/det_case_summary.csv",
+      "manuscript_source": "src/Results Subsection/Beyond Classification: Object Detection Instantiation of UDS.tex",
+      "validation": {
+        "mode": "parsed_values",
+        "display_rounding": "component scores to nearest 0.01 with fixed two decimals and leading zero; C1-C4 are exact integers",
+        "columns": [
+          "Device",
+          "S1",
+          "S2",
+          "S4",
+          "S5",
+          "S6",
+          "C1",
+          "C2",
+          "C3",
+          "C4"
+        ]
+      },
+      "gate": {
+        "theta": 1,
+        "tau_accuracy_percent": 4,
+        "minimum_absolute_quality_percent": 15,
+        "broad_suite_model_count": 20,
+        "fixed_n_subset_model_count": 5,
+        "resolution": 640
+      },
+      "rows": [
+        {
+          "Device": "Apple M4 ANE",
+          "full": {
+            "S1": 1,
+            "S2": 0.56297041914,
+            "S4": 0.999678862995,
+            "S5": 0.411171527335,
+            "S6": 0.655812847119
+          },
+          "display": {
+            "S1": "1.00",
+            "S2": "0.56",
+            "S4": "1.00",
+            "S5": "0.41",
+            "S6": "0.66"
+          },
+          "cases": {"C1": 20, "C2": 0, "C3": 0, "C4": 0}
+        },
+        {
+          "Device": "RTX PRO 6000 Max-Q",
+          "DeviceDisplay": "RTX",
+          "full": {
+            "S1": 1,
+            "S2": 0.826332851485,
+            "S4": 1,
+            "S5": 0.519152813464,
+            "S6": 0.626620771357
+          },
+          "display": {
+            "S1": "1.00",
+            "S2": "0.83",
+            "S4": "1.00",
+            "S5": "0.52",
+            "S6": "0.63"
+          },
+          "cases": {"C1": 20, "C2": 0, "C3": 0, "C4": 0}
+        },
+        {
+          "Device": "DeepX M1",
+          "full": {
+            "S1": 0.95,
+            "S2": 0.378684679244,
+            "S4": 0.88430826052,
+            "S5": 0.342984932077,
+            "S6": 0.484048497074
+          },
+          "display": {
+            "S1": "0.95",
+            "S2": "0.38",
+            "S4": "0.88",
+            "S5": "0.34",
+            "S6": "0.48"
+          },
+          "cases": {"C1": 19, "C2": 1, "C3": 0, "C4": 0}
+        },
+        {
+          "Device": "Mobilint-ARIES",
+          "full": {
+            "S1": 0.85,
+            "S2": 0.6031142601,
+            "S4": 0.609331757983,
+            "S5": 0.669645429311,
+            "S6": 0.72442087056
+          },
+          "display": {
+            "S1": "0.85",
+            "S2": "0.60",
+            "S4": "0.61",
+            "S5": "0.67",
+            "S6": "0.72"
+          },
+          "cases": {"C1": 17, "C2": 0, "C3": 3, "C4": 0}
+        },
+        {
+          "Device": "Hailo-8",
+          "full": {
+            "S1": 0.7,
+            "S2": 0.39473909802,
+            "S4": 0.509902359224,
+            "S5": 0.310573720251,
+            "S6": 0.529947325558
+          },
+          "display": {
+            "S1": "0.70",
+            "S2": "0.39",
+            "S4": "0.51",
+            "S5": "0.31",
+            "S6": "0.53"
+          },
+          "cases": {"C1": 14, "C2": 0, "C3": 2, "C4": 4}
+        }
+      ]
+    }
+  ]
+}

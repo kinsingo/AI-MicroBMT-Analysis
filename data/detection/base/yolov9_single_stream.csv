@@ -1,0 +1,19 @@
+task,scenario,mAP50,sample_latency_average,accelerator_type,benchmark_model
+Object Detection,Single-Stream,65.56429291,28.89674963,Mobilint-ARIES,yolov9m
+Object Detection,Single-Stream,60.34019089,18.0852401,Mobilint-ARIES,yolov9s
+Object Detection,Single-Stream,50.87014008,12.78514388,Mobilint-ARIES,yolov9t
+Object Detection,Single-Stream,64.75252533,51.22446347,Hailo-8,yolov9m
+Object Detection,Single-Stream,60.3662796,44.52913237,Hailo-8,yolov9s
+Object Detection,Single-Stream,50.34733963,39.97311677,Hailo-8,yolov9t
+Object Detection,Single-Stream,51.73718262,29.42439777,DeepX M1,yolov9t
+Object Detection,Single-Stream,60.86295319,31.66902636,DeepX M1,yolov9s
+Object Detection,Single-Stream,66.09468079,52.82599666,DeepX M1,yolov9m
+Object Detection,Single-Stream,51.96505356,13.38261083,Apple M4 ANE,yolov9t
+Object Detection,Single-Stream,61.23960495,15.84390773,Apple M4 ANE,yolov9s
+Object Detection,Single-Stream,66.20127106,21.65510946,Apple M4 ANE,yolov9m
+Object Detection,Single-Stream,51.99168396,62.60135047,Apple M4 CPU,yolov9t
+Object Detection,Single-Stream,61.23288727,155.0095714,Apple M4 CPU,yolov9s
+Object Detection,Single-Stream,66.19837952,345.3845701,Apple M4 CPU,yolov9m
+Object Detection,Single-Stream,51.99170685,9.684435277,RTX PRO 6000 Max-Q,yolov9t
+Object Detection,Single-Stream,61.23288727,11.74150116,RTX PRO 6000 Max-Q,yolov9s
+Object Detection,Single-Stream,66.19838715,16.21210995,RTX PRO 6000 Max-Q,yolov9m

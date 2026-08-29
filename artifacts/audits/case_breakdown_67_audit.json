@@ -1,0 +1,54 @@
+{
+  "candidate_order": [
+    "DeepX M1",
+    "Mobilint-ARIES",
+    "Hailo-8",
+    "Qualcomm QCS6490",
+    "Apple M4 ANE",
+    "RTX PRO 6000 Max-Q"
+  ],
+  "expected_and_observed_counts": {
+    "Apple M4 ANE": [
+      54,
+      13,
+      0,
+      0
+    ],
+    "DeepX M1": [
+      48,
+      5,
+      3,
+      11
+    ],
+    "Hailo-8": [
+      48,
+      1,
+      6,
+      12
+    ],
+    "Mobilint-ARIES": [
+      63,
+      0,
+      4,
+      0
+    ],
+    "Qualcomm QCS6490": [
+      44,
+      9,
+      12,
+      2
+    ],
+    "RTX PRO 6000 Max-Q": [
+      67,
+      0,
+      0,
+      0
+    ]
+  },
+  "gate": {
+    "minimum_absolute_accuracy_pct": 15.0,
+    "tau_accuracy_drop_pct": 4.0,
+    "theta_speedup": 1.0
+  },
+  "intended_model_count": 67
+}
