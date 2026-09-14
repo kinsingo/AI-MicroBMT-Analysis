@@ -6,7 +6,7 @@ This repository reproduces the logged-result analyses used in the JPDC manuscrip
 
 It consumes the compact measurement CSVs in `data/` and regenerates the paper's activation-, resolution-, scenario-, and fixed-concurrency analyses, the object-detection instantiation, component scores \(S_1\)--\(S_8\), and profile-specific UDS results.
 
-The public JPDC companion is **[kinsingo/AI-MicroBMT-Analysis](https://github.com/kinsingo/AI-MicroBMT-Analysis)**, the repository cited in the submitted `MicroBMT.pdf`. The framework remains named **AI-MicroBMT**; the paper title above is from the submitted PDF. The earlier [AI-MicroBMT repository](https://github.com/kinsingo/AI-MicroBMT) contains the PACT preparation workflow and historical deployment examples.
+The public JPDC companion is **[kinsingo/AI-MicroBMT-Analysis](https://github.com/kinsingo/AI-MicroBMT-Analysis)**, the repository cited in the submitted `MicroBMT.pdf`. The framework remains named **AI-MicroBMT**; the paper title above is from the submitted PDF.
 
 This repository runs the **logged-result analysis** without accelerator hardware. Collecting new measurements requires the external AI-BMT application and the relevant vendor SDKs. See the [Evaluation Guide — Raw Data Collection](#evaluation-guide--raw-data-collection), [deployment references](docs/DEPLOYMENT_REFERENCES.md), and [submitted-paper review](docs/RELEASE_REVIEW.md) for the available material and remaining provenance limits.
 
@@ -15,7 +15,6 @@ This repository runs the **logged-result analysis** without accelerator hardware
 - **Reproduce the paper:** follow [Quick start](#quick-start); the compact inputs are already included.
 - **Collect new measurements:** follow the [evaluation guide](docs/EVALUATION_GUIDE.md).
 - **Inspect the evidence:** see the [figure/table map](#what-is-reproduced), [data contract](data/README.md), and [verification report](artifacts/audits/verification_report.md).
-- **Understand the earlier artifact:** see [Relationship to the PACT preparation repository](#relationship-to-the-pact-preparation-repository).
 
 ## Quick start
 
@@ -139,20 +138,6 @@ The included CSVs are sufficient for paper-result reproduction. To measure hardw
 5. Adapt the analysis in a separate copy or branch; the paper manifest and golden values deliberately reject changed inputs.
 
 The **[full evaluation guide](docs/EVALUATION_GUIDE.md)** gives the dataset sizes, warmup counts, subset definitions, field mapping, and validation steps. **[Deployment references](docs/DEPLOYMENT_REFERENCES.md)** identify historical examples and the external HAL/SDK dependencies. These dependencies are not installed by the analysis quick start.
-
-## Relationship to the PACT preparation repository
-
-The earlier repository's acquisition workflow and accelerator examples are useful references. Its analysis defaults describe an earlier study and cannot replace the JPDC configuration.
-
-| Topic | Earlier AI-MicroBMT artifact | This JPDC artifact |
-|---|---|---|
-| Components | S1–S7 | S1–S8, including measured fixed-\(N\) efficiency as S6 |
-| Optional metadata | S6 peak compute; S7 power | S7 peak compute; S8 power; explicit N/A exclusions |
-| Scenarios and tasks | Legacy classification-oriented conversion/analysis | Classification and detection; matched Single-Stream, Offline, and fixed-\(N\) evidence |
-| Data import | `convert_and_evaluate.py` writes legacy variant folders | Frozen compact CSV contracts and SHA-256 manifest |
-| Reproduction | Individual scripts and editable defaults | One reproduction command, paper declaration, golden checks, and tests |
-
-The legacy converter treats non-Single-Stream scenarios as Offline and lacks the JPDC detection/fixed-\(N\) schema. Do not use it to convert this campaign's Multi-Stream or detection records. This repository links the useful acquisition references and documents a JPDC-specific export workflow instead of importing that converter or its seven-component score outputs.
 
 ## Repository layout
 

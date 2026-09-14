@@ -2,7 +2,7 @@
 
 This repository reproduces the JPDC paper's analyses from the released measurement CSVs. Hardware data collection additionally requires the AI-BMT application and HAL library, source models and datasets, a supported accelerator, and its vendor toolchain. The historical examples below help explain backend integration; they are not a complete, verified implementation of the JPDC experiment.
 
-The reference is the earlier [`kinsingo/AI-MicroBMT` repository at commit `910d653a3b03fb6ec2ba12108dc371d28c84b7ea`](https://github.com/kinsingo/AI-MicroBMT/tree/910d653a3b03fb6ec2ba12108dc371d28c84b7ea). Links are pinned so changes to that repository's `main` branch cannot change the referenced examples. Its legacy S1–S7 scoring pipeline must not replace this repository's JPDC S1–S8 analysis.
+The deployment examples are hosted in [`kinsingo/AI-MicroBMT` at commit `910d653a3b03fb6ec2ba12108dc371d28c84b7ea`](https://github.com/kinsingo/AI-MicroBMT/tree/910d653a3b03fb6ec2ba12108dc371d28c84b7ea). Links are pinned so changes to that repository's `main` branch cannot change the referenced examples.
 
 ## Classification examples
 

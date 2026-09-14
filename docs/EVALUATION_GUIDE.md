@@ -2,7 +2,7 @@
 
 The [quick start](../README.md#quick-start) reproduces the JPDC results from the measurements already included in this repository. It does not require an accelerator, an AI-BMT account, model downloads, or new hardware measurements. Use this guide when planning a **new measurement campaign** or tracing how benchmark execution connects to the published analysis.
 
-This guide follows the acquisition and accelerator-integration workflow documented in the earlier [AI-MicroBMT evaluation guide](https://github.com/kinsingo/AI-MicroBMT/blob/910d653a3b03fb6ec2ba12108dc371d28c84b7ea/README.md#evaluation-guide--raw-data-collection), with the JPDC dataset, scenario, score, and export requirements described below. Historical source references are pinned to upstream commit `910d653a3b03fb6ec2ba12108dc371d28c84b7ea`; they are reference implementations, not a verified reconstruction of every JPDC deployment.
+This guide documents the JPDC dataset, scenario, score, and export requirements. The [AI-MicroBMT application workflow](https://github.com/kinsingo/AI-MicroBMT/blob/910d653a3b03fb6ec2ba12108dc371d28c84b7ea/README.md#evaluation-guide--raw-data-collection) provides an additional acquisition reference. Source examples are pinned to commit `910d653a3b03fb6ec2ba12108dc371d28c84b7ea`; they are reference implementations, not a verified reconstruction of every JPDC deployment.
 
 ```text
 AI-BMT application + models/datasets + vendor SDK/runtime + target hardware
@@ -19,7 +19,7 @@ Start at the [AI-BMT platform](https://www.ai-bmt.com/) and its [user-manual rep
 
 The platform homepage, manual repository, and Linux/macOS C++ guide pages were reachable during the public-artifact review on 2026-09-14. This confirms documentation access only. Application installation, authenticated model/data downloads, server export, vendor SDK access, and execution on the seven targets were not tested during that review. Those services and packages are external dependencies; record the application revision and package versions actually used. The analysis repository does not distribute the AI-BMT application or vendor SDKs.
 
-The earlier guide describes uploading completed evaluations to the server and downloading CSV results through the application or web interface. Check the current application's upload and access settings before entering submitter information or running a campaign. Keep the unabridged export and deployment records in private campaign storage; publish the compact fields in Section 5 after review.
+The linked application workflow describes uploading completed evaluations to the server and downloading CSV results through the application or web interface. Check the current application's upload and access settings before entering submitter information or running a campaign. Keep the unabridged export and deployment records in private campaign storage; publish the compact fields in Section 5 after review.
 
 ## 2. Acquire the declared models and datasets
 
@@ -87,32 +87,31 @@ For base-suite feasibility, JPDC uses CPU-parity Single-Stream speedup (`theta=1
 
 Download the completed results as CSV according to the current application's manual. Retain the original private export unchanged. Inspect its header before converting: the full platform schema is not the same as this repository's compact schema and may change between application revisions.
 
-Use [data/README.md](../data/README.md) and the exact `columns` arrays in [data/manifest.csv](../data/manifest.csv) as the public input contract. The following classification field mappings are present in the pinned [historical converter](https://github.com/kinsingo/AI-MicroBMT/blob/910d653a3b03fb6ec2ba12108dc371d28c84b7ea/convert_and_evaluate.py):
+Use [data/README.md](../data/README.md) and the exact `columns` arrays in [data/manifest.csv](../data/manifest.csv) as the public input contract. The following classification field mappings are present in the pinned [conversion example](https://github.com/kinsingo/AI-MicroBMT/blob/910d653a3b03fb6ec2ba12108dc371d28c84b7ea/convert_and_evaluate.py):
 
-| Historical raw export column | Compact column | Meaning |
+| Raw export column in the example | Compact column | Meaning |
 |---|---|---|
 | `accuracy (%)` | `accuracy` | Classification Top-1, percent |
 | `sample_latency_average (ms)` | `sample_latency_average` | Mean Single-Stream latency, milliseconds |
 | `samples_per_second (FPS)` | `samples_per_second` | Aggregate samples per second |
 | `task`, `scenario`, `accelerator_type`, `benchmark_model` | Same column names | Task/scenario and join identities |
 
-For detection, the public base files use `mAP50` and the fixed-N file uses `mAP_50`, both in percent. The old converter does not define detection raw-field mappings; inspect the actual export and map its mAP50 field explicitly. Preserve `query_samples` for every fixed-N row and `input_resolution` for classification resolution/fixed-N rows. The latter uses `inputResolution:224`-style values. The historical detection fixed-N file's two empty trailing columns are retained only for byte-identical paper provenance; their presence does not provide extra measurements.
+For detection, the public base files use `mAP50` and the fixed-N file uses `mAP_50`, both in percent. Inspect the actual export and map its mAP50 field explicitly. Preserve `query_samples` for every fixed-N row and `input_resolution` for classification resolution/fixed-N rows. The latter uses `inputResolution:224`-style values. The historical detection fixed-N file's two empty trailing columns are retained only for byte-identical paper provenance; their presence does not provide extra measurements.
 
 Select the minimum columns required for each task/scenario before publication. Exclude submitter names, email addresses, credentials, private endpoints, timestamps, raw system logs, and absolute host paths. Inspect the values as well as column names: free-text device/model identifiers can also contain private context. Keep sanitized deployment metadata separately so that removing personal fields does not remove source-model identity, stack versions, conversion settings, and failure evidence.
 
 Treat the model/target mapping as a reviewed join table. Keep distinct precisions, artifacts, runs, and resolution variants distinguishable in private provenance; do not merge them merely because a suffix-stripping rule produces the same name. Reject ambiguous duplicates and unknown task/scenario labels. If several trials represent one intended cell, declare how the representative value was chosen; automatic “keep last” deduplication is not a measurement policy.
 
-### Why the old converter is not a JPDC importer
+### Conversion requirements
 
-Do not feed a mixed JPDC export directly into upstream `convert_and_evaluate.py`:
+The linked conversion example does not support detection or fixed-N schemas and must not be used directly on a mixed JPDC export. A campaign exporter must:
 
-- Its family rules cover classification and skip unrecognized models, including YOLO models.
-- Its output schemas omit `query_samples` and detection mAP fields.
-- It routes every scenario other than `Single-Stream` to an Offline filename/schema, so fixed-N measurements can be misrouted and lose N.
-- Its append mode deduplicates by target, normalized model, scenario, and optional resolution, without N or deployment/run identity.
-- It writes the older variant-folder layout and normalizes model strings; it does not produce this release's byte-identical compact files or manifest.
+- Validate classification and detection model identities and retain the appropriate quality metric.
+- Preserve `query_samples` and route `Multi-Stream` separately from `Offline`.
+- Include N, resolution, and deployment/run identity when checking duplicate records.
+- Write the declared compact schemas and record every transformation and excluded row.
 
-The useful parts are the explicit unit-to-column mappings, family/scenario organization, and normalization review. A new campaign needs an exporter that validates the JPDC task/scenario schemas and records every transformation and excluded row. This release has no general-purpose raw-platform importer.
+This release has no general-purpose raw-platform importer.
 
 ## 6. Keep a new campaign separate from the frozen paper artifact
 
@@ -128,15 +127,8 @@ To reproduce the submitted paper, keep `data/`, `config/paper.json`, and `expect
 
 Independent hardware runs can differ because of compiler/runtime revisions, model conversion, operating conditions, or measurement variation. Passing a new campaign's checks establishes consistency with that campaign's declared inputs; it does not establish byte-for-byte reproduction of the historical measurements.
 
-## 7. PACT-to-JPDC scoring changes
+## 7. Score definitions and interpretation
 
-Reuse the earlier acquisition workflow with the **JPDC** score definitions. The old scoring scripts and old rankings are not replacement inputs for this release.
-
-| Earlier AI-MicroBMT artifact | JPDC analysis artifact |
-|---|---|
-| S1–S5 plus optional peak-compute S6 and power S7 | S1–S5, measured fixed-N parallel-efficiency **S6**, optional peak-compute **S7**, and power **S8** |
-| Base profiles use S1–S5 | Base profiles use S1–S6; fixed-input profiles assign zero weight to resolution S3 |
-| Earlier seven-component weight profiles | Declared eight-component Extended profiles: `0.8 × Base + 0.1 × S7 + 0.1 × S8` |
-| Earlier classification converter and folder layout | Classification and detection contracts, explicit fixed-N cells, and immutable input manifest |
+The JPDC component vector uses S1–S5, measured fixed-N parallel-efficiency **S6**, optional peak-compute **S7**, and power **S8**. Base profiles use S1–S6; fixed-input profiles assign zero weight to resolution S3. Extended profiles use `0.8 × Base + 0.1 × S7 + 0.1 × S8`. The declared weights and candidate cohorts are recorded in [config/paper.json](../config/paper.json).
 
 S7/S8 use the values and inclusion policies in [hardware.csv](../data/metadata/hardware.csv). They are metadata sensitivity terms: vendor peak-compute values use different precision bases, and power entries are reported bounds/TDP/board power, not measured task energy. Missing comparable metadata remains N/A. Preserve the declared common candidate cohort for paired Base/Extended comparisons, and report the component vector alongside any aggregate UDS. S3 and S6 remain conditioned on the selected workload subsets.

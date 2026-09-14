@@ -1,15 +1,13 @@
 # Submitted-paper and public-artifact review
 
 Reviewed on 2026-09-14 against the author's submitted `MicroBMT.pdf` (15 pages),
-the public JPDC repository, and the earlier PACT preparation repository.
+the public JPDC repository, and the linked deployment examples.
 
 ## Repository and manuscript identity
 
 The submitted PDF cites **https://github.com/kinsingo/AI-MicroBMT-Analysis** on
 pages 2 and 14. That public repository uses `main` as its default branch. Its
 review starting point was commit `82d05e8af81b71abec3fb75528c065e2f989df89`.
-The PACT preparation reference is
-[`kinsingo/AI-MicroBMT` at `910d653a3b03fb6ec2ba12108dc371d28c84b7ea`](https://github.com/kinsingo/AI-MicroBMT/tree/910d653a3b03fb6ec2ba12108dc371d28c84b7ea).
 
 The submitted title is **Deployment-Aware Benchmarking of Commercial Edge AI
 Accelerator Stacks**. AI-MicroBMT remains the framework name. The title and author
@@ -58,13 +56,12 @@ uses 224. The 38 compact measurement files and their hashes are unchanged.
 
 ## Improvements included in this revision
 
-- Added the [JPDC evaluation guide](EVALUATION_GUIDE.md), adapting the earlier
-  acquisition workflow with the submitted datasets, warmups, scenario semantics,
+- Added the [JPDC evaluation guide](EVALUATION_GUIDE.md), documenting the
+  acquisition workflow, submitted datasets, warmups, scenario semantics,
   quality gates, field mappings, and campaign provenance requirements.
 - Added [version-pinned deployment references](DEPLOYMENT_REFERENCES.md), with
-  documented dependency, version, coverage, and redistribution limits. The old
-  converter is not imported: it lacks detection/N fields and sends non-Single-
-  Stream records to Offline output.
+  documented dependency, version, coverage, and redistribution limits.
+  Documented task/scenario schema requirements for detection and fixed-N exports.
 - Corrected the manuscript title, author order, repository identity, and the
   description of the Table 5 population ambiguity.
 - Retained the existing single-column Figure 6/7 refinements and numerical
