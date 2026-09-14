@@ -70,12 +70,14 @@ def validate_figures(expected: dict[str, object]) -> list[str]:
             declared = figure["validation"]["enforced_sha256"]
             require(actual == declared, f"{figure['label']}: SHA-256 {actual} != {declared}")
             messages.append(f"{figure['label']}: exact SHA-256 PASS")
-        else:
+        elif mode == "structural_golden_source":
             reference = figure["manuscript_golden_source_reference"]
             dimensions = png_dimensions(path)
             required_dimensions = (reference["width_px"], reference["height_px"])
             require(dimensions == required_dimensions, f"{figure['label']}: dimensions {dimensions} != {required_dimensions}")
             messages.append(f"{figure['label']}: structural/dimension PASS ({dimensions[0]}x{dimensions[1]})")
+        else:
+            raise VerificationError(f"{figure['label']}: unsupported validation mode {mode!r}")
         for relative in figure.get("golden_data_outputs", []):
             data_path = REPO_ROOT / relative
             require(data_path.is_file() and data_path.stat().st_size > 0, f"{figure['label']}: missing plot-data audit {relative}")
@@ -113,7 +115,7 @@ def validate_scenario_table(spec: dict[str, object]) -> str:
             require(f"{float(actual[column]):.1f}" == expected["display"][column], f"{actual['Accelerator']} {column} display rounding mismatch")
     audit = json.loads((REPO_ROOT / "artifacts" / "audits" / "scenario_common_set_audit.json").read_text())
     require(audit["actual_common_model_count"] == 56, "Scenario analysis is not the 56-model strict common set")
-    require(audit["manuscript_caption_model_count"] == 67, "Scenario caption mismatch is not explicitly recorded")
+    require(audit["manuscript_context_model_count"] == 67, "Scenario manuscript population ambiguity is not explicitly recorded")
     full_by_device = {row["Accelerator"]: row for row in audit["full_precision_results"]}
     for expected in spec["rows"]:
         actual = full_by_device[expected["Accelerator"]]
@@ -125,7 +127,7 @@ def validate_scenario_table(spec: dict[str, object]) -> str:
             close(actual["MedianOfflineSpeedup"], expected["full"]["OfflineSpeedup"]),
             f"{expected['Accelerator']} full-precision Offline median mismatch",
         )
-    return "tab:scenario_dependence: 56-model values and mismatch disclosure PASS"
+    return "tab:scenario_dependence: 56-model values and population ambiguity disclosure PASS"
 
 
 def validate_winner_table(spec: dict[str, object]) -> str:
@@ -206,24 +208,42 @@ def validate_tables(expected: dict[str, object]) -> list[str]:
 
 
 def main() -> int:
+    audit_dir = REPO_ROOT / "artifacts" / "audits"
+    audit_dir.mkdir(parents=True, exist_ok=True)
+    json_path = audit_dir / "verification_results.json"
+    md_path = audit_dir / "verification_report.md"
+    # A failed verification must never leave a previous PASS visible. Also avoid
+    # scanning failure reports that may quote a now-corrected input violation.
+    json_path.unlink(missing_ok=True)
+    md_path.unlink(missing_ok=True)
     expected_path = REPO_ROOT / "expected" / "manuscript_values.json"
-    expected = json.loads(expected_path.read_text(encoding="utf-8"))
     messages = []
-    data_result = validate_data_manifest(REPO_ROOT)
-    messages.append(f"Input manifest: {data_result['measurement_files']} files / {data_result['measurement_rows']} rows PASS")
-    messages.extend(validate_figures(expected))
-    messages.extend(validate_tables(expected))
-    scan_result = scan_public_tree(REPO_ROOT)
-    messages.append(f"Public-tree safety scan: {scan_result['files_checked']} files, 0 findings PASS")
+    try:
+        expected = json.loads(expected_path.read_text(encoding="utf-8"))
+        data_result = validate_data_manifest(REPO_ROOT)
+        messages.append(f"Input manifest: {data_result['measurement_files']} files / {data_result['measurement_rows']} rows PASS")
+        messages.extend(validate_figures(expected))
+        messages.extend(validate_tables(expected))
+        scan_result = scan_public_tree(REPO_ROOT)
+        messages.append(f"Public-tree safety scan: {scan_result['files_checked']} files, 0 findings PASS")
+    except Exception as exc:
+        error = str(exc).replace(str(REPO_ROOT), ".")
+        payload = {"status": "FAIL", "checks": messages, "error": error}
+        json_path.write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
+        md_path.write_text(
+            "# AI-MicroBMT artifact verification\n\nOverall status: **FAIL**\n\n"
+            + error + "\n",
+            encoding="utf-8",
+        )
+        print(f"AI-MicroBMT artifact verification: FAIL\n  {error}", file=sys.stderr)
+        return 1
 
     payload = {
         "status": "PASS",
         "manuscript_snapshot": expected["generated_from"],
         "checks": messages,
-        "known_manuscript_issue": "tab:scenario_dependence displays 56-model strict-common-set values while the current caption says 67 models",
+        "known_manuscript_issue": "Table 5 displays 56-model strict-common-set values; the submitted PDF's Section 4.2.2 (page 9) still discusses them in the context of the 67-model classification suite",
     }
-    json_path = REPO_ROOT / "artifacts" / "audits" / "verification_results.json"
-    md_path = REPO_ROOT / "artifacts" / "audits" / "verification_report.md"
     json_path.write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
     md_path.write_text(
         "# AI-MicroBMT artifact verification\n\n"
@@ -231,7 +251,8 @@ def main() -> int:
         + "\n".join(f"- {message}" for message in messages)
         + "\n\n## Declared manuscript issue\n\n"
         "The scenario-dependence values are reproduced from the 56-model strict common set. "
-        "The current manuscript caption says 67 models and must be corrected before release.\n",
+        "The submitted PDF's Section 4.2.2 (page 9, Table 5 discussion) still refers to the "
+        "67-model classification suite; this population ambiguity should be clarified in a manuscript revision.\n",
         encoding="utf-8",
     )
     print("AI-MicroBMT artifact verification: PASS")
@@ -242,8 +263,4 @@ def main() -> int:
 
 
 if __name__ == "__main__":
-    try:
-        raise SystemExit(main())
-    except (VerificationError, Exception) as exc:
-        print(f"AI-MicroBMT artifact verification: FAIL\n  {exc}", file=sys.stderr)
-        raise
+    raise SystemExit(main())

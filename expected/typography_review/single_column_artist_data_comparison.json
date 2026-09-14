@@ -1,0 +1,51 @@
+{
+  "status": "PASS",
+  "baseline_git_commit": "82d05e8af81b71abec3fb75528c065e2f989df89",
+  "method": "Exact per-panel comparison of all plotted line coordinates, scatter offsets, axis scales and axis limits from original Git HEAD, previous single-column revision, and current source, using identical source DataFrames. Save calls intercepted. Text/layout styles excluded.",
+  "current_source_sha256": {
+    "classification": "ca1d519ab7f24d18aea76d51563aff7e7fa0a7ece53af0096d86ca47c2e35686",
+    "fixed_n_figure": "bf1199a3193ab16c69614bcb2807be6ea8edb5b914f5e30e34ed4b58e1b8054c"
+  },
+  "figures": [
+    {
+      "figure": "resolution_scaling_combined",
+      "status": "PASS",
+      "panels": 6,
+      "line_artists": 54,
+      "line_coordinates": 1188,
+      "scatter_artists": 0,
+      "scatter_coordinates": 0,
+      "previous_panel_size_points": {
+        "width_pt": 49.755215866002196,
+        "height_pt": 81.7926605504587
+      },
+      "current_panel_size_points": {
+        "width_pt": 54.53891456489714,
+        "height_pt": 92.95
+      },
+      "panel_width_growth_pct": 9.614466776263452,
+      "panel_height_growth_pct": 13.641003207932357,
+      "panel_area_growth_pct": 24.566979705571512
+    },
+    {
+      "figure": "classification_fixed_n_224",
+      "status": "PASS",
+      "panels": 6,
+      "line_artists": 48,
+      "line_coordinates": 231,
+      "scatter_artists": 21,
+      "scatter_coordinates": 21,
+      "previous_panel_size_points": {
+        "width_pt": 55.408842693707534,
+        "height_pt": 70.15384615384616
+      },
+      "current_panel_size_points": {
+        "width_pt": 60.30537574401114,
+        "height_pt": 81.19823788546255
+      },
+      "panel_width_growth_pct": 8.837096774193554,
+      "panel_height_growth_pct": 15.743102249014584,
+      "panel_area_growth_pct": 25.971432204213784
+    }
+  ]
+}

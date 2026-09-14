@@ -30,7 +30,7 @@
     "scenario_common_set": {
       "policy": "strict intersection across the CPU reference and all six reported accelerator stacks in both Single-Stream and Offline",
       "actual_model_count": 56,
-      "current_manuscript_caption_count": 67
+      "submitted_manuscript_suite_context_count": 67
     }
   },
   "detection": {

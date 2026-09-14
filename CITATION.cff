@@ -1,8 +1,10 @@
 cff-version: 1.2.0
-message: "If you use this analysis artifact, please cite the AI-MicroBMT paper and the archived repository release."
+message: "If you use this artifact, cite the submitted manuscript and identify the repository commit used."
 title: "AI-MicroBMT Analysis Artifact"
 type: software
 version: 1.0.0
+repository-code: "https://github.com/kinsingo/AI-MicroBMT-Analysis"
+url: "https://github.com/kinsingo/AI-MicroBMT-Analysis"
 authors:
   - family-names: Shin
     given-names: Jonghyun
@@ -10,17 +12,17 @@ authors:
     given-names: Dongmyong
   - family-names: Youn
     given-names: Jeongnam
+  - family-names: Kim
+    given-names: Dae-Hwan
   - family-names: Ryu
     given-names: Soojung
   - family-names: Nguyen
     given-names: Xuan Truong
   - family-names: Lee
     given-names: Hyuk-Jae
-  - family-names: Kim
-    given-names: Dae-Hwan
 preferred-citation:
-  type: article
-  title: "AI-MicroBMT: A Unified Benchmark Tool for Deployment-Aware Performance Characterization of Diverse AI Accelerators"
+  type: unpublished
+  title: "Deployment-Aware Benchmarking of Commercial Edge AI Accelerator Stacks"
   authors:
     - family-names: Shin
       given-names: Jonghyun
@@ -28,13 +30,13 @@ preferred-citation:
       given-names: Dongmyong
     - family-names: Youn
       given-names: Jeongnam
+    - family-names: Kim
+      given-names: Dae-Hwan
     - family-names: Ryu
       given-names: Soojung
     - family-names: Nguyen
       given-names: Xuan Truong
     - family-names: Lee
       given-names: Hyuk-Jae
-    - family-names: Kim
-      given-names: Dae-Hwan
-  journal: "Journal of Parallel and Distributed Computing"
   year: 2026
+  notes: "Manuscript submitted to the Journal of Parallel and Distributed Computing. Publication details and DOI are not yet assigned in this artifact."

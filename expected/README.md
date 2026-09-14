@@ -10,9 +10,12 @@ tables (literature comparison, device metadata, and UDS definitions).
 - `manuscript_values.json` is the authoritative, machine-readable manifest. It
   records manuscript labels, public-repository artifact paths, full-precision
   values where available, manuscript display strings, rounding rules, figure
-  structure, and known provenance mismatches.
-- `checksums.sha256` contains only assets for which the current source output
-  and manuscript asset are byte-identical.
+  structure, and known provenance mismatches. The submitted PDF reviewed on
+  2026-09-14 is identified by title and SHA-256 in `generated_from.submitted_pdf_review`;
+  the original 2026-08-29 numerical snapshot remains recorded separately.
+- `checksums.sha256` records the deterministic single-column PDF render
+  snapshot. This typography revision replaces the earlier two-column hashes;
+  numerical golden values and panel/data contracts are unchanged.
 
 Run the checksum check from the repository root:
 
@@ -24,8 +27,17 @@ The two enforced PDF references are single-page vector assets:
 
 | Manuscript label | Artifact | SHA-256 validation | Media box (pt) |
 |---|---|---:|---:|
-| `fig:resolution_scaling_combined` | `artifacts/figures/resolution_scaling_combined.pdf` | exact | 518.2905123965 × 333.65 |
-| `fig:classification_fixed_n_224` | `artifacts/figures/classification_fixed_n_224.pdf` | exact | 509.4380066888 × 333.95 |
+| `fig:resolution_scaling_combined` | `artifacts/figures/resolution_scaling_combined.pdf` | exact | 237.3643325718 × 280.8 |
+| `fig:classification_fixed_n_224` | `artifacts/figures/classification_fixed_n_224.pdf` | exact | 237.3643325718 × 288.0 |
+
+Both PDFs are 83.737 mm wide, with 6 pt ticks/legends, 7 pt axis labels,
+7.5 pt model titles, and 6.5 pt panel labels. Math superscripts/subscripts
+use the usual smaller size. Include at `\columnwidth` in a single `figure`.
+The previous PDF hashes are retained as `previous_two_column_sha256` in the
+JSON manifest for provenance.
+
+The historical visual comparison and typography metrics are preserved in
+[`typography_review/`](typography_review/), outside the generated artifact tree.
 
 ## Why three figure hashes are not enforced
 
@@ -67,12 +79,13 @@ The intended display-ready table schemas are:
 
 ## Known manuscript mismatch
 
-`tab:scenario_dependence` is the one unresolved semantic discrepancy. Its
-displayed values exactly match a strict 56-model common set: every included
-model has matched Single-Stream and Offline measurements for the Apple M4 CPU
-reference and all six non-CPU targets. The manuscript caption currently says
-“over 67 models.” The values must not be described as 67-model medians unless
-the computation and table are changed accordingly.
+`tab:scenario_dependence` (Table 5 in the submitted PDF) reproduces a strict
+56-model common set: each model has matched Single-Stream and Offline
+measurements for the Apple M4 CPU reference and all six non-CPU targets.
+Section 4.2.2 on page 9 introduces the results using the 67-model suite without
+identifying this subset. The current caption no longer states 67, but it does
+not identify the 56-model population either. The manuscript discussion and
+caption should name the common set. Numerical values are unchanged.
 
 This directory contains no raw benchmark records, account information, host
 paths, or other personal data.

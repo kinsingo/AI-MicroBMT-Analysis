@@ -41,6 +41,18 @@ def clean_artifacts() -> None:
         child.mkdir(parents=True)
 
 
+def invalidate_run_reports() -> None:
+    """Remove provenance and validation claims from a previous run."""
+
+    for name in (
+        "input_validation.json",
+        "run_manifest.json",
+        "verification_results.json",
+        "verification_report.md",
+    ):
+        (REPO_ROOT / "artifacts" / "audits" / name).unlink(missing_ok=True)
+
+
 def copy_audit_sources() -> list[Path]:
     """Expose key plot-data sources under the stable audit filenames."""
 
@@ -115,6 +127,7 @@ def main() -> int:
     else:
         for name in ("figures", "tables", "audits", "derived"):
             (REPO_ROOT / "artifacts" / name).mkdir(parents=True, exist_ok=True)
+    invalidate_run_reports()
 
     with tempfile.TemporaryDirectory(prefix="microbmt-matplotlib-") as mpl_config:
         os.environ["MPLCONFIGDIR"] = mpl_config

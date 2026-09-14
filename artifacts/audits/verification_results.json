@@ -5,7 +5,15 @@
     "compile_entrypoint": "main.tex",
     "excluded_tree": "src_edit/",
     "scope": "Five data-derived figures and five data-derived tables in the final compile-target manuscript",
-    "snapshot_date": "2026-08-29"
+    "snapshot_date": "2026-08-29",
+    "submitted_pdf_review": {
+      "filename": "MicroBMT.pdf",
+      "title": "Deployment-Aware Benchmarking of Commercial Edge AI Accelerator Stacks",
+      "sha256": "5792b0577f880532cc5c6ef5fca61e962d65458e4c2c9ea7847eeeb2416118b0",
+      "pages": 15,
+      "review_date": "2026-09-14",
+      "note": "Local submitted PDF reviewed against the analysis values; PDF and manuscript sources are not redistributed here."
+    }
   },
   "checks": [
     "Input manifest: 38 files / 2608 rows PASS",
@@ -15,11 +23,11 @@
     "fig:classification_fixed_n_224: exact SHA-256 PASS",
     "fig:combined_radar_chart_log10: structural/dimension PASS (4320x2423)",
     "tab:case_breakdown_67: values PASS",
-    "tab:scenario_dependence: 56-model values and mismatch disclosure PASS",
+    "tab:scenario_dependence: 56-model values and population ambiguity disclosure PASS",
     "tab:uds_winner_summary: winners, scores, and weights PASS",
     "tab:uds_subscores_summary: S1--S8 and N/A policy PASS",
     "tab:det_case_summary: components and cases PASS",
-    "Public-tree safety scan: 150 files, 0 findings PASS"
+    "Public-tree safety scan: 161 files, 0 findings PASS"
   ],
-  "known_manuscript_issue": "tab:scenario_dependence displays 56-model strict-common-set values while the current caption says 67 models"
+  "known_manuscript_issue": "Table 5 displays 56-model strict-common-set values; the submitted PDF's Section 4.2.2 (page 9) still discusses them in the context of the 67-model classification suite"
 }

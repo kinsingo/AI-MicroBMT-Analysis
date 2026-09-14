@@ -5,7 +5,15 @@
     "compile_entrypoint": "main.tex",
     "excluded_tree": "src_edit/",
     "scope": "Five data-derived figures and five data-derived tables in the final compile-target manuscript",
-    "snapshot_date": "2026-08-29"
+    "snapshot_date": "2026-08-29",
+    "submitted_pdf_review": {
+      "filename": "MicroBMT.pdf",
+      "title": "Deployment-Aware Benchmarking of Commercial Edge AI Accelerator Stacks",
+      "sha256": "5792b0577f880532cc5c6ef5fca61e962d65458e4c2c9ea7847eeeb2416118b0",
+      "pages": 15,
+      "review_date": "2026-09-14",
+      "note": "Local submitted PDF reviewed against the analysis values; PDF and manuscript sources are not redistributed here."
+    }
   },
   "validation_policy": {
     "exact_asset_sha256": "Required only when validation.mode is exact_sha256. Paths and hashes are listed in checksums.sha256.",
@@ -16,14 +24,14 @@
   },
   "known_mismatches": [
     {
-      "id": "scenario_common_set_56_vs_caption_67",
+      "id": "scenario_common_set_56_vs_suite_context_67",
       "artifact_label": "tab:scenario_dependence",
-      "status": "unresolved_manuscript_caption_mismatch",
-      "manuscript_caption_claim": "median speedup vs. Apple M4 CPU over 67 models",
+      "status": "remaining_population_ambiguity_in_submitted_pdf",
       "actual_generation_rule": "strict intersection containing matched Single-Stream and Offline measurements for the CPU reference and all six reported non-CPU targets",
       "actual_model_count": 56,
-      "caption_model_count": 67,
-      "impact": "The displayed values reproduce exactly from the 56-model common set, not a 67-model common set. Do not silently describe them as 67-model medians."
+      "impact": "The displayed values reproduce exactly from the 56-model common set, not a 67-model common set. Do not silently describe them as 67-model medians.",
+      "manuscript_context": "Section 4.2.2, page 9 discusses the 67-model suite immediately before the Table 5 medians; the current Table 5 caption does not name a population.",
+      "suite_context_model_count": 67
     },
     {
       "id": "activation_publication_renderer_reconstructed",
@@ -123,19 +131,28 @@
       "manuscript_asset": "analysis_charts/inputResolution_combined/resolution_scaling_combined.pdf",
       "validation": {
         "mode": "exact_sha256",
-        "enforced_sha256": "2369b10eafd655110c614b438bcfd3e7960b635f40032765283d13cd4dc0a6e4"
+        "enforced_sha256": "5fd8a24fc1bbd49c1b5a24d2116745c761dfb8a0260c0f38c4bcf34edfe86578",
+        "previous_two_column_sha256": "2369b10eafd655110c614b438bcfd3e7960b635f40032765283d13cd4dc0a6e4",
+        "reason": "Single-column typography refinement at 83.737 mm: slightly smaller text and larger plot panels; numerical data, axis scales and limits are unchanged.",
+        "previous_single_column_sha256": "036175b5dc6882802bac125973d53487ab191a18f715e6a2e1653697b1af4c22"
       },
       "asset_properties": {
         "format": "PDF 1.4",
         "pages": 1,
         "media_box_points": [
-          518.2905123965,
-          333.65
+          237.3643325718,
+          280.8
         ],
         "page_size_inches": [
-          7.198479,
-          4.634028
-        ]
+          3.296726841,
+          3.9
+        ],
+        "typography_points": {
+          "ticks_and_legend": 6,
+          "axis_labels": 7,
+          "model_titles": 7.5,
+          "panel_labels": 6.5
+        }
       },
       "structure": {
         "layout": "2x3",
@@ -161,19 +178,28 @@
       "manuscript_asset": "analysis_charts/concurrency/classification_fixed_n_224.pdf",
       "validation": {
         "mode": "exact_sha256",
-        "enforced_sha256": "bc1921aeede06650b9997e82054b2e783a87b455ccd529dad8c4ead45af40174"
+        "enforced_sha256": "e2a6203ab95d6c2214f7e104cdd70cba25873de300e12b3a0481ccf035dd050e",
+        "previous_two_column_sha256": "bc1921aeede06650b9997e82054b2e783a87b455ccd529dad8c4ead45af40174",
+        "reason": "Single-column typography refinement at 83.737 mm: slightly smaller text and larger plot panels; numerical data, axis scales and limits are unchanged.",
+        "previous_single_column_sha256": "d8925cc4903df99f8273b649b943e2f3311f3eb6917e763f894bcae261ec261c"
       },
       "asset_properties": {
         "format": "PDF 1.4",
         "pages": 1,
         "media_box_points": [
-          509.4380066888,
-          333.95
+          237.3643325718,
+          288.0
         ],
         "page_size_inches": [
-          7.075528,
-          4.638194
-        ]
+          3.296726841,
+          4.0
+        ],
+        "typography_points": {
+          "ticks_and_legend": 6,
+          "axis_labels": 7,
+          "model_titles": 7.5,
+          "panel_labels": 6.5
+        }
       },
       "structure": {
         "layout": "2x3",
@@ -320,8 +346,8 @@
       },
       "population": {
         "generated_strict_common_model_count": 56,
-        "manuscript_caption_model_count": 67,
-        "status": "mismatch; see known_mismatches"
+        "status": "56-model subset not identified in submitted PDF discussion; see known_mismatches",
+        "manuscript_context_model_count": 67
       },
       "rows": [
         {
@@ -685,7 +711,12 @@
             "S5": "0.41",
             "S6": "0.66"
           },
-          "cases": {"C1": 20, "C2": 0, "C3": 0, "C4": 0}
+          "cases": {
+            "C1": 20,
+            "C2": 0,
+            "C3": 0,
+            "C4": 0
+          }
         },
         {
           "Device": "RTX PRO 6000 Max-Q",
@@ -704,7 +735,12 @@
             "S5": "0.52",
             "S6": "0.63"
           },
-          "cases": {"C1": 20, "C2": 0, "C3": 0, "C4": 0}
+          "cases": {
+            "C1": 20,
+            "C2": 0,
+            "C3": 0,
+            "C4": 0
+          }
         },
         {
           "Device": "DeepX M1",
@@ -722,7 +758,12 @@
             "S5": "0.34",
             "S6": "0.48"
           },
-          "cases": {"C1": 19, "C2": 1, "C3": 0, "C4": 0}
+          "cases": {
+            "C1": 19,
+            "C2": 1,
+            "C3": 0,
+            "C4": 0
+          }
         },
         {
           "Device": "Mobilint-ARIES",
@@ -740,7 +781,12 @@
             "S5": "0.67",
             "S6": "0.72"
           },
-          "cases": {"C1": 17, "C2": 0, "C3": 3, "C4": 0}
+          "cases": {
+            "C1": 17,
+            "C2": 0,
+            "C3": 3,
+            "C4": 0
+          }
         },
         {
           "Device": "Hailo-8",
@@ -758,7 +804,12 @@
             "S5": "0.31",
             "S6": "0.53"
           },
-          "cases": {"C1": 14, "C2": 0, "C3": 2, "C4": 4}
+          "cases": {
+            "C1": 14,
+            "C2": 0,
+            "C3": 2,
+            "C4": 4
+          }
         }
       ]
     }

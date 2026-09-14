@@ -1,3 +1,4 @@
+import json
 import subprocess
 import sys
 from pathlib import Path
@@ -16,3 +17,6 @@ def test_full_manuscript_verifier_passes() -> None:
     )
     assert result.returncode == 0, result.stdout + "\n" + result.stderr
     assert "verification: PASS" in result.stdout
+    report = json.loads((ROOT / "artifacts/audits/verification_results.json").read_text())
+    assert "Section 4.2.2 (page 9)" in report["known_manuscript_issue"]
+    assert "caption says" not in report["known_manuscript_issue"]

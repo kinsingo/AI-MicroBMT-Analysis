@@ -1,6 +1,6 @@
 {
   "status": "generated; run verify_artifacts.py for manuscript validation",
-  "elapsed_seconds": 11.046,
+  "elapsed_seconds": 9.893,
   "environment": {
     "python": "3.14.2",
     "platform": "macOS-15.7.4-arm64-arm-64bit-Mach-O",
@@ -9,8 +9,13 @@
     "matplotlib": "3.11.1",
     "seaborn": "0.13.2"
   },
-  "artifact_count": 76,
+  "artifact_count": 78,
   "artifacts": [
+    {
+      "path": "artifacts/.DS_Store",
+      "bytes": 6148,
+      "sha256": "10684cc51a4d4257e0eaabe8a3ac39845932d6e5e726832ee9558df18180908d"
+    },
     {
       "path": "artifacts/audits/activation_accuracy_drop_plot_data.csv",
       "bytes": 6419,
@@ -58,8 +63,8 @@
     },
     {
       "path": "artifacts/audits/classification_fixed_n_224_visual_audit.md",
-      "bytes": 1646,
-      "sha256": "a366637775a828c22525e241dc02d3d51fdaaf2b1d6bbca7522c2290f527ad3d"
+      "bytes": 2351,
+      "sha256": "b92017b87ecfe414c2addb948fe168b199ddd0139e5e84d138a30f38934dffda"
     },
     {
       "path": "artifacts/audits/classification_s6_workload.csv",
@@ -89,7 +94,7 @@
     {
       "path": "artifacts/audits/input_validation.json",
       "bytes": 319,
-      "sha256": "f9d02d309a04d28871d38475ce22aea39b55300bc16212af3e068cd281eb8f45"
+      "sha256": "f03588cc559e285538e726e7714ddb19fabf705d99a92da6d6e7248d3b325270"
     },
     {
       "path": "artifacts/audits/npu_platform_summary.csv",
@@ -108,13 +113,13 @@
     },
     {
       "path": "artifacts/audits/scenario_common_set_audit.json",
-      "bytes": 5966,
-      "sha256": "1dd2b77d18fb83176c2a29cb89cb05fde4ca95f4cc6b48ac2836391d2b3360a1"
+      "bytes": 6040,
+      "sha256": "777b4d95310ff8859822caf096e294216e1eefaf1e57ee543af15b6f42333b47"
     },
     {
       "path": "artifacts/audits/scenario_dependence_audit.json",
-      "bytes": 5966,
-      "sha256": "1dd2b77d18fb83176c2a29cb89cb05fde4ca95f4cc6b48ac2836391d2b3360a1"
+      "bytes": 6040,
+      "sha256": "777b4d95310ff8859822caf096e294216e1eefaf1e57ee543af15b6f42333b47"
     },
     {
       "path": "artifacts/audits/scenario_model_membership.csv",
@@ -318,13 +323,13 @@
     },
     {
       "path": "artifacts/figures/classification_fixed_n_224.pdf",
-      "bytes": 112817,
-      "sha256": "bc1921aeede06650b9997e82054b2e783a87b455ccd529dad8c4ead45af40174"
+      "bytes": 113912,
+      "sha256": "e2a6203ab95d6c2214f7e104cdd70cba25873de300e12b3a0481ccf035dd050e"
     },
     {
       "path": "artifacts/figures/classification_fixed_n_224.png",
-      "bytes": 310295,
-      "sha256": "7f38132c62524d7ae1112b97e2c72d342042d48a837032c706beba9a48bd81b0"
+      "bytes": 193977,
+      "sha256": "e3c299132fbfe468b6466c2db5c7e4f70bad3ff12b84a08aacd87524d23b30b6"
     },
     {
       "path": "artifacts/figures/combined_accuracy_analysis.png",
@@ -338,8 +343,13 @@
     },
     {
       "path": "artifacts/figures/resolution_scaling_combined.pdf",
-      "bytes": 157113,
-      "sha256": "2369b10eafd655110c614b438bcfd3e7960b635f40032765283d13cd4dc0a6e4"
+      "bytes": 157183,
+      "sha256": "5fd8a24fc1bbd49c1b5a24d2116745c761dfb8a0260c0f38c4bcf34edfe86578"
+    },
+    {
+      "path": "artifacts/figures/resolution_scaling_combined.png",
+      "bytes": 216605,
+      "sha256": "0a999da0932b1cbfbac3f52838dc1f7d166356e25f50e56df6e46489488228df"
     },
     {
       "path": "artifacts/tables/case_breakdown_67.csv",

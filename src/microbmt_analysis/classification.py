@@ -737,8 +737,8 @@ def compute_scenario_dependence(
 ) -> tuple[pd.DataFrame, pd.DataFrame, dict[str, Any]]:
     """Compute scenario medians on the strict 56-model common set.
 
-    The final manuscript currently describes this table as being over 67
-    models.  The displayed numbers, however, are medians over the 56 models
+    Section 4.2.2 of the submitted manuscript discusses the 67-model suite
+    without naming this subset. The displayed numbers are medians over the 56 models
     with both scenarios present on every reported target.  The returned audit
     records that mismatch explicitly instead of silently changing policy.
     """
@@ -827,16 +827,17 @@ def compute_scenario_dependence(
             "missing deployments are not encoded as zero."
         ),
         "actual_common_model_count": len(common_models),
-        "manuscript_caption_model_count": CASE_TOTAL_MODELS,
+        "manuscript_context_model_count": CASE_TOTAL_MODELS,
         "actual_strict_common_model_count": len(common_models),
         "cpu_base_suite_model_count": len(cpu_models),
         "excluded_model_count": len(cpu_models) - len(common_models),
         "included_models": common_models,
         "excluded_models": [model for model in cpu_models if model not in common_models],
         "known_manuscript_metadata_mismatch": {
-            "manuscript_caption_claims_model_count": 67,
+            "manuscript_context_model_count": 67,
             "actual_model_count_used_for_displayed_values": len(common_models),
-            "status": "unresolved_in_final_manuscript_snapshot",
+            "status": "remaining_population_ambiguity_in_submitted_pdf",
+            "manuscript_location": "Section 4.2.2, page 9 (Table 5 discussion)",
         },
         "full_precision_results": full_precision_rows,
     }
@@ -1012,29 +1013,33 @@ def _resolution_legend() -> list[Line2D]:
             color=ACCELERATOR_COLORS[device],
             marker=ACCELERATOR_MARKERS[device],
             markeredgecolor="white",
-            markeredgewidth=0.35,
-            linewidth=1.35,
+            markeredgewidth=0.2,
+            linewidth=0.7,
             label=ACCELERATOR_DISPLAY_NAMES[device],
         )
         for device in ALL_ACCELERATORS
     ]
-    return [handles[index] for index in (0, 4, 1, 5, 2, 6, 3)]
+    return [handles[index] for index in (0, 3, 6, 1, 4, 2, 5)]
 
 
 def render_resolution_figure(data: pd.DataFrame, output_path: Path) -> Path:
-    """Render the manuscript's 2x3 vector resolution figure."""
+    """Render the 2x3 vector figure at the manuscript's single-column width."""
 
     style = {
         "font.family": "DejaVu Sans",
-        "font.size": 7.2,
-        "axes.labelsize": 7.7,
-        "axes.titlesize": 8.3,
-        "xtick.labelsize": 6.8,
-        "ytick.labelsize": 6.8,
-        "legend.fontsize": 6.5,
-        "lines.linewidth": 1.20,
-        "lines.markersize": 3.3,
-        "axes.linewidth": 0.65,
+        "font.size": 7.0,
+        "axes.labelsize": 7.0,
+        "axes.titlesize": 7.5,
+        "xtick.labelsize": 6.0,
+        "ytick.labelsize": 6.0,
+        "xtick.major.pad": 2.0,
+        "ytick.major.pad": 2.0,
+        "xtick.major.size": 2.0,
+        "ytick.major.size": 2.0,
+        "legend.fontsize": 6.0,
+        "lines.linewidth": 0.65,
+        "lines.markersize": 1.8,
+        "axes.linewidth": 0.45,
         "pdf.fonttype": 42,
         "pdf.compression": 0,
         "ps.fonttype": 42,
@@ -1042,7 +1047,9 @@ def render_resolution_figure(data: pd.DataFrame, output_path: Path) -> Path:
         "savefig.facecolor": "white",
     }
     with plt.rc_context(style):
-        figure, axes = plt.subplots(2, 3, figsize=(7.25, 4.75), sharex=True, sharey="row")
+        # CAS double-column manuscript: 173.8 mm text width, 18 TeX pt gutter.
+        column_width = (173.8 / 25.4 - 18 / 72.27) / 2
+        figure, axes = plt.subplots(2, 3, figsize=(column_width, 3.9), sharex=True, sharey="row")
         scaling_min = min(data["latency_scaling"].min(), data["quadratic_scaling"].min())
         scaling_max = max(data["latency_scaling"].max(), data["quadratic_scaling"].max())
         gain_max = float(data["offline_to_single_stream_gain"].max())
@@ -1060,7 +1067,7 @@ def render_resolution_figure(data: pd.DataFrame, output_path: Path) -> Path:
                     "color": ACCELERATOR_COLORS[device],
                     "marker": ACCELERATOR_MARKERS[device],
                     "markeredgecolor": "white",
-                    "markeredgewidth": 0.28,
+                    "markeredgewidth": 0.15,
                     "markevery": 2,
                     "zorder": 3,
                 }
@@ -1074,67 +1081,69 @@ def render_resolution_figure(data: pd.DataFrame, output_path: Path) -> Path:
                 quadratic,
                 color="#555555",
                 linestyle="--",
-                linewidth=1.05,
+                linewidth=0.6,
                 zorder=2,
             )
-            bottom.axhline(1.0, color="#555555", linestyle="--", linewidth=0.9, zorder=2)
+            bottom.axhline(1.0, color="#555555", linestyle="--", linewidth=0.5, zorder=2)
             for row, axis in enumerate((top, bottom)):
                 axis.axvline(
                     BASELINE_RESOLUTION,
                     color="#A8A8A8",
                     linestyle=":",
-                    linewidth=0.65,
+                    linewidth=0.4,
                     zorder=1,
                 )
-                axis.grid(axis="y", color="#D2D2D2", linewidth=0.45, alpha=0.78, zorder=0)
+                axis.grid(axis="y", color="#D2D2D2", linewidth=0.3, alpha=0.78, zorder=0)
                 axis.spines[["top", "right"]].set_visible(False)
                 axis.set_xlim(43, 453)
-                axis.set_xticks([48, 112, 224, 336, 448])
+                # Keep the intermediate tick marks without crowding their text.
+                axis.set_xticks([48, 224, 448])
+                axis.set_xticks([112, 336], minor=True)
                 panel = chr(ord("a") + row * 3 + column)
                 axis.text(
-                    0.025,
+                    0.025 if row == 0 else 0.97,
                     0.96,
                     f"({panel})",
                     transform=axis.transAxes,
-                    ha="left",
+                    ha="left" if row == 0 else "right",
                     va="top",
                     fontweight="bold",
-                    fontsize=7.4,
+                    fontsize=6.5,
                     bbox={"facecolor": "white", "edgecolor": "none", "alpha": 0.72, "pad": 0.8},
                     zorder=5,
                 )
             top.set_title(model, pad=3.5, fontweight="bold")
-            bottom.set_xlabel("Input resolution (pixels)")
 
         axes[0, 0].set_yscale("log")
         axes[0, 0].set_ylim(scaling_min * 0.78, scaling_max * 1.22)
         axes[1, 0].set_ylim(0.0, gain_max * 1.08)
-        axes[0, 0].set_ylabel(r"Latency scaling, $L(r)/L(r_0)$")
-        axes[1, 0].set_ylabel(r"Offline/Single-Stream gain, $\eta(r)$")
+        axes[0, 0].set_ylabel("Latency scaling\n" + r"$L(r)/L(r_0)$", labelpad=2)
+        axes[1, 0].set_ylabel("Offline/Single-Stream\n" + r"gain, $\eta(r)$", labelpad=2)
+        figure.supxlabel("Input resolution (pixels)", x=0.575, y=0.025, fontsize=7)
         figure.legend(
             handles=_resolution_legend(),
             loc="upper center",
-            bbox_to_anchor=(0.5, 0.995),
-            ncol=4,
+            bbox_to_anchor=(0.5, 0.99),
+            ncol=3,
             frameon=False,
-            columnspacing=1.2,
-            handlelength=1.8,
-            handletextpad=0.4,
+            columnspacing=0.8,
+            handlelength=1.2,
+            handletextpad=0.35,
         )
         figure.subplots_adjust(
-            left=0.085,
-            right=0.995,
-            bottom=0.095,
-            top=0.825,
-            wspace=0.09,
-            hspace=0.17,
+            left=0.175,
+            right=0.97,
+            bottom=0.105,
+            top=0.82,
+            wspace=0.23,
+            hspace=0.16,
         )
         figure.savefig(
             output_path,
-            bbox_inches="tight",
-            pad_inches=0.025,
+            bbox_inches=None,
             metadata={"Creator": "AI-MicroBMT analysis", "CreationDate": None, "ModDate": None},
         )
+        figure.savefig(output_path.with_suffix(".png"), bbox_inches=None, dpi=300)
         plt.close(figure)
     return output_path
 
@@ -1169,6 +1178,7 @@ def run(repo_root: Path) -> list[Path]:
             resolution_data, figures_dir / "resolution_scaling_combined.pdf"
         )
     )
+    paths.append(figures_dir / "resolution_scaling_combined.png")
 
     paths.append(
         _write_frame(case_summary, tables_dir / "case_breakdown_67.csv", float_format=None)

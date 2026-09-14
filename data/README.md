@@ -29,6 +29,10 @@ The activation-function measurements are the `mobilenet_activation_*` and `resne
 
 `query_samples` is the number of samples requested in one inference call. It does not, by itself, establish a particular number of host threads, hardware queues, or independently in-flight requests.
 
+The public CSVs retain **2,608 rows**. The submitted paper's **2,440 measurements** use 910 classification base records, 1,092 classification resolution records, 84 classification fixed-N records at 224, 234 detection base records, and 120 detection fixed-N records. The remaining 168 public rows are classification fixed-N measurements at 112 and 448. No measurements are duplicated to reconcile these totals.
+
+For acquisition and raw-export field mapping, see the [JPDC evaluation guide](../docs/EVALUATION_GUIDE.md). Collecting new hardware measurements is separate from reproducing the included frozen inputs.
+
 ## Columns and units
 
 - `accuracy`: classification Top-1 accuracy in percent.
@@ -50,6 +54,8 @@ The 38 measurement CSVs were copied without parsing, rounding, reserialization, 
 - `row_count` excludes the header.
 - `columns` is a JSON array serialized inside the CSV field.
 - `sha256` is computed from the exact public file bytes and matches the source file.
+
+This is **file-level compact-data provenance**. Original per-run source-model and deployed-artifact hashes, compiler/runtime versions, calibration details, and deployment options cannot be recovered from these compact CSVs. `artifacts/audits/run_manifest.json` records the analysis environment and generated output hashes, not the original hardware execution environment. Preserve separate execution manifests when collecting new results.
 
 `metadata/hardware.csv` is not a measurement log. It records the vendor-reported peak-compute and power values used for the optional metadata-based S7 and S8 components, together with units, inclusion decisions, provenance, and interpretation. Power entries are an operating-range upper bound, TDP, or maximum board power—not measured per-task energy. RTX uses an FP32 TFLOPS figure whereas the NPU rows use INT8 TOPS, so S7 is a qualified sensitivity term rather than a precision-uniform hardware-efficiency comparison. Apple M4 ANE's published 38-TOPS figure is retained only as context and is not used by S7 or S8.
 

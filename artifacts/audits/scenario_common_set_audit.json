@@ -137,8 +137,9 @@
   },
   "known_manuscript_metadata_mismatch": {
     "actual_model_count_used_for_displayed_values": 56,
-    "manuscript_caption_claims_model_count": 67,
-    "status": "unresolved_in_final_manuscript_snapshot"
+    "manuscript_context_model_count": 67,
+    "manuscript_location": "Section 4.2.2, page 9 (Table 5 discussion)",
+    "status": "remaining_population_ambiguity_in_submitted_pdf"
   },
-  "manuscript_caption_model_count": 67
+  "manuscript_context_model_count": 67
 }

@@ -59,6 +59,10 @@ MODEL_LABELS = {
 FIXED_N = [2, 3, 4, 8]
 CURVE_N = [1, 2, 3, 4, 8]
 KEY = ["accelerator_type", "benchmark_model", "N"]
+# CAS double-column page geometry: 173.8 mm text width and an 18 TeX-pt gutter.
+SINGLE_COLUMN_WIDTH_IN = (173.8 / 25.4 - 18.0 / 72.27) / 2.0
+FIGURE_HEIGHT_IN = 4.0
+REVIEW_DPI = 300
 
 
 class FigureValidationError(RuntimeError):
@@ -193,19 +197,19 @@ def set_publication_style() -> None:
     plt.rcParams.update(
         {
             "font.family": "DejaVu Sans",
-            "font.size": 7.2,
-            "axes.labelsize": 7.7,
-            "axes.titlesize": 8.3,
-            "xtick.labelsize": 6.8,
-            "ytick.labelsize": 6.8,
-            "legend.fontsize": 6.5,
-            "lines.linewidth": 1.20,
-            "lines.markersize": 3.3,
+            "font.size": 6.0,
+            "axes.labelsize": 7.0,
+            "axes.titlesize": 7.5,
+            "xtick.labelsize": 6.0,
+            "ytick.labelsize": 6.0,
+            "legend.fontsize": 6.0,
+            "lines.linewidth": 0.65,
+            "lines.markersize": 1.8,
             "axes.linewidth": 0.65,
             "pdf.fonttype": 42,
             "pdf.compression": 0,
             "ps.fonttype": 42,
-            "savefig.dpi": 300,
+            "savefig.dpi": REVIEW_DPI,
             "savefig.facecolor": "white",
         }
     )
@@ -219,18 +223,20 @@ def device_legend() -> list[Line2D]:
             color=DEVICE_COLORS[device],
             marker=DEVICE_MARKERS[device],
             markeredgecolor="white",
-            markeredgewidth=0.35,
-            linewidth=1.35,
+            markeredgewidth=0.18,
+            linewidth=0.68,
             label=DEVICE_LABELS[device],
         )
         for device in DEVICE_ORDER
     ]
-    return [handles[index] for index in [0, 4, 1, 5, 2, 6, 3]]
+    return [handles[index] for index in [0, 3, 6, 1, 4, 2, 5]]
 
 
 def plot_figure(plot_data: pd.DataFrame) -> None:
     set_publication_style()
-    figure, axes = plt.subplots(2, 3, figsize=(7.25, 4.75), sharex="row", sharey="row")
+    figure, axes = plt.subplots(
+        2, 3, figsize=(SINGLE_COLUMN_WIDTH_IN, FIGURE_HEIGHT_IN), sharex="row", sharey="row"
+    )
 
     throughput_min = float(plot_data["throughput_sps"].min())
     throughput_max = float(plot_data["throughput_sps"].max())
@@ -250,7 +256,7 @@ def plot_figure(plot_data: pd.DataFrame) -> None:
                 "color": DEVICE_COLORS[device],
                 "marker": DEVICE_MARKERS[device],
                 "markeredgecolor": "white",
-                "markeredgewidth": 0.3,
+                "markeredgewidth": 0.15,
                 "zorder": 3,
             }
             top.plot(fixed["plot_x"], fixed["growth_g"], **common)
@@ -258,19 +264,23 @@ def plot_figure(plot_data: pd.DataFrame) -> None:
             bottom.scatter(
                 offline["plot_x"],
                 offline["throughput_sps"],
-                s=16,
+                s=4,
                 color=DEVICE_COLORS[device],
                 marker=DEVICE_MARKERS[device],
                 edgecolors="white",
-                linewidths=0.3,
+                linewidths=0.15,
                 zorder=4,
             )
 
-        top.plot(CURVE_N, CURVE_N, color="#555555", linestyle="--", linewidth=1.0, zorder=2)
-        bottom.axvline(8.78, color="#A8A8A8", linestyle="--", linewidth=0.7, zorder=1)
+        top.plot(CURVE_N, CURVE_N, color="#555555", linestyle="--", linewidth=0.5, zorder=2)
+        bottom.axvline(8.78, color="#A8A8A8", linestyle="--", linewidth=0.35, zorder=1)
         for row, axis in enumerate((top, bottom)):
-            axis.grid(axis="y", color="#D2D2D2", linewidth=0.45, alpha=0.78, zorder=0)
+            axis.grid(axis="y", color="#D2D2D2", linewidth=0.25, alpha=0.78, zorder=0)
             axis.spines[["top", "right"]].set_visible(False)
+            # Keep the thinner column-width spines local to these panels.
+            axis.spines[["left", "bottom"]].set_linewidth(0.4)
+            axis.tick_params(axis="both", which="major", length=2, width=0.4, pad=2)
+            axis.tick_params(axis="both", which="minor", length=1, width=0.3)
             panel = chr(ord("a") + row * 3 + column)
             axis.text(
                 0.025,
@@ -280,12 +290,12 @@ def plot_figure(plot_data: pd.DataFrame) -> None:
                 ha="left",
                 va="top",
                 fontweight="bold",
-                fontsize=7.4,
+                fontsize=6.5,
                 bbox={"facecolor": "white", "edgecolor": "none", "alpha": 0.72, "pad": 0.8},
                 zorder=5,
             )
-        top.set_title(MODEL_LABELS[model], pad=3.5, fontweight="bold")
-        bottom.set_xlabel("Concurrent inputs, $N$")
+        top.set_title(MODEL_LABELS[model], pad=4, fontweight="bold")
+        top.set_xticks(CURVE_N)
         bottom.set_xticks([1, 2, 3, 4, 8, 9.55], labels=["1", "2", "3", "4", "8", "Off"])
 
     axes[0, 0].set_xlim(0.7, 8.25)
@@ -293,49 +303,39 @@ def plot_figure(plot_data: pd.DataFrame) -> None:
     axes[1, 0].set_xlim(0.7, 9.85)
     axes[1, 0].set_yscale("log")
     axes[1, 0].set_ylim(10 ** (np.floor(np.log10(throughput_min)) - 0.08), 10 ** (np.ceil(np.log10(throughput_max)) + 0.08))
-    axes[0, 0].set_ylabel(r"Throughput growth, $G(N)$")
-    axes[1, 0].set_ylabel("Aggregate throughput (samples/s)")
-    axes[0, 0].text(
-        0.025,
-        0.84,
-        "dashed: ideal $G=N$",
-        transform=axes[0, 0].transAxes,
+    axes[0, 0].set_ylabel("Throughput growth,\n" + r"$G(N)$", labelpad=3)
+    axes[1, 0].set_ylabel("Aggregate throughput\n(samples/s)", labelpad=3)
+    figure.supxlabel("Concurrent inputs, $N$", x=0.575, y=0.102, fontsize=7)
+    figure.text(
+        0.5,
+        0.02,
+        "Dashed: ideal $G=N$.\nOffline is disconnected from fixed-$N$ curves.",
         fontsize=6.0,
         color="#444444",
-        ha="left",
-        va="top",
-    )
-    axes[1, 0].text(
-        0.97,
-        0.06,
-        "Offline is disconnected",
-        transform=axes[1, 0].transAxes,
-        fontsize=5.8,
-        color="#555555",
-        ha="right",
+        ha="center",
         va="bottom",
+        linespacing=1.2,
     )
 
     figure.legend(
         handles=device_legend(),
         loc="upper center",
         bbox_to_anchor=(0.5, 0.995),
-        ncol=4,
+        ncol=3,
         frameon=False,
-        columnspacing=1.2,
-        handlelength=1.8,
-        handletextpad=0.4,
+        columnspacing=0.8,
+        handlelength=1.2,
+        handletextpad=0.35,
+        labelspacing=0.45,
     )
     figure.subplots_adjust(
-        left=0.085, right=0.995, bottom=0.095, top=0.825, wspace=0.09, hspace=0.17
+        left=0.165, right=0.978, bottom=0.18, top=0.82, wspace=0.10, hspace=0.27
     )
     figure.savefig(
         PDF_PATH,
-        bbox_inches="tight",
-        pad_inches=0.025,
         metadata={"Creator": "AI-MicroBMT analysis", "CreationDate": None, "ModDate": None},
     )
-    figure.savefig(PNG_PATH, bbox_inches="tight", pad_inches=0.025, dpi=300)
+    figure.savefig(PNG_PATH, dpi=REVIEW_DPI)
     plt.close(figure)
 
 
@@ -352,7 +352,8 @@ def render_audit() -> tuple[int, int]:
     require(b"/FontFile2" in payload, "PDF does not contain an embedded TrueType font")
     require(b"/Subtype /Type3" not in payload, "PDF contains a Type-3 font")
     width, height = png_dimensions(PNG_PATH)
-    require(width >= 2000, f"300 dpi review image is unexpectedly narrow: {width}px")
+    expected_size = (int(SINGLE_COLUMN_WIDTH_IN * REVIEW_DPI), int(FIGURE_HEIGHT_IN * REVIEW_DPI))
+    require((width, height) == expected_size, f"Single-column review image is {(width, height)}, expected {expected_size}")
     return width, height
 
 
@@ -374,11 +375,16 @@ def write_report(source: pd.DataFrame, plot_data: pd.DataFrame) -> None:
         "",
         "## Style and rendering audit",
         "",
-        "- Device order, exact publication names, colors, and markers match `analysis_config.py` and the S3 resolution Figure.",
+        "- Exact publication names, colors, and markers match `config.py` and the S3 resolution Figure.",
         "- Panels (a)–(c) show G(N); panels (d)–(f) show raw aggregate throughput on a shared log scale.",
         "- Offline is separated by a vertical dashed line and is not connected to N=8.",
+        f"- The fixed PDF canvas is {SINGLE_COLUMN_WIDTH_IN * 25.4:.3f} mm wide, matching the CAS manuscript column; no tight bounding-box resize is applied.",
+        "- At column width, tick labels, the three-column device legend, and footer are 6 pt; axis labels are 7 pt, model titles 7.5 pt, and panel labels 6.5 pt.",
+        "- Tighter margins and spacing make each graph panel about 9% wider and 16% taller than the initial single-column typography revision, with the same PDF canvas.",
+        "- A shared x-axis label and wrapped y-axis labels reserve space for six panels; the footer preserves the ideal-growth and disconnected-Offline explanations.",
+        "- Curve and marker sizes are reduced with the canvas so their printed weight stays close to the previous figure after column-width scaling.",
         "- The PDF contains no raster image XObject, embeds a TrueType font, and contains no Type-3 font.",
-        f"- The PNG is {width}×{height} pixels and was exported at 300 dpi.",
+        f"- The PNG is {width}×{height} pixels and was exported at {REVIEW_DPI} dpi.",
         "",
         "## Output provenance",
         "",

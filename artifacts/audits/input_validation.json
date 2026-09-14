@@ -7,7 +7,7 @@
     "manifest_sha256": "1b808786b87d9cef603060d0d06b264d2831b810dbb3ef79c838c8ccbe38b9fe"
   },
   "public_tree_scan": {
-    "files_checked": 71,
+    "files_checked": 83,
     "findings": []
   },
   "status": "PASS"
