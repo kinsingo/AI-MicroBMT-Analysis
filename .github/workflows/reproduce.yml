@@ -25,6 +25,8 @@ jobs:
           cache: pip
       - name: Install the locked environment
         run: python -m pip install -r requirements-lock.txt
+      - name: Verify the packaged figures and results
+        run: python scripts/verify_artifacts.py
       - name: Reproduce all paper artifacts
         run: python scripts/reproduce_all.py --clean
       - name: Verify manuscript values and artifact contracts

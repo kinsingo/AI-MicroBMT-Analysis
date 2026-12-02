@@ -11,4 +11,4 @@ Overall status: **PASS**
 - Independent cases, local CPU coverage, model-level S6 ratios and denominators, weighted scores, rankings, and declared and post-hoc sensitivity checks PASS
 - Retained figures, 224-only fixed-N support, and detection missing-data policy PASS
 - Revision table structure and six-component labels PASS
-- Public-tree scan: 228 files PASS
+- Public-tree scan: 223 files PASS

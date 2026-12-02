@@ -150,3 +150,19 @@ def test_declared_four_profiles_have_exact_common_six_component_weights():
     profiles = load()['uds']['profiles']
     assert len(profiles) == 4
     assert all(len(r['weight_numerators']) == 6 and sum(r['weight_numerators']) == r['weight_denominator'] == 90 for r in profiles)
+
+
+def test_classification_table_uses_inclusive_quality_boundary_and_declared_latency_gate(monkeypatch):
+    import pandas as pd
+    from microbmt_analysis import classification
+
+    rows = pd.DataFrame([
+        (classification.BASELINE_DEVICE, "m", 55.0, 10.0),
+        ("A", "m", 52.8, 8.0),
+        ("B", "m", 52.8, 9.0),
+    ], columns=["accelerator_type", "normalized_model", "accuracy", "sample_latency_average"])
+    monkeypatch.setattr(classification, "CASE_TOTAL_MODELS", 1)
+    monkeypatch.setattr(classification, "CASE_ANALYSIS_NPUS", ["A", "B"])
+    monkeypatch.setitem(classification.PAPER_CONFIG["feasibility_gate"], "theta_speedup", 1.25)
+    _, details = classification.compute_feasibility_cases(rows)
+    assert dict(zip(details["Accelerator"], details["Case"])) == {"A": "C1", "B": "C2"}

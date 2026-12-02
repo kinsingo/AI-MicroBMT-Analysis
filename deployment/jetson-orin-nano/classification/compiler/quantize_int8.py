@@ -338,7 +338,7 @@ def quantize(args):
             "versions": {"python": sys.version.split()[0], "onnx": onnx.__version__,
                          "onnxruntime": ort.__version__, "numpy": np.__version__},
             "implementation_sha256": {"quantize_int8.py": sha256_file(__file__),
-                                      "common/preprocess.py": sha256_file(Path(__file__).resolve().parents[1] / "common" / "preprocess.py")},
+                                      "preprocess.py": sha256_file(Path(__file__).with_name("preprocess.py"))},
             "quality_validation": {"status": "not_performed", "required": "Held-out FP32 and TensorRT INT8 top-1 accuracy on the same evaluation images"},
             "tensorrt_validation": {"status": "not_performed", "required": "Target-device parser/build, engine INT8 inspection, and actual inference"},
         }

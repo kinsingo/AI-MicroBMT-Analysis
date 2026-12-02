@@ -16,7 +16,7 @@ from statistics import mean
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(REPO_ROOT / "src"))
-from microbmt_analysis.validation import validate_data_manifest, scan_public_tree
+from microbmt_analysis.validation import release_files, run_artifacts, validate_data_manifest, scan_public_tree
 
 class VerificationError(RuntimeError):
     """A revision output violated its declared contract."""
@@ -42,6 +42,8 @@ def validate_deployment_sources() -> str:
     rows = read_csv(root / "source_manifest.csv")
     paths = {r["relative_path"] for r in rows}
     require(bool(rows) and len(rows) == len(paths), "Empty or duplicate deployment source declaration")
+    expected = {p.relative_to(root).as_posix() for p in release_files(root) if p != root / "source_manifest.csv"}
+    require(paths == expected, f"Deployment manifest coverage mismatch: {sorted(paths ^ expected)}")
     for row in rows:
         path = (root / row["relative_path"]).resolve()
         require(path.is_relative_to(root) and path.is_file(), "Missing or out-of-tree deployment source")
@@ -55,12 +57,17 @@ def validate_run_manifest() -> str:
     require(set(manifest.get("inputs", {})) == {"data/manifest.csv", "data/metadata/hardware.csv", "config/paper.json"}, "Run provenance is missing an input declaration")
     for relative, digest in manifest["inputs"].items():
         require(sha256(REPO_ROOT / relative) == digest, f"Run input declaration changed: {relative}")
-    require(manifest["artifact_count"] == len(manifest["artifacts"]), "Run manifest artifact count mismatch")
+    entries = manifest["artifacts"]
+    declared = {entry["path"] for entry in entries}
+    require(manifest["artifact_count"] == len(entries) == len(declared), "Run manifest artifact count or duplicate path")
+    expected = {path.relative_to(REPO_ROOT).as_posix() for path in run_artifacts(REPO_ROOT)}
+    require(declared == expected, f"Run manifest coverage mismatch: {sorted(declared ^ expected)}")
     for entry in manifest["artifacts"]:
         relative = Path(entry["path"])
         target = (REPO_ROOT / relative).resolve()
         require(not relative.is_absolute() and target.is_relative_to(artifact_root().resolve()), "Run artifact escapes revision folder")
-        require(target.is_file() and sha256(target) == entry["sha256"], f"Run artifact hash mismatch: {relative}")
+        require(target.stat().st_size == entry["bytes"] and sha256(target) == entry["sha256"],
+                f"Run artifact size or hash mismatch: {relative}")
     return "Revision artifact provenance hashes PASS"
 
 def validate_components() -> list[str]:

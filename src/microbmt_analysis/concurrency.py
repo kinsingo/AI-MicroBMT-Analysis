@@ -37,6 +37,7 @@ from statistics import mean, median
 from typing import Any, Iterable, Sequence
 
 from .paper_config import load as load_paper_config
+from .base_scores import quality_within_tolerance
 from .config import ACCELERATOR_DISPLAY_NAMES as DEVICE_LABELS
 
 
@@ -374,7 +375,7 @@ def compute_cell(
     quality_drop_pct = (quality_1 - quality_n) / quality_1 * 100.0
     quality_compatible = (
         quality_n >= MIN_ABSOLUTE_QUALITY_PCT
-        and quality_drop_pct <= QUALITY_DROP_TOLERANCE_PCT
+        and quality_within_tolerance(quality_n, quality_1, QUALITY_DROP_TOLERANCE_PCT)
     )
     throughput_1 = 1000.0 / latency
     growth = throughput_n / throughput_1

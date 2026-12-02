@@ -57,6 +57,20 @@ def test_present_failed_or_incompatible_cell_is_zero_in_full_denominator(failure
     assert diagnostic.independent_score_recompute(rows)["Classification", DEVICE] == .75
 
 
+def test_reported_quality_boundary_agrees_in_diagnostic_and_component_score():
+    from microbmt_analysis import uds
+
+    loaded = dataset()
+    loaded[1][DEVICE, MODEL]["accuracy"] = "55.0"
+    loaded[2][DEVICE, MODEL, 2]["accuracy"] = "52.8"  # Exactly four percent lower.
+    loaded[2][DEVICE, MODEL, 3]["accuracy"] = "52.7999"
+    loaded[2][DEVICE, MODEL, 4]["accuracy"] = "101"
+    rows, _ = diagnostic.compute_dataset(loaded)
+    scores, _ = uds.score_fixed_n_cells(loaded[1], loaded[2], [DEVICE], {MODEL},
+                                        diagnostic.N_LEVELS, diagnostic.PAPER_CONFIG["feasibility_gate"])
+    assert scores[DEVICE] == summary(rows)["s5"] == .5
+
+
 def test_present_failed_baseline_yields_evaluated_zero_not_ne():
     loaded = dataset()
     loaded[1][DEVICE, MODEL]["sample_latency_average"] = "nan"

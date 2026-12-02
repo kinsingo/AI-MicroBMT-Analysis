@@ -1,21 +1,25 @@
 # AI-MicroBMT analysis
 
-The 36 compact CSVs cover six classification and three object-detection accelerator stacks. Each device/model/scenario configuration was run once, with each fixed-N request size forming a separate configuration.
-
-Use the [JSA manuscript snapshot](https://github.com/kinsingo/AI-MicroBMT-Analysis/tree/jsa-v4) to reproduce the reported tables and figures. The [earlier JPDC analysis](https://github.com/kinsingo/AI-MicroBMT-Analysis/tree/a2a5a21f3d6b552dac777c0752a45ff5ccc8c0a4) remains available at its original revision.
+This repository reproduces the measurement-based tables and figures in *Deployment-Aware Benchmarking of Commercial Edge AI Accelerator Stacks*. The 36 measurement CSVs cover six classification and three object-detection stacks. Each device/model/scenario configuration was run once, with each fixed-N request size forming a separate configuration.
 
 ## Run
 
-Install the Python dependencies and execute from the package root.
+From the repository root, use Python 3.11 or later in a virtual environment. Install the locked dependencies and verify the packaged data, figures and tables.
 
 ```bash
 python -m pip install -r requirements-lock.txt
+python scripts/verify_artifacts.py
+```
+
+To regenerate the results, run the following commands in the same environment. The first command replaces `artifacts/revision/` with the outputs from your run. Figure rendering can vary by environment. The verifier checks the underlying measurement coordinates as well as the scores.
+
+```bash
 python scripts/reproduce_all.py --clean
 python scripts/verify_artifacts.py
 python -m pytest
 ```
 
-On Windows, `py -3.12` can select Python explicitly. The analysis uses only packaged inputs. The author-side `scripts/sync_curated.py` can refresh them from the named evaluation folders. The run manifest records the actual software environment.
+The analysis uses only packaged inputs. The [run manifest](artifacts/revision/audits/run_manifest.json) records the software environment.
 
 ## Collect measurements on hardware
 
@@ -36,11 +40,11 @@ Figure 1 is the authors' schematic of the deployment paths and accelerator organ
 
 | Directory within artifacts/revision | Outputs |
 |---|---|
-| figures/ | Activation speedup and quality panels, classification fixed-N scaling, detection throughput radar |
-| base_scores/ | Matched measurements, main and local-host gate decisions, Appendix case and coverage counts |
-| tables/ | Classification cases, scenario medians, component and profile tables |
-| uds/ | Shared and conditional scores, supports, bounds, vendor peak ratios, top-two decompositions and sensitivity grids |
-| concurrency/, detection_radar/ | Plot coordinates, cell provenance and missing measurements |
-| audits/ | Figure source data, environment, artifact hashes and verification reports |
+| [figures/](artifacts/revision/figures/) | Activation speedup and quality panels, classification fixed-N scaling, detection throughput radar |
+| [base_scores/](artifacts/revision/base_scores/) | Matched measurements, main and local-host gate decisions, Appendix case and coverage counts |
+| [tables/](artifacts/revision/tables/) | Classification cases, scenario medians, component and profile tables |
+| [uds/](artifacts/revision/uds/) | Shared and conditional scores, supports, bounds, vendor peak ratios, top-two decompositions and sensitivity grids |
+| [concurrency/](artifacts/revision/concurrency/), [detection_radar/](artifacts/revision/detection_radar/) | Plot coordinates, cell provenance and detection deployment failures |
+| [audits/](artifacts/revision/audits/) | Figure source data, environment, artifact hashes and verification reports |
 
-The common gate references each model's Apple M4 ANE (CPU) Single-Stream quality and latency. The Appendix switches both fields to the local host. S1 counts feasible models over the full suite. S2 and S3 compare latency and matched mean quality on the common feasible models. S4 compares actual Offline throughputs. S5 uses the intersection with the declared fixed-N suite and the same-stack Single-Stream baseline. For S6, divide each stack's mean Offline throughput by its vendor-reported peak TOPS, then divide by the highest such ratio on the same task and common model set. [Inputs](data/README.md) | [Configuration](config/paper.json) | [Evaluation guide](docs/EVALUATION_GUIDE.md)
+The common gate uses each model's Single-Stream quality and latency on the Apple M4 host CPU. The Appendix switches both fields to the local host. S1 counts feasible models over the full suite. S2 and S3 compare latency and matched mean quality on the common feasible models. S4 compares actual Offline throughputs. S5 uses the intersection with the declared fixed-N suite and the same-stack Single-Stream baseline. For S6, divide each stack's mean Offline throughput by its vendor-reported peak TOPS, then divide by the highest such ratio on the same task and common model set. [Inputs](data/README.md) | [Configuration](config/paper.json) | [Evaluation guide](docs/EVALUATION_GUIDE.md)

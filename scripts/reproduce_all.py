@@ -18,6 +18,7 @@ from pathlib import Path
 REPO_ROOT = Path(__file__).resolve().parents[1]
 SRC = REPO_ROOT / "src"
 sys.path.insert(0, str(SRC))
+from microbmt_analysis.validation import run_artifacts
 
 
 def sha256(path: Path) -> str:
@@ -33,7 +34,7 @@ def artifact_root() -> Path:
 
 
 def clean_artifacts() -> None:
-    """Clean only disposable revision outputs; historical results are retained."""
+    """Regenerate the contents of the designated analysis output directory."""
     target = artifact_root().resolve()
     expected = REPO_ROOT.resolve() / "artifacts" / "revision"
     if target != expected:
@@ -87,9 +88,7 @@ def write_run_manifest(started: float, *, retained_publication_figures: bool = F
     import seaborn
 
     artifacts = []
-    for path in sorted(artifact_root().rglob("*")):
-        if not path.is_file() or path.name == "run_manifest.json":
-            continue
+    for path in run_artifacts(REPO_ROOT):
         artifacts.append(
             {
                 "path": path.relative_to(REPO_ROOT).as_posix(),
@@ -126,7 +125,7 @@ def main() -> int:
     parser = argparse.ArgumentParser(
         description="Reproduce all data-derived Figure/Table artifacts in the AI-MicroBMT JSA manuscript."
     )
-    parser.add_argument("--clean", action="store_true", help="Regenerate artifacts/revision only; historical results remain untouched.")
+    parser.add_argument("--clean", action="store_true", help="Clear artifacts/revision before regenerating the analysis.")
     args = parser.parse_args()
     started = time.monotonic()
     os.chdir(REPO_ROOT)

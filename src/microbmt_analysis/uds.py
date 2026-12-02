@@ -5,7 +5,7 @@ from copy import deepcopy
 from pathlib import Path
 from statistics import mean
 from .paper_config import load
-from .base_scores import ROOT, build_detailed_base, load_base_sources, normalize_detection_model, number, positive, read_rows, write_rows
+from .base_scores import ROOT, build_detailed_base, load_base_sources, normalize_detection_model, number, positive, quality_within_tolerance, read_rows, write_rows
 
 COMPONENTS = tuple(f"S{i}" for i in range(1, 7))
 OUTPUT = ROOT / "artifacts/revision/uds"
@@ -98,7 +98,7 @@ def score_fixed_n_cells(single: dict, multi: dict, devices: list[str], models: s
                 if baseline is None or row is None:
                     status = "not_evaluated"
                     has_ne = True
-                elif not q1 or not a1 or not qn or an is None:
+                elif not q1 or not a1 or a1 > 100 or not qn or an is None or not 0 <= an <= 100:
                     status = "evaluation_failed"
                     capped = 0.0
                 else:
@@ -106,7 +106,7 @@ def score_fixed_n_cells(single: dict, multi: dict, devices: list[str], models: s
                     raw = qn / (n * q1)
                     if an < gate["minimum_absolute_quality_pct"]:
                         status = "below_minimum_quality"
-                    elif drop > gate["tau_accuracy_drop_pct"]:
+                    elif not quality_within_tolerance(an, a1, gate["tau_accuracy_drop_pct"]):
                         status = "quality_incompatible"
                     capped = min(1.0, raw) if status == "valid" else 0.0
                 if capped is not None:

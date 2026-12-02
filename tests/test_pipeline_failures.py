@@ -24,7 +24,7 @@ def load_script(name: str):
 
 @pytest.fixture
 def release_copy(tmp_path):
-    for name in ("data", "expected", "artifacts", "config"):
+    for name in ("data", "expected", "artifacts", "config", "deployment"):
         shutil.copytree(ROOT / name, tmp_path / name)
     return tmp_path
 
@@ -52,9 +52,29 @@ def test_failed_verification_replaces_previous_pass(release_copy, monkeypatch, c
 
     report = json.loads((audit_dir / "verification_results.json").read_text())
     assert report["status"] == "FAIL"
-    assert report["error"]
+    assert ("row count" if corruption == "measurement" else "classification_fixed_n_224.pdf") in report["error"]
     assert "**FAIL**" in (audit_dir / "verification_report.md").read_text()
     assert "**PASS**" not in (audit_dir / "verification_report.md").read_text()
+
+
+@pytest.mark.parametrize("manifest", ["deployment", "artifacts"])
+def test_manifest_requires_every_packaged_file(release_copy, monkeypatch, manifest):
+    verifier = load_script("verify_artifacts")
+    monkeypatch.setattr(verifier, "REPO_ROOT", release_copy)
+    if manifest == "deployment":
+        path = release_copy / "deployment/source_manifest.csv"
+        lines = path.read_text(encoding="utf-8").splitlines(keepends=True)
+        path.write_text("".join(lines[:-1]), encoding="utf-8")
+        check = verifier.validate_deployment_sources
+    else:
+        path = release_copy / "artifacts/revision/audits/run_manifest.json"
+        data = json.loads(path.read_text(encoding="utf-8"))
+        data["artifacts"].pop()
+        data["artifact_count"] -= 1
+        path.write_text(json.dumps(data), encoding="utf-8")
+        check = verifier.validate_run_manifest
+    with pytest.raises(verifier.VerificationError, match="coverage mismatch"):
+        check()
 
 
 def test_failed_reproduction_invalidates_previous_run_claims(release_copy, monkeypatch):

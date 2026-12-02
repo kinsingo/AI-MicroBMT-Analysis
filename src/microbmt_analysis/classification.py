@@ -30,6 +30,7 @@ import numpy as np
 import pandas as pd
 import seaborn as sns
 
+from .base_scores import gate_case
 from .config import (
     ACCELERATOR_COLORS,
     ACCELERATOR_DISPLAY_NAMES,
@@ -405,18 +406,10 @@ def compute_feasibility_cases(
                 device_latency = float(row["sample_latency_average"])
                 baseline_accuracy = float(cpu_row["accuracy"])
                 drop_pct = 100.0 * (baseline_accuracy - device_accuracy) / baseline_accuracy
-                if device_accuracy < CASE_MIN_ABSOLUTE_ACCURACY:
-                    case = "C4"
-                    reason = "below_minimum_absolute_quality"
-                elif drop_pct > CASE_TAU_ACCURACY_DROP_PCT:
-                    case = "C3"
-                    reason = "quality_tolerance_failure"
-                elif device_latency <= float(cpu_row["sample_latency_average"]):
-                    case = "C1"
-                    reason = "feasible"
-                else:
-                    case = "C2"
-                    reason = "latency_requirement_failure"
+                case = gate_case(device_accuracy, device_latency, baseline_accuracy,
+                                 cpu_row["sample_latency_average"], PAPER_CONFIG["feasibility_gate"])
+                reason = {"C1": "feasible", "C2": "latency_requirement_failure",
+                          "C3": "quality_tolerance_failure", "C4": "below_minimum_absolute_quality"}[case]
 
             counts[case] += 1
             detailed_rows.append(
@@ -610,7 +603,7 @@ def run(repo_root: Path, artifact_root: Path | None = None) -> list[Path]:
                 "intended_model_count": CASE_TOTAL_MODELS,
                 "candidate_order": list(CASE_ANALYSIS_NPUS),
                 "gate": {
-                    "theta_speedup": 1.0,
+                    "theta_speedup": PAPER_CONFIG["feasibility_gate"]["theta_speedup"],
                     "tau_accuracy_drop_pct": CASE_TAU_ACCURACY_DROP_PCT,
                     "minimum_absolute_accuracy_pct": CASE_MIN_ABSOLUTE_ACCURACY,
                 },

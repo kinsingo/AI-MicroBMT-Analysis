@@ -126,7 +126,7 @@ def prepare(args):
         "versions": {"numpy": np.__version__, "opencv": cv2.__version__},
         "implementation_sha256": {
             "prepare_calibration.py": sha256_file(__file__),
-            "common/preprocess.py": sha256_file(Path(__file__).resolve().parents[1] / "common" / "preprocess.py"),
+            "preprocess.py": sha256_file(Path(__file__).with_name("preprocess.py")),
         },
         "samples": records,
     }

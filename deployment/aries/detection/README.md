@@ -32,6 +32,6 @@ Run the resulting native target with the matching GUI libraries, plugins, datase
 
 ## Measure and compare
 
-Begin with YOLOv5u-S (CSV model yolov5su) at 640 × 640. Run Single-Stream first, then fixed-N at 2, 3, 4 and 8, then Offline. Save the model digest, selected adapter and submission settings with each result. Expand to the 20-model detection suite, and compare mAP50, latency in ms and throughput in samples/s with the [base measurements](../../../data/detection/base/) and [fixed-N results](../../../data/detection/fixed_n/multi_stream.csv). The shared procedure gives the evaluation and timing sample counts and both CPU reference paths.
+Begin with YOLOv5u-S (CSV model yolov5su) at 640 × 640. Run Single-Stream first, then fixed-N at 2, 3, 4 and 8, then Offline. Save the model digest, selected adapter and submission settings with each result. Use the 20-model suite for the Single-Stream and Offline campaign. Measure fixed-N on the five declared detectors. Four pass the common gate and contribute to the score. Compare mAP50, latency in ms and throughput in samples/s with the [base measurements](../../../data/detection/base/) and [fixed-N results](../../../data/detection/fixed_n/multi_stream.csv). The shared procedure gives the evaluation and timing sample counts and both CPU reference paths.
 
 The fixed-N CSV has no preserved binary/source hash mapping. Compiled MXQ digests matched to those historical runs are unavailable. These materials were checked at source level. A new on-device compilation and performance run was not performed for this revision.

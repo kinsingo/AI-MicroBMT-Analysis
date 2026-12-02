@@ -4,6 +4,7 @@ import os
 if __name__ == "__main__":
     onnx_dir = "./onnx_models"
     mxq_dir = "./mxq_models"
+    os.makedirs(mxq_dir, exist_ok=True)
 
     model_list = [f for f in os.listdir(onnx_dir) if f.endswith(".onnx")]
 

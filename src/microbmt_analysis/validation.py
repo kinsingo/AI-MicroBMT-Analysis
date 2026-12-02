@@ -38,6 +38,22 @@ def sha256(path: Path) -> str:
     return digest.hexdigest()
 
 
+def release_files(folder: Path):
+    """List package files without local Python caches or Finder metadata."""
+    for path in sorted(folder.rglob("*")):
+        if (path.is_file() and path.name != ".DS_Store"
+                and "__pycache__" not in path.relative_to(folder).parts):
+            yield path
+
+
+def run_artifacts(repo_root: Path):
+    """The verifier writes its two reports after the run manifest is sealed."""
+    folder = repo_root / "artifacts" / "revision"
+    reports = {folder / "audits" / filename for filename in
+               ("run_manifest.json", "verification_results.json", "verification_report.md")}
+    return (path for path in release_files(folder) if path not in reports)
+
+
 def _csv_contract(path: Path) -> tuple[int, list[str]]:
     with path.open(newline="", encoding="utf-8-sig") as handle:
         reader = csv.reader(handle)

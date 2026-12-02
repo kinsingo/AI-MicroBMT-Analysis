@@ -1,6 +1,6 @@
 # Evaluation protocol
 
-The release contains compact measurements and executable analysis declarations. Hardware data collection additionally requires the models, task datasets, AI-BMT application and device-specific SDKs. [Public examples](DEPLOYMENT_REFERENCES.md)
+The package contains the measurements and analysis configuration. To collect measurements on hardware, obtain the models, task datasets, AI-BMT application and device-specific SDKs listed in the [device and task guides](../deployment/README.md).
 
 ## Measurements
 
@@ -12,4 +12,4 @@ Single-Stream reports latency, Offline measures sustained throughput, and fixed-
 
 Apple uses native Core ML with CPU and Neural Engine enabled. W8A8 conversion used coremltools 9.0 and Xcode 26.3, producing .mlmodelc artifacts. The 25W Jetson Orin Nano Super 8GB used TensorRT 10.3.0.30 INT8 Q/DQ engines. Physical batch ceilings are 32 for 64 engines and 8 for ViT Tiny/Small/Base. ARIES, DX-M1 and Hailo-8 form the detection cohort.
 
-The base gate requires 15% absolute quality, at most 4% relative loss and at least CPU-parity speedup. The Appendix uses each local host for both latency and quality. [Configuration](../config/paper.json) and [data manifest](../data/README.md) identify all inputs.
+The base gate requires 15% absolute quality, at most 4% relative loss and at least CPU-parity speedup. The Appendix uses each local host for both latency and quality. [Configuration](../config/paper.json) · [Measurement manifest](../data/manifest.csv)

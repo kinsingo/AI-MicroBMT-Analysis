@@ -33,6 +33,6 @@ Run the resulting native target with the matching GUI libraries, plugins, datase
 
 ## Measure and compare
 
-Begin with MobileNetV2 at 224 × 224. Run Single-Stream first, then fixed-N at 2, 3, 4 and 8, then Offline. Save the model digest, selected adapter and submission settings with each result. Expand to the 67-model classification suite, and compare Top-1, latency in ms and throughput in samples/s with the [base measurements](../../../data/classification/base/) and [fixed-N results](../../../data/classification/fixed_n/multi_stream.csv). The shared procedure gives the evaluation and timing sample counts and both CPU reference paths.
+Begin with MobileNetV2 at 224 × 224. Run Single-Stream first, then fixed-N at 2, 3, 4 and 8, then Offline. Save the model digest, selected adapter and submission settings with each result. Use the 67-model suite for the Single-Stream and Offline campaign. The fixed-N suite contains MobileNetV2, ResNet-50 and ResNet-101, all three of which contribute to the common score. Compare Top-1, latency in ms and throughput in samples/s with the [base measurements](../../../data/classification/base/) and [fixed-N results](../../../data/classification/fixed_n/multi_stream.csv). The shared procedure gives the evaluation and timing sample counts and both CPU reference paths.
 
-The older published multi-request example uses a different upper limit. The historical fixed-N rows have no matching binary hash, device scheduler trace or exact DXNN digest. These materials were checked at source level. A new on-device compilation and performance run was not performed for this revision.
+The fixed-N measurement records lack a matching executable hash, scheduler trace and DXNN digest. The adapter was inspected at source level.

@@ -20,6 +20,13 @@ from onnx import shape_inference
 import onnxruntime as ort
 from onnxruntime.quantization import quantize_static, CalibrationDataReader, QuantType
 
+def calibration_images(folder):
+    extensions = {'.jpg', '.jpeg', '.png', '.bmp'}
+    return sorted((path for path in Path(folder).iterdir()
+                   if path.is_file() and path.suffix.lower() in extensions),
+                  key=lambda path: path.name)
+
+
 class ImageDataReader(CalibrationDataReader):
     """
     Calibration 이미지를 읽어서 ONNX Quantization에 제공하는 DataReader
@@ -45,15 +52,9 @@ class ImageDataReader(CalibrationDataReader):
         
     def _collect_images(self):
         """이미지 파일 수집"""
-        extensions = ['.jpg', '.jpeg', '.png', '.bmp']
-        image_files = []
-        
-        for ext in extensions:
-            image_files.extend(self.image_folder.glob(f'*{ext}'))
-            image_files.extend(self.image_folder.glob(f'*{ext.upper()}'))
-        
+        image_files = calibration_images(self.image_folder)
         total_images = len(image_files)
-        image_files = sorted(image_files)[:self.num_samples]
+        image_files = image_files[:self.num_samples]
         print(f"  Using {len(image_files)}/{total_images} calibration images")
         return image_files
     
@@ -266,11 +267,7 @@ def convert_folder_to_int8(
     calibration_path = Path(calibration_dir)
     
     # Calibration 이미지 개수 미리 확인
-    extensions = ['.jpg', '.jpeg', '.png', '.bmp', '.JPG', '.JPEG', '.PNG', '.BMP']
-    calib_images = []
-    for ext in extensions:
-        calib_images.extend(calibration_path.glob(f'*{ext}'))
-    total_calib_images = len(calib_images)
+    total_calib_images = len(calibration_images(calibration_path))
     actual_samples = min(num_samples, total_calib_images)
     
     print(f"\n{'='*80}")

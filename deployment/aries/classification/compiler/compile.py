@@ -5,6 +5,7 @@ if __name__ == "__main__":
     # 입력/출력 폴더 정의
     onnx_dir = "./onnx_models"
     mxq_dir = "./mxq_models"
+    os.makedirs(mxq_dir, exist_ok=True)
 
     # onnx 폴더 내의 모든 모델 불러오기
     model_list = [f for f in os.listdir(onnx_dir) if f.endswith(".onnx")]

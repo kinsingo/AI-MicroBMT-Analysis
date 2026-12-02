@@ -61,14 +61,19 @@ def load_base_sources(root: Path, task_key: str = "classification") -> tuple[dic
         indices.append(indexed)
     return tuple(indices)
 
+def quality_within_tolerance(quality, reference, max_drop_pct):
+    """Compare the reported decimal percentages at the inclusive decision boundary."""
+    q, ref, drop = (Decimal(str(value)) for value in (quality, reference, max_drop_pct))
+    return 100 * q >= ref * (100 - drop)
+
+
 def gate_case(quality, latency, ref_quality, ref_latency, gate):
     """Classify before rounding, testing absolute failure, quality, then latency."""
     if quality is None or latency is None or quality < gate["minimum_absolute_quality_pct"]:
         return "C4"
-    q, l, qr, lr = map(lambda x: Decimal(str(x)), (quality, latency, ref_quality, ref_latency))
-    if 100 * q < qr * (100 - Decimal(str(gate["tau_accuracy_drop_pct"]))):
+    if not quality_within_tolerance(quality, ref_quality, gate["tau_accuracy_drop_pct"]):
         return "C3"
-    if l * Decimal(str(gate["theta_speedup"])) > lr:
+    if Decimal(str(latency)) * Decimal(str(gate["theta_speedup"])) > Decimal(str(ref_latency)):
         return "C2"
     return "C1"
 
