@@ -1,16 +1,31 @@
 task,scenario,accuracy,sample_latency_average,accelerator_type,benchmark_model
 Image Classification,Single-Stream,75.93,2.899873834,Mobilint-ARIES,densenet121
 Image Classification,Single-Stream,77.32,4.33646539,Mobilint-ARIES,densenet169
-Image Classification,Single-Stream,78.0,6.982814855,Mobilint-ARIES,densenet201
+Image Classification,Single-Stream,78,6.982814855,Mobilint-ARIES,densenet201
 Image Classification,Single-Stream,74.85,191.6736077,Qualcomm QCS6490,densenet201
 Image Classification,Single-Stream,75.92,135.5391514,Qualcomm QCS6490,densenet169
 Image Classification,Single-Stream,71.7,96.07934996,Qualcomm QCS6490,densenet121
-Image Classification,Single-Stream,77.97,2.902063145,Apple M4 ANE,densenet201
-Image Classification,Single-Stream,77.84,2.273896649,Apple M4 ANE,densenet169
-Image Classification,Single-Stream,76.18,1.865539633,Apple M4 ANE,densenet121
-Image Classification,Single-Stream,77.94,50.27842971,Apple M4 CPU,densenet201
-Image Classification,Single-Stream,77.77,40.7588258,Apple M4 CPU,densenet169
-Image Classification,Single-Stream,76.19,33.43113103,Apple M4 CPU,densenet121
-Image Classification,Single-Stream,77.94,10.94228603,RTX PRO 6000 Max-Q,densenet201
-Image Classification,Single-Stream,77.77,7.631466035,RTX PRO 6000 Max-Q,densenet169
-Image Classification,Single-Stream,76.19,5.013381785,RTX PRO 6000 Max-Q,densenet121
+Image Classification,Single-Stream,77.94,50.27842971,Apple M4 ANE (CPU),densenet201
+Image Classification,Single-Stream,77.77,40.7588258,Apple M4 ANE (CPU),densenet169
+Image Classification,Single-Stream,76.19,33.43113103,Apple M4 ANE (CPU),densenet121
+Image Classification,Single-Stream,77.94,145.4195406,DeepX M1 (CPU),densenet201
+Image Classification,Single-Stream,77.77,114.7594406,DeepX M1 (CPU),densenet169
+Image Classification,Single-Stream,76.19,89.1355874,DeepX M1 (CPU),densenet121
+Image Classification,Single-Stream,65.42,65.9945296,Apple M4 ANE (INT8),densenet201
+Image Classification,Single-Stream,73.62,51.18718773,Apple M4 ANE (INT8),densenet169
+Image Classification,Single-Stream,65.92,42.20766379,Apple M4 ANE (INT8),densenet121
+Image Classification,Single-Stream,77.94,157.1555953,NVIDIA Jetson Orin Nano (CPU),densenet201
+Image Classification,Single-Stream,77.77,119.2615188,NVIDIA Jetson Orin Nano (CPU),densenet169
+Image Classification,Single-Stream,76.19,95.54657328,NVIDIA Jetson Orin Nano (CPU),densenet121
+Image Classification,Single-Stream,77.92,26.30546295,NVIDIA Jetson Orin Nano,densenet201
+Image Classification,Single-Stream,77.61,17.2613699,NVIDIA Jetson Orin Nano,densenet169
+Image Classification,Single-Stream,75.94,9.641751386,NVIDIA Jetson Orin Nano,densenet121
+Image Classification,Single-Stream,77.94,348.2589876,Qualcomm QCS6490 (CPU),densenet201
+Image Classification,Single-Stream,77.77,265.6031911,Qualcomm QCS6490 (CPU),densenet169
+Image Classification,Single-Stream,76.19,210.3149166,Qualcomm QCS6490 (CPU),densenet121
+Image Classification,Single-Stream,76.19,111.0478603,Hailo-8 (CPU),densenet121
+Image Classification,Single-Stream,77.77,141.0233016,Hailo-8 (CPU),densenet169
+Image Classification,Single-Stream,77.94,191.1684585,Hailo-8 (CPU),densenet201
+Image Classification,Single-Stream,76.19,17.0696442,Mobilint-ARIES (CPU),densenet121
+Image Classification,Single-Stream,77.77,21.63658723,Mobilint-ARIES (CPU),densenet169
+Image Classification,Single-Stream,77.94,28.65164687,Mobilint-ARIES (CPU),densenet201

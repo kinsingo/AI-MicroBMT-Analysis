@@ -3,7 +3,7 @@ Image Classification,Single-Stream,70.71,3.493292551,Hailo-8,shufflenet_v2_x1_0
 Image Classification,Single-Stream,74.34,4.979177236,Hailo-8,shufflenet_v2_x1_5
 Image Classification,Single-Stream,76.84,7.71963308,Hailo-8,shufflenet_v2_x2_0
 Image Classification,Single-Stream,70.53,0.649558224,Mobilint-ARIES,shufflenet_v2_x1_0
-Image Classification,Single-Stream,73.64,0.8356222170000001,Mobilint-ARIES,shufflenet_v2_x1_5
+Image Classification,Single-Stream,73.64,0.835622217,Mobilint-ARIES,shufflenet_v2_x1_5
 Image Classification,Single-Stream,76.59,0.990596327,Mobilint-ARIES,shufflenet_v2_x2_0
 Image Classification,Single-Stream,70.59,1.581100573,DeepX M1,shufflenet_v2_x1_0
 Image Classification,Single-Stream,73.02,2.04105948,DeepX M1,shufflenet_v2_x1_5
@@ -11,12 +11,27 @@ Image Classification,Single-Stream,76.51,2.329019016,DeepX M1,shufflenet_v2_x2_0
 Image Classification,Single-Stream,70.13,2.959616753,Qualcomm QCS6490,shufflenet_v2_x2_0
 Image Classification,Single-Stream,73.55,1.774794318,Qualcomm QCS6490,shufflenet_v2_x1_5
 Image Classification,Single-Stream,70.43,1.750223127,Qualcomm QCS6490,shufflenet_v2_x1_0
-Image Classification,Single-Stream,77.42,11.89626326,Apple M4 ANE,shufflenet_v2_x2_0
-Image Classification,Single-Stream,74.42,7.733000988,Apple M4 ANE,shufflenet_v2_x1_5
-Image Classification,Single-Stream,70.89,4.954683368,Apple M4 ANE,shufflenet_v2_x1_0
-Image Classification,Single-Stream,77.43,9.429556033999999,Apple M4 CPU,shufflenet_v2_x2_0
-Image Classification,Single-Stream,74.44,5.491278264,Apple M4 CPU,shufflenet_v2_x1_5
-Image Classification,Single-Stream,70.92,3.258141607,Apple M4 CPU,shufflenet_v2_x1_0
-Image Classification,Single-Stream,77.43,1.349113839,RTX PRO 6000 Max-Q,shufflenet_v2_x2_0
-Image Classification,Single-Stream,74.44,1.299413167,RTX PRO 6000 Max-Q,shufflenet_v2_x1_5
-Image Classification,Single-Stream,70.92,1.251122524,RTX PRO 6000 Max-Q,shufflenet_v2_x1_0
+Image Classification,Single-Stream,77.43,9.429556034,Apple M4 ANE (CPU),shufflenet_v2_x2_0
+Image Classification,Single-Stream,74.44,5.491278264,Apple M4 ANE (CPU),shufflenet_v2_x1_5
+Image Classification,Single-Stream,70.92,3.258141607,Apple M4 ANE (CPU),shufflenet_v2_x1_0
+Image Classification,Single-Stream,77.43,34.6035115,DeepX M1 (CPU),shufflenet_v2_x2_0
+Image Classification,Single-Stream,74.44,20.17492931,DeepX M1 (CPU),shufflenet_v2_x1_5
+Image Classification,Single-Stream,70.92,14.15341694,DeepX M1 (CPU),shufflenet_v2_x1_0
+Image Classification,Single-Stream,74.94,0.326556127,Apple M4 ANE (INT8),shufflenet_v2_x2_0
+Image Classification,Single-Stream,73.63,0.24970872,Apple M4 ANE (INT8),shufflenet_v2_x1_5
+Image Classification,Single-Stream,70.25,0.207319893,Apple M4 ANE (INT8),shufflenet_v2_x1_0
+Image Classification,Single-Stream,77.43,73.98669109,Qualcomm QCS6490 (CPU),shufflenet_v2_x2_0
+Image Classification,Single-Stream,74.44,46.1763751,Qualcomm QCS6490 (CPU),shufflenet_v2_x1_5
+Image Classification,Single-Stream,70.92,29.77859831,Qualcomm QCS6490 (CPU),shufflenet_v2_x1_0
+Image Classification,Single-Stream,70.92,8.228092065,Hailo-8 (CPU),shufflenet_v2_x1_0
+Image Classification,Single-Stream,74.44,13.56461567,Hailo-8 (CPU),shufflenet_v2_x1_5
+Image Classification,Single-Stream,77.43,24.79232296,Hailo-8 (CPU),shufflenet_v2_x2_0
+Image Classification,Single-Stream,70.92,2.823562087,Mobilint-ARIES (CPU),shufflenet_v2_x1_0
+Image Classification,Single-Stream,74.44,4.221309089,Mobilint-ARIES (CPU),shufflenet_v2_x1_5
+Image Classification,Single-Stream,77.43,6.514731059,Mobilint-ARIES (CPU),shufflenet_v2_x2_0
+Image Classification,Single-Stream,77.43,31.60812426,NVIDIA Jetson Orin Nano (CPU),shufflenet_v2_x2_0
+Image Classification,Single-Stream,74.44,20.34163195,NVIDIA Jetson Orin Nano (CPU),shufflenet_v2_x1_5
+Image Classification,Single-Stream,70.92,12.60993853,NVIDIA Jetson Orin Nano (CPU),shufflenet_v2_x1_0
+Image Classification,Single-Stream,32.03,2.494129043,NVIDIA Jetson Orin Nano,shufflenet_v2_x2_0
+Image Classification,Single-Stream,72.55,2.218702579,NVIDIA Jetson Orin Nano,shufflenet_v2_x1_5
+Image Classification,Single-Stream,70.08,2.082298608,NVIDIA Jetson Orin Nano,shufflenet_v2_x1_0

@@ -24,7 +24,7 @@ def load_script(name: str):
 
 @pytest.fixture
 def release_copy(tmp_path):
-    for name in ("data", "expected", "artifacts"):
+    for name in ("data", "expected", "artifacts", "config"):
         shutil.copytree(ROOT / name, tmp_path / name)
     return tmp_path
 
@@ -40,14 +40,13 @@ def corrupt_measurement(repo_root: Path) -> None:
 def test_failed_verification_replaces_previous_pass(release_copy, monkeypatch, corruption):
     verifier = load_script("verify_artifacts")
     monkeypatch.setattr(verifier, "REPO_ROOT", release_copy)
-    audit_dir = release_copy / "artifacts/audits"
+    audit_dir = release_copy / "artifacts/revision/audits"
     (audit_dir / "verification_results.json").write_text('{"status": "PASS"}')
     (audit_dir / "verification_report.md").write_text("Overall status: **PASS**")
     if corruption == "measurement":
         corrupt_measurement(release_copy)
     else:
-        expected = json.loads((release_copy / "expected/manuscript_values.json").read_text())
-        (release_copy / expected["figures"][0]["artifact"]).unlink()
+        (release_copy / "artifacts/revision/figures/classification_fixed_n_224.pdf").unlink()
 
     assert verifier.main() == 1
 
@@ -69,7 +68,7 @@ def test_failed_reproduction_invalidates_previous_run_claims(release_copy, monke
         reproduction.main()
 
     for name in ("input_validation.json", "run_manifest.json", "verification_results.json", "verification_report.md"):
-        assert not (release_copy / "artifacts/audits" / name).exists()
+        assert not (release_copy / "artifacts/revision/audits" / name).exists()
 
 
 def test_clean_preserves_reference_snapshots_and_refuses_external_symlinks(tmp_path, monkeypatch):
@@ -80,7 +79,11 @@ def test_clean_preserves_reference_snapshots_and_refuses_external_symlinks(tmp_p
     reference = repo_root / "expected/typography_review/review.md"
     reference.parent.mkdir(parents=True)
     reference.write_text("review snapshot")
+    historical = repo_root / "artifacts/derived/preserved.csv"
+    historical.parent.mkdir(parents=True)
+    historical.write_text("measurement,value\noriginal,1\n")
     reproduction.clean_artifacts()
+    assert historical.read_text() == "measurement,value\noriginal,1\n"
     assert reference.read_text() == "review snapshot"
 
     shutil.rmtree(repo_root / "artifacts")
@@ -94,14 +97,22 @@ def test_clean_preserves_reference_snapshots_and_refuses_external_symlinks(tmp_p
     assert sentinel.read_text() == "preserve"
 
 
-def test_unknown_figure_validation_mode_cannot_pass(tmp_path, monkeypatch):
+def test_provisional_profile_cannot_claim_a_winner(tmp_path, monkeypatch):
     verifier = load_script("verify_artifacts")
     monkeypatch.setattr(verifier, "REPO_ROOT", tmp_path)
-    (tmp_path / "figure.png").write_bytes(b"placeholder")
-    expected = {"figures": [{
-        "artifact": "figure.png",
-        "label": "fig:invalid",
-        "validation": {"mode": "misspelled_contract"},
-    }]}
-    with pytest.raises(verifier.VerificationError, match="unsupported validation mode"):
-        verifier.validate_figures(expected)
+    shutil.copytree(ROOT / "config", tmp_path / "config")
+    folder = tmp_path / "artifacts/revision/uds"
+    folder.mkdir(parents=True)
+    source = ROOT / "artifacts/revision/uds/profile_summary.csv"
+    with source.open(newline="", encoding="utf-8-sig") as handle:
+        reader = csv.DictReader(handle)
+        columns = reader.fieldnames
+        rows = list(reader)
+    rows[0]["Winner"] = "invented-winner"
+    rows[0]["Status"] = "pending_final_int8_cohort"
+    with (folder / "profile_summary.csv").open("w", newline="", encoding="utf-8") as handle:
+        writer = csv.DictWriter(handle, fieldnames=columns)
+        writer.writeheader()
+        writer.writerows(rows)
+    with pytest.raises(verifier.VerificationError, match="provisional profile"):
+        verifier.validate_profiles()

@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Render the classification fixed-N Figure with the shared publication style.
 
-Run ``analyze_s6_concurrency.py`` first.  This script treats its audited
-``classification_s6_workload.csv`` as a read-only plotting source and replaces
-only the manuscript Figure assets in ``outputs``.  It does not recompute S6.
+Run the concurrency analysis first.  This script treats its audited
+``classification_s5_workload.csv`` as a read-only plotting source and replaces
+only the manuscript Figure assets in ``outputs``.  It does not recompute S5.
 """
 
 from __future__ import annotations
@@ -33,20 +33,20 @@ from microbmt_analysis.config import (  # noqa: E402
     ACCELERATOR_COLORS,
     ACCELERATOR_DISPLAY_NAMES,
     ACCELERATOR_MARKERS,
-    ALL_ACCELERATORS,
+    NPU_ACCELERATORS,
 )
 
 
-OUTPUT_DIR = PROJECT_ROOT / "artifacts" / "derived" / "concurrency"
-FIGURE_DIR = PROJECT_ROOT / "artifacts" / "figures"
-AUDIT_DIR = PROJECT_ROOT / "artifacts" / "audits"
-SOURCE_PATH = OUTPUT_DIR / "classification_s6_workload.csv"
+OUTPUT_DIR = PROJECT_ROOT / "artifacts" / "revision" / "concurrency"
+FIGURE_DIR = PROJECT_ROOT / "artifacts" / "revision" / "figures"
+AUDIT_DIR = PROJECT_ROOT / "artifacts" / "revision" / "audits"
+SOURCE_PATH = OUTPUT_DIR / "classification_s5_workload.csv"
 PDF_PATH = FIGURE_DIR / "classification_fixed_n_224.pdf"
 PNG_PATH = FIGURE_DIR / "classification_fixed_n_224.png"
 PLOT_DATA_PATH = OUTPUT_DIR / "classification_fixed_n_224_plot_data.csv"
 REPORT_PATH = AUDIT_DIR / "classification_fixed_n_224_visual_audit.md"
 
-DEVICE_ORDER = list(ALL_ACCELERATORS)
+DEVICE_ORDER = list(NPU_ACCELERATORS)
 DEVICE_LABELS = dict(ACCELERATOR_DISPLAY_NAMES)
 DEVICE_COLORS = dict(ACCELERATOR_COLORS)
 DEVICE_MARKERS = dict(ACCELERATOR_MARKERS)
@@ -100,7 +100,7 @@ def load_and_audit() -> pd.DataFrame:
         "growth_g",
     }
     require(required.issubset(frame.columns), f"Plot source lacks columns: {sorted(required - set(frame.columns))}")
-    require(len(frame) == 84, f"Expected 84 fixed-N cells, found {len(frame)}")
+    require(len(frame) == len(DEVICE_ORDER) * len(MODEL_ORDER) * len(FIXED_N), "Incomplete fixed-N matrix")
     require(frame["task"].eq("Classification").all(), "Plot source mixes another task")
     require(frame["resolution"].eq(224).all(), "Plot source contains a non-224 result")
     require(frame["status"].eq("scored").all(), "A classification Figure cell is not scored")
@@ -189,7 +189,7 @@ def build_plot_data(frame: pd.DataFrame) -> pd.DataFrame:
                 }
             )
     result = pd.DataFrame(rows)
-    require(len(result) == 7 * 3 * 6, "Plot-data expansion should contain 126 rows")
+    require(len(result) == len(DEVICE_ORDER) * len(MODEL_ORDER) * (2 + len(FIXED_N)), "Incomplete endpoint matrix")
     return result
 
 
@@ -229,9 +229,10 @@ def device_legend() -> list[Line2D]:
         )
         for device in DEVICE_ORDER
     ]
-    return [handles[index] for index in [0, 3, 6, 1, 4, 2, 5]]
+    return handles
 
 
+@plt.rc_context()
 def plot_figure(plot_data: pd.DataFrame) -> None:
     set_publication_style()
     figure, axes = plt.subplots(
@@ -321,7 +322,7 @@ def plot_figure(plot_data: pd.DataFrame) -> None:
         handles=device_legend(),
         loc="upper center",
         bbox_to_anchor=(0.5, 0.995),
-        ncol=3,
+        ncol=2,
         frameon=False,
         columnspacing=0.8,
         handlelength=1.2,
@@ -360,31 +361,13 @@ def render_audit() -> tuple[int, int]:
 def write_report(source: pd.DataFrame, plot_data: pd.DataFrame) -> None:
     width, height = render_audit()
     labels = [DEVICE_LABELS[device] for device in DEVICE_ORDER]
-    forbidden = ["M4 Core", "M4 CoreML EP"]
-    require(not any(term in labels for term in forbidden), "Historical device abbreviation remains")
     lines = [
-        "# Classification fixed-N publication Figure audit",
+        "# Classification fixed-N figure audit",
         "",
-        "## Source audit",
-        "",
-        f"- `{SOURCE_PATH.name}`: 84 scored cells; SHA-256 `{sha256(SOURCE_PATH)}`.",
-        "- Matrix: 7 deployment stacks × 3 models × 4 measured fixed-N levels at 224×224; no missing or duplicate cell.",
-        "- For every device/model, Q(1) and Offline throughput are invariant across the four source rows.",
-        "- `G(N)=Q(N)/Q(1)` was independently recomputed and matches the stored value.",
-        "- The expanded plotting table contains 126 endpoints: N=1, N=2/3/4/8, and one disconnected Offline point for every device/model.",
-        "",
-        "## Style and rendering audit",
-        "",
-        "- Exact publication names, colors, and markers match `config.py` and the S3 resolution Figure.",
-        "- Panels (a)–(c) show G(N); panels (d)–(f) show raw aggregate throughput on a shared log scale.",
-        "- Offline is separated by a vertical dashed line and is not connected to N=8.",
-        f"- The fixed PDF canvas is {SINGLE_COLUMN_WIDTH_IN * 25.4:.3f} mm wide, matching the CAS manuscript column; no tight bounding-box resize is applied.",
-        "- At column width, tick labels, the three-column device legend, and footer are 6 pt; axis labels are 7 pt, model titles 7.5 pt, and panel labels 6.5 pt.",
-        "- Tighter margins and spacing make each graph panel about 9% wider and 16% taller than the initial single-column typography revision, with the same PDF canvas.",
-        "- A shared x-axis label and wrapped y-axis labels reserve space for six panels; the footer preserves the ideal-growth and disconnected-Offline explanations.",
-        "- Curve and marker sizes are reduced with the canvas so their printed weight stays close to the previous figure after column-width scaling.",
-        "- The PDF contains no raster image XObject, embeds a TrueType font, and contains no Type-3 font.",
-        f"- The PNG is {width}×{height} pixels and was exported at {REVIEW_DPI} dpi.",
+        f"Source: {len(source)} fixed-N measurements across {len(DEVICE_ORDER)} stacks and {len(MODEL_ORDER)} models.",
+        f"Plot: {len(plot_data)} endpoints including matched Single-Stream and independently measured Offline.",
+        f"Labels: {', '.join(labels)}.",
+        f"Review PNG: {width} by {height} pixels. PDF is vector with embedded TrueType fonts.",
         "",
         "## Output provenance",
         "",

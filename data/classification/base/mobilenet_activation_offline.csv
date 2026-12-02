@@ -3,19 +3,19 @@ Image Classification,Offline,63.4,8003.692254,Mobilint-ARIES,mobilenetv2_elu_w1_
 Image Classification,Offline,61.65,8069.054345,Mobilint-ARIES,mobilenetv2_gelu_w1_0
 Image Classification,Offline,63.2,8047.17458,Mobilint-ARIES,mobilenetv2_hardswish_w1_0
 Image Classification,Offline,67.76,8141.329711,Mobilint-ARIES,mobilenetv2_leakyrelu_w1_0
-Image Classification,Offline,68.0,7986.073014,Mobilint-ARIES,mobilenetv2_mish_w1_0
+Image Classification,Offline,68,7986.073014,Mobilint-ARIES,mobilenetv2_mish_w1_0
 Image Classification,Offline,67.16,8311.735145,Mobilint-ARIES,mobilenetv2_prelu_w1_0
 Image Classification,Offline,67.16,8221.459473,Mobilint-ARIES,mobilenetv2_relu_w1_0
-Image Classification,Offline,66.94,8109.030151000001,Mobilint-ARIES,mobilenetv2_relu6_w1_0
+Image Classification,Offline,66.94,8109.030151,Mobilint-ARIES,mobilenetv2_relu6_w1_0
 Image Classification,Offline,36.52,8230.697404,Mobilint-ARIES,mobilenetv2_selu_w1_0
-Image Classification,Offline,66.3,8095.836509999999,Mobilint-ARIES,mobilenetv2_silu_w1_0
+Image Classification,Offline,66.3,8095.83651,Mobilint-ARIES,mobilenetv2_silu_w1_0
 Image Classification,Offline,67.74,2849.603634,DeepX M1,mobilenetv2_gelu_w1_0
 Image Classification,Offline,58.84,2887.600411,DeepX M1,mobilenetv2_hardswish_w1_0
 Image Classification,Offline,64.6,2844.417465,DeepX M1,mobilenetv2_leakyrelu_w1_0
-Image Classification,Offline,66.95,2883.2517350000007,DeepX M1,mobilenetv2_mish_w1_0
+Image Classification,Offline,66.95,2883.251735,DeepX M1,mobilenetv2_mish_w1_0
 Image Classification,Offline,0.39,228.16788,DeepX M1,mobilenetv2_prelu_w1_0
 Image Classification,Offline,67.41,2798.68304,DeepX M1,mobilenetv2_relu6_w1_0
-Image Classification,Offline,67.22,2855.545835000001,DeepX M1,mobilenetv2_relu_w1_0
+Image Classification,Offline,67.22,2855.545835,DeepX M1,mobilenetv2_relu_w1_0
 Image Classification,Offline,62.61,12.60119964,DeepX M1,mobilenetv2_selu_w1_0
 Image Classification,Offline,67.28,2900.152868,DeepX M1,mobilenetv2_silu_w1_0
 Image Classification,Offline,65.26,2166.968568,Hailo-8,mobilenetv2_elu_w1_0
@@ -25,45 +25,45 @@ Image Classification,Offline,67.78,2138.538521,Hailo-8,mobilenetv2_leakyrelu_w1_
 Image Classification,Offline,65.97,2170.096497,Hailo-8,mobilenetv2_mish_w1_0
 Image Classification,Offline,68.38,726.4304168,Hailo-8,mobilenetv2_prelu_w1_0
 Image Classification,Offline,67.44,2257.498391,Hailo-8,mobilenetv2_relu6_w1_0
-Image Classification,Offline,67.7,2270.825610000001,Hailo-8,mobilenetv2_relu_w1_0
+Image Classification,Offline,67.7,2270.82561,Hailo-8,mobilenetv2_relu_w1_0
 Image Classification,Offline,65.78,2132.17012,Hailo-8,mobilenetv2_silu_w1_0
-Image Classification,Offline,69.57,1455.804388,Apple M4 ANE,mobilenetv2_silu_w1_0
-Image Classification,Offline,62.68,85.31482879,Apple M4 ANE,mobilenetv2_selu_w1_0
-Image Classification,Offline,67.71,2231.107909,Apple M4 ANE,mobilenetv2_relu6_w1_0
-Image Classification,Offline,67.83,2485.563346,Apple M4 ANE,mobilenetv2_relu_w1_0
-Image Classification,Offline,68.67,2466.828259,Apple M4 ANE,mobilenetv2_prelu_w1_0
-Image Classification,Offline,69.8,100.2824927,Apple M4 ANE,mobilenetv2_mish_w1_0
-Image Classification,Offline,68.38,2469.063702,Apple M4 ANE,mobilenetv2_leakyrelu_w1_0
-Image Classification,Offline,69.09,1225.695387,Apple M4 ANE,mobilenetv2_hardswish_w1_0
-Image Classification,Offline,70.46,68.31757094,Apple M4 ANE,mobilenetv2_gelu_w1_0
-Image Classification,Offline,65.84,80.98189021,Apple M4 ANE,mobilenetv2_elu_w1_0
-Image Classification,Offline,69.57,373.8770602,Apple M4 CPU,mobilenetv2_silu_w1_0
-Image Classification,Offline,62.73,360.9973858,Apple M4 CPU,mobilenetv2_selu_w1_0
-Image Classification,Offline,67.65,469.3726612,Apple M4 CPU,mobilenetv2_relu6_w1_0
-Image Classification,Offline,67.81,471.968372,Apple M4 CPU,mobilenetv2_relu_w1_0
-Image Classification,Offline,68.62,430.37483770000006,Apple M4 CPU,mobilenetv2_prelu_w1_0
-Image Classification,Offline,69.86,107.3952555,Apple M4 CPU,mobilenetv2_mish_w1_0
-Image Classification,Offline,68.34,469.2128576,Apple M4 CPU,mobilenetv2_leakyrelu_w1_0
-Image Classification,Offline,69.05,357.1834397,Apple M4 CPU,mobilenetv2_hardswish_w1_0
-Image Classification,Offline,70.42,309.8449066,Apple M4 CPU,mobilenetv2_gelu_w1_0
-Image Classification,Offline,65.86,366.0109852,Apple M4 CPU,mobilenetv2_elu_w1_0
-Image Classification,Offline,69.57,3741.406001,RTX PRO 6000 Max-Q,mobilenetv2_silu_w1_0
-Image Classification,Offline,62.73,3761.113787,RTX PRO 6000 Max-Q,mobilenetv2_selu_w1_0
-Image Classification,Offline,67.65,3686.864271,RTX PRO 6000 Max-Q,mobilenetv2_relu6_w1_0
-Image Classification,Offline,67.81,3848.748603,RTX PRO 6000 Max-Q,mobilenetv2_relu_w1_0
-Image Classification,Offline,68.62,3743.176637,RTX PRO 6000 Max-Q,mobilenetv2_prelu_w1_0
-Image Classification,Offline,69.86,3162.364553000001,RTX PRO 6000 Max-Q,mobilenetv2_mish_w1_0
-Image Classification,Offline,68.34,3723.040783,RTX PRO 6000 Max-Q,mobilenetv2_leakyrelu_w1_0
-Image Classification,Offline,69.05,2973.648594,RTX PRO 6000 Max-Q,mobilenetv2_hardswish_w1_0
-Image Classification,Offline,70.42,3682.271524,RTX PRO 6000 Max-Q,mobilenetv2_gelu_w1_0
-Image Classification,Offline,65.86,3741.208389,RTX PRO 6000 Max-Q,mobilenetv2_elu_w1_0
 Image Classification,Offline,55.19,19.36307486,Qualcomm QCS6490,mobilenetv2_gelu_w1_0
 Image Classification,Offline,36.86,43.86555437,Qualcomm QCS6490,mobilenetv2_hardswish_w1_0
 Image Classification,Offline,61.16,9.862829742,Qualcomm QCS6490,mobilenetv2_mish_w1_0
-Image Classification,Offline,47.99,612.0941753999998,Qualcomm QCS6490,mobilenetv2_silu_w1_0
-Image Classification,Offline,64.87,615.4906338999998,Qualcomm QCS6490,mobilenetv2_leakyrelu_w1_0
+Image Classification,Offline,47.99,612.0941754,Qualcomm QCS6490,mobilenetv2_silu_w1_0
+Image Classification,Offline,64.87,615.4906339,Qualcomm QCS6490,mobilenetv2_leakyrelu_w1_0
 Image Classification,Offline,65.69,44.66147512,Qualcomm QCS6490,mobilenetv2_prelu_w1_0
 Image Classification,Offline,60.05,295.9858103,Qualcomm QCS6490,mobilenetv2_elu_w1_0
 Image Classification,Offline,53.02,43.13322073,Qualcomm QCS6490,mobilenetv2_selu_w1_0
-Image Classification,Offline,66.97,803.6876192000002,Qualcomm QCS6490,mobilenetv2_relu6_w1_0
-Image Classification,Offline,67.15,794.8050103999999,Qualcomm QCS6490,mobilenetv2_relu_w1_0
+Image Classification,Offline,66.97,803.6876192,Qualcomm QCS6490,mobilenetv2_relu6_w1_0
+Image Classification,Offline,67.15,794.8050104,Qualcomm QCS6490,mobilenetv2_relu_w1_0
+Image Classification,Offline,53.85,3683.552229,Apple M4 ANE (INT8),mobilenetv2_silu_w1_0
+Image Classification,Offline,51.4,3699.114429,Apple M4 ANE (INT8),mobilenetv2_selu_w1_0
+Image Classification,Offline,66.39,3660.977269,Apple M4 ANE (INT8),mobilenetv2_relu6_w1_0
+Image Classification,Offline,67.1,3433.788007,Apple M4 ANE (INT8),mobilenetv2_relu_w1_0
+Image Classification,Offline,67.97,3450.468042,Apple M4 ANE (INT8),mobilenetv2_prelu_w1_0
+Image Classification,Offline,59.43,1435.484666,Apple M4 ANE (INT8),mobilenetv2_mish_w1_0
+Image Classification,Offline,65.93,3383.857047,Apple M4 ANE (INT8),mobilenetv2_leakyrelu_w1_0
+Image Classification,Offline,40.96,3690.228647,Apple M4 ANE (INT8),mobilenetv2_hardswish_w1_0
+Image Classification,Offline,57.26,3709.047275,Apple M4 ANE (INT8),mobilenetv2_gelu_w1_0
+Image Classification,Offline,59.48,3647.871836,Apple M4 ANE (INT8),mobilenetv2_elu_w1_0
+Image Classification,Offline,42.57,1268.805291,NVIDIA Jetson Orin Nano,mobilenetv2_silu_w1_0
+Image Classification,Offline,59.53,369.9088384,NVIDIA Jetson Orin Nano,mobilenetv2_selu_w1_0
+Image Classification,Offline,66.44,1294.521788,NVIDIA Jetson Orin Nano,mobilenetv2_relu6_w1_0
+Image Classification,Offline,66,1331.641584,NVIDIA Jetson Orin Nano,mobilenetv2_relu_w1_0
+Image Classification,Offline,66.99,379.4767895,NVIDIA Jetson Orin Nano,mobilenetv2_prelu_w1_0
+Image Classification,Offline,42.33,367.480643,NVIDIA Jetson Orin Nano,mobilenetv2_mish_w1_0
+Image Classification,Offline,64.97,378.6605316,NVIDIA Jetson Orin Nano,mobilenetv2_leakyrelu_w1_0
+Image Classification,Offline,12.36,328.305484,NVIDIA Jetson Orin Nano,mobilenetv2_hardswish_w1_0
+Image Classification,Offline,40.65,318.5964761,NVIDIA Jetson Orin Nano,mobilenetv2_gelu_w1_0
+Image Classification,Offline,60.23,376.4892139,NVIDIA Jetson Orin Nano,mobilenetv2_elu_w1_0
+Image Classification,Offline,69.57,373.8770602,Apple M4 ANE (CPU),mobilenetv2_silu_w1_0
+Image Classification,Offline,62.73,360.9973858,Apple M4 ANE (CPU),mobilenetv2_selu_w1_0
+Image Classification,Offline,67.65,469.3726612,Apple M4 ANE (CPU),mobilenetv2_relu6_w1_0
+Image Classification,Offline,67.81,471.968372,Apple M4 ANE (CPU),mobilenetv2_relu_w1_0
+Image Classification,Offline,68.62,430.3748377,Apple M4 ANE (CPU),mobilenetv2_prelu_w1_0
+Image Classification,Offline,69.86,107.3952555,Apple M4 ANE (CPU),mobilenetv2_mish_w1_0
+Image Classification,Offline,68.34,469.2128576,Apple M4 ANE (CPU),mobilenetv2_leakyrelu_w1_0
+Image Classification,Offline,69.05,357.1834397,Apple M4 ANE (CPU),mobilenetv2_hardswish_w1_0
+Image Classification,Offline,70.42,309.8449066,Apple M4 ANE (CPU),mobilenetv2_gelu_w1_0
+Image Classification,Offline,65.86,366.0109852,Apple M4 ANE (CPU),mobilenetv2_elu_w1_0

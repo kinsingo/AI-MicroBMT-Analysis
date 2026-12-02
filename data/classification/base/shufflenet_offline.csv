@@ -8,15 +8,15 @@ Image Classification,Offline,76.59,3825.578675,Mobilint-ARIES,shufflenet_v2_x2_0
 Image Classification,Offline,70.59,3256.504286,DeepX M1,shufflenet_v2_x1_0
 Image Classification,Offline,73.02,2099.347104,DeepX M1,shufflenet_v2_x1_5
 Image Classification,Offline,76.51,1602.88958,DeepX M1,shufflenet_v2_x2_0
-Image Classification,Offline,77.42,347.3240081,Apple M4 ANE,shufflenet_v2_x2_0
-Image Classification,Offline,74.42,602.309746,Apple M4 ANE,shufflenet_v2_x1_5
-Image Classification,Offline,70.89,1049.930327,Apple M4 ANE,shufflenet_v2_x1_0
-Image Classification,Offline,77.43,344.4517703,Apple M4 CPU,shufflenet_v2_x2_0
-Image Classification,Offline,74.44,627.2319292000002,Apple M4 CPU,shufflenet_v2_x1_5
-Image Classification,Offline,70.92,1068.784916,Apple M4 CPU,shufflenet_v2_x1_0
-Image Classification,Offline,77.43,3946.951999,RTX PRO 6000 Max-Q,shufflenet_v2_x2_0
-Image Classification,Offline,74.44,4635.872012,RTX PRO 6000 Max-Q,shufflenet_v2_x1_5
-Image Classification,Offline,70.92,5102.246671,RTX PRO 6000 Max-Q,shufflenet_v2_x1_0
 Image Classification,Offline,70.43,565.6750298,Qualcomm QCS6490,shufflenet_v2_x1_0
 Image Classification,Offline,73.55,539.2833515,Qualcomm QCS6490,shufflenet_v2_x1_5
 Image Classification,Offline,70.13,334.72648,Qualcomm QCS6490,shufflenet_v2_x2_0
+Image Classification,Offline,74.94,3471.751716,Apple M4 ANE (INT8),shufflenet_v2_x2_0
+Image Classification,Offline,73.63,3406.752187,Apple M4 ANE (INT8),shufflenet_v2_x1_5
+Image Classification,Offline,70.25,2797.837524,Apple M4 ANE (INT8),shufflenet_v2_x1_0
+Image Classification,Offline,32.03,845.3246713,NVIDIA Jetson Orin Nano,shufflenet_v2_x2_0
+Image Classification,Offline,72.55,1018.538935,NVIDIA Jetson Orin Nano,shufflenet_v2_x1_5
+Image Classification,Offline,70.08,1162.830085,NVIDIA Jetson Orin Nano,shufflenet_v2_x1_0
+Image Classification,Offline,77.43,344.4517703,Apple M4 ANE (CPU),shufflenet_v2_x2_0
+Image Classification,Offline,74.44,627.2319292,Apple M4 ANE (CPU),shufflenet_v2_x1_5
+Image Classification,Offline,70.92,1068.784916,Apple M4 ANE (CPU),shufflenet_v2_x1_0

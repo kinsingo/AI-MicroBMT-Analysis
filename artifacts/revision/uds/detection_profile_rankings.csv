@@ -1,0 +1,37 @@
+Population,BoundsPolicy,Profile,Device,UDS,Rank,Status
+common,common,Accuracy-first,Mobilint-ARIES,0.7672220625867003,1,scored
+common,common,Accuracy-first,DeepX M1,0.6962257495735796,2,scored
+common,common,Accuracy-first,Hailo-8,0.5018006396941661,3,scored
+common,common,Latency-first,Mobilint-ARIES,0.7823082089940908,1,scored
+common,common,Latency-first,DeepX M1,0.6409591471634517,2,scored
+common,common,Latency-first,Hailo-8,0.4996953706245634,3,scored
+common,common,Throughput-first,Mobilint-ARIES,0.7727711693885185,1,scored
+common,common,Throughput-first,DeepX M1,0.6293496877836688,2,scored
+common,common,Throughput-first,Hailo-8,0.48016043468300207,3,scored
+common,common,Concurrency-first,Mobilint-ARIES,0.7791447723420822,1,scored
+common,common,Concurrency-first,DeepX M1,0.6364764551916576,2,scored
+common,common,Concurrency-first,Hailo-8,0.5000708095629796,3,scored
+conditional,common,Accuracy-first,Mobilint-ARIES,0.7358558226453407,1,scored
+conditional,common,Accuracy-first,DeepX M1,0.6649464306869423,2,scored
+conditional,common,Accuracy-first,Hailo-8,0.5071986084118075,3,scored
+conditional,common,Latency-first,Mobilint-ARIES,0.7492517399421129,1,scored
+conditional,common,Latency-first,DeepX M1,0.6064615246837723,2,scored
+conditional,common,Latency-first,Hailo-8,0.5011537343212699,3,scored
+conditional,common,Throughput-first,Mobilint-ARIES,0.7438976454889521,1,scored
+conditional,common,Throughput-first,DeepX M1,0.5927699868945916,2,scored
+conditional,common,Throughput-first,Hailo-8,0.48062145654881366,3,scored
+conditional,common,Concurrency-first,Mobilint-ARIES,0.7576782417607825,1,scored
+conditional,common,Concurrency-first,DeepX M1,0.603664757385887,2,scored
+conditional,common,Concurrency-first,Hailo-8,0.5017260240197631,3,scored
+conditional,conditional,Accuracy-first,Mobilint-ARIES,0.7374228324976992,1,scored
+conditional,conditional,Accuracy-first,DeepX M1,0.6659339611621492,2,scored
+conditional,conditional,Accuracy-first,Hailo-8,0.5079026264918838,3,scored
+conditional,conditional,Latency-first,Mobilint-ARIES,0.7508187497944715,1,scored
+conditional,conditional,Latency-first,DeepX M1,0.6074490551589793,2,scored
+conditional,conditional,Latency-first,Hailo-8,0.5018577524013461,3,scored
+conditional,conditional,Throughput-first,Mobilint-ARIES,0.7454646553413107,1,scored
+conditional,conditional,Throughput-first,DeepX M1,0.5937575173697985,2,scored
+conditional,conditional,Throughput-first,Hailo-8,0.48132547462888986,3,scored
+conditional,conditional,Concurrency-first,Mobilint-ARIES,0.759245251613141,1,scored
+conditional,conditional,Concurrency-first,DeepX M1,0.6046522878610939,2,scored
+conditional,conditional,Concurrency-first,Hailo-8,0.5024300420998393,3,scored

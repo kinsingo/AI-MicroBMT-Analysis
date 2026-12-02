@@ -1,0 +1,133 @@
+task,accelerator_type,benchmark_model,model_label,from_n,to_n,throughput_from,throughput_to,relative_change,drop_gt_1pct
+Classification,Mobilint-ARIES,mobilenetv2_w1_0,MobileNetV2,1,2,1166.22852375,1651.211753,0.41585608599,false
+Classification,Mobilint-ARIES,mobilenetv2_w1_0,MobileNetV2,2,3,1651.211753,2147.988837,0.300856073182,false
+Classification,Mobilint-ARIES,mobilenetv2_w1_0,MobileNetV2,3,4,2147.988837,2671.864855,0.24389140622,false
+Classification,Mobilint-ARIES,mobilenetv2_w1_0,MobileNetV2,4,8,2671.864855,4588.956539,0.717510723049,false
+Classification,Mobilint-ARIES,resnet50_w1_0,ResNet-50,1,2,499.43072813,808.8569886,0.619557914726,false
+Classification,Mobilint-ARIES,resnet50_w1_0,ResNet-50,2,3,808.8569886,1027.591809,0.270424591099,false
+Classification,Mobilint-ARIES,resnet50_w1_0,ResNet-50,3,4,1027.591809,1170.24969,0.138827382381,false
+Classification,Mobilint-ARIES,resnet50_w1_0,ResNet-50,4,8,1170.24969,1546.270293,0.32131655852,false
+Classification,Mobilint-ARIES,resnet101_w1_0,ResNet-101,1,2,344.171275439,588.5778077,0.710130535876,false
+Classification,Mobilint-ARIES,resnet101_w1_0,ResNet-101,2,3,588.5778077,757.7992797,0.287509093592,false
+Classification,Mobilint-ARIES,resnet101_w1_0,ResNet-101,3,4,757.7992797,837.2338,0.10482263896,false
+Classification,Mobilint-ARIES,resnet101_w1_0,ResNet-101,4,8,837.2338,1012.132699,0.208900905577,false
+Classification,DeepX M1,mobilenetv2_w1_0,MobileNetV2,1,2,612.683774475,1050.374781,0.714383218161,false
+Classification,DeepX M1,mobilenetv2_w1_0,MobileNetV2,2,3,1050.374781,1555.901122,0.481281872094,false
+Classification,DeepX M1,mobilenetv2_w1_0,MobileNetV2,3,4,1555.901122,1720.136977,0.105556743085,false
+Classification,DeepX M1,mobilenetv2_w1_0,MobileNetV2,4,8,1720.136977,2387.366272,0.38789311777,false
+Classification,DeepX M1,resnet50_w1_0,ResNet-50,1,2,321.073548194,467.9005761,0.457300293754,false
+Classification,DeepX M1,resnet50_w1_0,ResNet-50,2,3,467.9005761,633.6852801,0.354316092923,false
+Classification,DeepX M1,resnet50_w1_0,ResNet-50,3,4,633.6852801,638.6989867,0.00791198211075,false
+Classification,DeepX M1,resnet50_w1_0,ResNet-50,4,8,638.6989867,816.9985645,0.279160577225,false
+Classification,DeepX M1,resnet101_w1_0,ResNet-101,1,2,205.647810241,313.1096701,0.522552901165,false
+Classification,DeepX M1,resnet101_w1_0,ResNet-101,2,3,313.1096701,419.650695,0.340267436857,false
+Classification,DeepX M1,resnet101_w1_0,ResNet-101,3,4,419.650695,384.0597637,-0.0848108479839,true
+Classification,DeepX M1,resnet101_w1_0,ResNet-101,4,8,384.0597637,495.5963439,0.290414645693,false
+Classification,Hailo-8,mobilenetv2_w1_0,MobileNetV2,1,2,483.292729583,708.8608331,0.466731837061,false
+Classification,Hailo-8,mobilenetv2_w1_0,MobileNetV2,2,3,708.8608331,811.6255858,0.144971689648,false
+Classification,Hailo-8,mobilenetv2_w1_0,MobileNetV2,3,4,811.6255858,900.4313742,0.109417186882,false
+Classification,Hailo-8,mobilenetv2_w1_0,MobileNetV2,4,8,900.4313742,1365.999826,0.517050455082,false
+Classification,Hailo-8,resnet50_w1_0,ResNet-50,1,2,247.708732434,353.7578503,0.428120223393,false
+Classification,Hailo-8,resnet50_w1_0,ResNet-50,2,3,353.7578503,406.7132401,0.149693893026,false
+Classification,Hailo-8,resnet50_w1_0,ResNet-50,3,4,406.7132401,453.61372,0.115315842406,false
+Classification,Hailo-8,resnet50_w1_0,ResNet-50,4,8,453.61372,632.4199884,0.394181790621,false
+Classification,Hailo-8,resnet101_w1_0,ResNet-101,1,2,27.234844755,24.93746794,-0.0843543201966,true
+Classification,Hailo-8,resnet101_w1_0,ResNet-101,2,3,24.93746794,36.89730906,0.479593242938,false
+Classification,Hailo-8,resnet101_w1_0,ResNet-101,3,4,36.89730906,49.03229826,0.328885479975,false
+Classification,Hailo-8,resnet101_w1_0,ResNet-101,4,8,49.03229826,90.13866988,0.838352944462,false
+Classification,Qualcomm QCS6490,mobilenetv2_w1_0,MobileNetV2,1,2,446.69059355,268.9396957,-0.397928455214,true
+Classification,Qualcomm QCS6490,mobilenetv2_w1_0,MobileNetV2,2,3,268.9396957,474.1306099,0.762962543205,false
+Classification,Qualcomm QCS6490,mobilenetv2_w1_0,MobileNetV2,3,4,474.1306099,526.6564883,0.110783563228,false
+Classification,Qualcomm QCS6490,mobilenetv2_w1_0,MobileNetV2,4,8,526.6564883,543.8710878,0.032686580119,false
+Classification,Qualcomm QCS6490,resnet50_w1_0,ResNet-50,1,2,235.930965714,262.4466959,0.112387664356,false
+Classification,Qualcomm QCS6490,resnet50_w1_0,ResNet-50,2,3,262.4466959,256.7988344,-0.0215200327847,true
+Classification,Qualcomm QCS6490,resnet50_w1_0,ResNet-50,3,4,256.7988344,267.2096767,0.0405408471745,false
+Classification,Qualcomm QCS6490,resnet50_w1_0,ResNet-50,4,8,267.2096767,256.1500908,-0.0413891668767,true
+Classification,Qualcomm QCS6490,resnet101_w1_0,ResNet-101,1,2,157.841507411,175.0629502,0.109105919425,false
+Classification,Qualcomm QCS6490,resnet101_w1_0,ResNet-101,2,3,175.0629502,165.3661594,-0.0553903083943,true
+Classification,Qualcomm QCS6490,resnet101_w1_0,ResNet-101,3,4,165.3661594,168.2496011,0.0174367096053,false
+Classification,Qualcomm QCS6490,resnet101_w1_0,ResNet-101,4,8,168.2496011,173.0064691,0.0282726851588,false
+Classification,NVIDIA Jetson Orin Nano,mobilenetv2_w1_0,MobileNetV2,1,2,506.679136337,716.6010101,0.414309291044,false
+Classification,NVIDIA Jetson Orin Nano,mobilenetv2_w1_0,MobileNetV2,2,3,716.6010101,869.9129299,0.213943209177,false
+Classification,NVIDIA Jetson Orin Nano,mobilenetv2_w1_0,MobileNetV2,3,4,869.9129299,1001.178947,0.150895581142,false
+Classification,NVIDIA Jetson Orin Nano,mobilenetv2_w1_0,MobileNetV2,4,8,1001.178947,1062.992389,0.0617406530423,false
+Classification,NVIDIA Jetson Orin Nano,resnet50_w1_0,ResNet-50,1,2,358.766477259,479.5083191,0.336547167851,false
+Classification,NVIDIA Jetson Orin Nano,resnet50_w1_0,ResNet-50,2,3,479.5083191,517.1497516,0.0785000614184,false
+Classification,NVIDIA Jetson Orin Nano,resnet50_w1_0,ResNet-50,3,4,517.1497516,547.0878561,0.0578905905057,false
+Classification,NVIDIA Jetson Orin Nano,resnet50_w1_0,ResNet-50,4,8,547.0878561,590.5854729,0.0795075531562,false
+Classification,NVIDIA Jetson Orin Nano,resnet101_w1_0,ResNet-101,1,2,252.007144482,358.0118005,0.420641471239,false
+Classification,NVIDIA Jetson Orin Nano,resnet101_w1_0,ResNet-101,2,3,358.0118005,385.991782,0.0781537967769,false
+Classification,NVIDIA Jetson Orin Nano,resnet101_w1_0,ResNet-101,3,4,385.991782,420.876569,0.0903770199957,false
+Classification,NVIDIA Jetson Orin Nano,resnet101_w1_0,ResNet-101,4,8,420.876569,448.6568171,0.0660056894258,false
+Classification,Apple M4 ANE (INT8),mobilenetv2_w1_0,MobileNetV2,1,2,2617.45043895,2873.679487,0.0978926073397,false
+Classification,Apple M4 ANE (INT8),mobilenetv2_w1_0,MobileNetV2,2,3,2873.679487,3062.090332,0.0655643212308,false
+Classification,Apple M4 ANE (INT8),mobilenetv2_w1_0,MobileNetV2,3,4,3062.090332,3231.178535,0.0552198611625,false
+Classification,Apple M4 ANE (INT8),mobilenetv2_w1_0,MobileNetV2,4,8,3231.178535,3478.678013,0.0765972772223,false
+Classification,Apple M4 ANE (INT8),resnet50_w1_0,ResNet-50,1,2,1400.68267004,1476.80813,0.0543488268869,false
+Classification,Apple M4 ANE (INT8),resnet50_w1_0,ResNet-50,2,3,1476.80813,1540.35914,0.0430326788626,false
+Classification,Apple M4 ANE (INT8),resnet50_w1_0,ResNet-50,3,4,1540.35914,1584.766267,0.0288290735886,false
+Classification,Apple M4 ANE (INT8),resnet50_w1_0,ResNet-50,4,8,1584.766267,1641.855111,0.0360235103364,false
+Classification,Apple M4 ANE (INT8),resnet101_w1_0,ResNet-101,1,2,1002.85754027,1041.773164,0.03880473763,false
+Classification,Apple M4 ANE (INT8),resnet101_w1_0,ResNet-101,2,3,1041.773164,1077.104632,0.0339147419236,false
+Classification,Apple M4 ANE (INT8),resnet101_w1_0,ResNet-101,3,4,1077.104632,1096.308651,0.0178292975719,false
+Classification,Apple M4 ANE (INT8),resnet101_w1_0,ResNet-101,4,8,1096.308651,1122.452527,0.0238471857138,false
+Object Detection,Mobilint-ARIES,yolov5su,YOLOv5u-S,1,2,68.3280379468,97.20833782,0.42267128899,false
+Object Detection,Mobilint-ARIES,yolov5su,YOLOv5u-S,2,3,97.20833782,140.9326901,0.449800431327,false
+Object Detection,Mobilint-ARIES,yolov5su,YOLOv5u-S,3,4,140.9326901,189.7608882,0.346464670939,false
+Object Detection,Mobilint-ARIES,yolov5su,YOLOv5u-S,4,8,189.7608882,339.543676,0.78932381283,false
+Object Detection,Mobilint-ARIES,yolov8n,YOLOv8-N,1,2,87.984427974,108.3905696,0.231929013985,false
+Object Detection,Mobilint-ARIES,yolov8n,YOLOv8-N,2,3,108.3905696,166.5714594,0.536770772722,false
+Object Detection,Mobilint-ARIES,yolov8n,YOLOv8-N,3,4,166.5714594,224.6631003,0.348749066072,false
+Object Detection,Mobilint-ARIES,yolov8n,YOLOv8-N,4,8,224.6631003,425.2521924,0.892843959832,false
+Object Detection,Mobilint-ARIES,yolov8s,YOLOv8-S,1,2,59.9837719424,93.14687881,0.552867980685,false
+Object Detection,Mobilint-ARIES,yolov8s,YOLOv8-S,2,3,93.14687881,133.5145055,0.433376053022,false
+Object Detection,Mobilint-ARIES,yolov8s,YOLOv8-S,3,4,133.5145055,175.460626,0.314169013643,false
+Object Detection,Mobilint-ARIES,yolov8s,YOLOv8-S,4,8,175.460626,312.349897,0.780170880047,false
+Object Detection,Mobilint-ARIES,yolov8m,YOLOv8-M,1,2,33.3661926713,63.91954125,0.915697780676,false
+Object Detection,Mobilint-ARIES,yolov8m,YOLOv8-M,2,3,63.91954125,90.00839845,0.408151508753,false
+Object Detection,Mobilint-ARIES,yolov8m,YOLOv8-M,3,4,90.00839845,116.0896056,0.289764150892,false
+Object Detection,Mobilint-ARIES,yolov8m,YOLOv8-M,4,8,116.0896056,197.2096581,0.698771023303,false
+Object Detection,Mobilint-ARIES,yolo11s,YOLO11-S,1,2,57.8671647706,91.73670762,0.58529812172,false
+Object Detection,Mobilint-ARIES,yolo11s,YOLO11-S,2,3,91.73670762,130.403786,0.421500611731,false
+Object Detection,Mobilint-ARIES,yolo11s,YOLO11-S,3,4,130.403786,170.0612909,0.304113140549,false
+Object Detection,Mobilint-ARIES,yolo11s,YOLO11-S,4,8,170.0612909,296.1768366,0.741588782683,false
+Object Detection,DeepX M1,yolov5su,YOLOv5u-S,1,2,21.7750976417,29.20766057,0.341333161883,false
+Object Detection,DeepX M1,yolov5su,YOLOv5u-S,2,3,29.20766057,45.27487103,0.550102615083,false
+Object Detection,DeepX M1,yolov5su,YOLOv5u-S,3,4,45.27487103,54.54508478,0.204754062002,false
+Object Detection,DeepX M1,yolov5su,YOLOv5u-S,4,8,54.54508478,70.65302339,0.295314209795,false
+Object Detection,DeepX M1,yolov8n,YOLOv8-N,1,2,34.2687902853,29.32468411,-0.144274312986,true
+Object Detection,DeepX M1,yolov8n,YOLOv8-N,2,3,29.32468411,44.16512857,0.506073463719,false
+Object Detection,DeepX M1,yolov8n,YOLOv8-N,3,4,44.16512857,52.60521473,0.191102945543,false
+Object Detection,DeepX M1,yolov8n,YOLOv8-N,4,8,52.60521473,68.95086966,0.310723091121,false
+Object Detection,DeepX M1,yolov8s,YOLOv8-S,1,2,31.8056119165,27.33312831,-0.140619322724,true
+Object Detection,DeepX M1,yolov8s,YOLOv8-S,2,3,27.33312831,40.56893253,0.484240371972,false
+Object Detection,DeepX M1,yolov8s,YOLOv8-S,3,4,40.56893253,50.083333,0.234524299178,false
+Object Detection,DeepX M1,yolov8s,YOLOv8-S,4,8,50.083333,67.48882681,0.347530660749,false
+Object Detection,DeepX M1,yolov8m,YOLOv8-M,1,2,18.875352275,22.64323183,0.199619032275,false
+Object Detection,DeepX M1,yolov8m,YOLOv8-M,2,3,22.64323183,35.46354196,0.566187292797,false
+Object Detection,DeepX M1,yolov8m,YOLOv8-M,3,4,35.46354196,44.19706312,0.246267594192,false
+Object Detection,DeepX M1,yolov8m,YOLOv8-M,4,8,44.19706312,60.36177892,0.365741853845,false
+Object Detection,DeepX M1,yolo11s,YOLO11-S,1,2,20.9242500148,24.1579438,0.154542876466,false
+Object Detection,DeepX M1,yolo11s,YOLO11-S,2,3,24.1579438,37.59957791,0.556406382152,false
+Object Detection,DeepX M1,yolo11s,YOLO11-S,3,4,37.59957791,42.20860177,0.122581797887,false
+Object Detection,DeepX M1,yolo11s,YOLO11-S,4,8,42.20860177,64.80701095,0.535398194499,false
+Object Detection,Hailo-8,yolov5su,YOLOv5u-S,1,2,28.3972142099,49.53776633,0.744458662877,false
+Object Detection,Hailo-8,yolov5su,YOLOv5u-S,2,3,49.53776633,49.90111637,0.00733480871098,false
+Object Detection,Hailo-8,yolov5su,YOLOv5u-S,3,4,49.90111637,60.29792551,0.208348227381,false
+Object Detection,Hailo-8,yolov5su,YOLOv5u-S,4,8,60.29792551,65.26382257,0.0823560183538,false
+Object Detection,Hailo-8,yolov8n,YOLOv8-N,1,2,30.7152078221,52.71969333,0.716403601607,false
+Object Detection,Hailo-8,yolov8n,YOLOv8-N,2,3,52.71969333,52.28988523,-0.00815270485945,false
+Object Detection,Hailo-8,yolov8n,YOLOv8-N,3,4,52.28988523,63.67914513,0.217809999963,false
+Object Detection,Hailo-8,yolov8n,YOLOv8-N,4,8,63.67914513,64.99760418,0.0207047228305,false
+Object Detection,Hailo-8,yolov8s,YOLOv8-S,1,2,28.1958881574,49.63499908,0.760363028927,false
+Object Detection,Hailo-8,yolov8s,YOLOv8-S,2,3,49.63499908,49.55940751,-0.0015229489554,false
+Object Detection,Hailo-8,yolov8s,YOLOv8-S,3,4,49.55940751,60.3839344,0.218415179556,false
+Object Detection,Hailo-8,yolov8s,YOLOv8-S,4,8,60.3839344,67.0701306,0.110728064781,false
+Object Detection,Hailo-8,yolov8m,YOLOv8-M,1,2,18.7274378302,22.76711652,0.215709096272,false
+Object Detection,Hailo-8,yolov8m,YOLOv8-M,2,3,22.76711652,29.45337899,0.29368068917,false
+Object Detection,Hailo-8,yolov8m,YOLOv8-M,3,4,29.45337899,31.03206064,0.0535993391636,false
+Object Detection,Hailo-8,yolov8m,YOLOv8-M,4,8,31.03206064,37.73708981,0.21606780316,false
+Object Detection,Hailo-8,yolo11s,YOLO11-S,1,2,20.5827944606,29.12500662,0.415017123924,false
+Object Detection,Hailo-8,yolo11s,YOLO11-S,2,3,29.12500662,35.44625051,0.217038367492,false
+Object Detection,Hailo-8,yolo11s,YOLO11-S,3,4,35.44625051,37.64053663,0.061904604533,false
+Object Detection,Hailo-8,yolo11s,YOLO11-S,4,8,37.64053663,45.86777125,0.218573786577,false

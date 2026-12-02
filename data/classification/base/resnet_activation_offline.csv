@@ -6,14 +6,14 @@ Image Classification,Offline,70.98,3610.044672,Mobilint-ARIES,resnet18_leakyrelu
 Image Classification,Offline,71.11,3612.694742,Mobilint-ARIES,resnet18_mish_w1_0
 Image Classification,Offline,69.25,3527.123857,Mobilint-ARIES,resnet18_prelu_w1_0
 Image Classification,Offline,70.86,3524.312932,Mobilint-ARIES,resnet18_relu_w1_0
-Image Classification,Offline,71.14,3513.6495090000008,Mobilint-ARIES,resnet18_relu6_w1_0
+Image Classification,Offline,71.14,3513.649509,Mobilint-ARIES,resnet18_relu6_w1_0
 Image Classification,Offline,64.51,3503.623282,Mobilint-ARIES,resnet18_selu_w1_0
 Image Classification,Offline,71.25,3432.336115,Mobilint-ARIES,resnet18_silu_w1_0
 Image Classification,Offline,72.16,1991.020501,DeepX M1,resnet18_gelu_w1_0
 Image Classification,Offline,70.93,2006.213743,DeepX M1,resnet18_hardswish_w1_0
 Image Classification,Offline,71.17,2032.594757,DeepX M1,resnet18_leakyrelu_w1_0
 Image Classification,Offline,71.86,2018.697935,DeepX M1,resnet18_mish_w1_0
-Image Classification,Offline,0.1,763.4139012999998,DeepX M1,resnet18_prelu_w1_0
+Image Classification,Offline,0.1,763.4139013,DeepX M1,resnet18_prelu_w1_0
 Image Classification,Offline,71.03,2037.268891,DeepX M1,resnet18_relu6_w1_0
 Image Classification,Offline,70.91,2079.379586,DeepX M1,resnet18_relu_w1_0
 Image Classification,Offline,66.72,6.625202147,DeepX M1,resnet18_selu_w1_0
@@ -22,41 +22,11 @@ Image Classification,Offline,68.47,2279.295985,Hailo-8,resnet18_elu_w1_0
 Image Classification,Offline,71.56,2281.545987,Hailo-8,resnet18_gelu_w1_0
 Image Classification,Offline,70.79,2314.613761,Hailo-8,resnet18_hardswish_w1_0
 Image Classification,Offline,71.35,2271.363566,Hailo-8,resnet18_leakyrelu_w1_0
-Image Classification,Offline,71.64,2290.245767000001,Hailo-8,resnet18_mish_w1_0
+Image Classification,Offline,71.64,2290.245767,Hailo-8,resnet18_mish_w1_0
 Image Classification,Offline,69.56,1936.905885,Hailo-8,resnet18_prelu_w1_0
-Image Classification,Offline,71.0,2340.283598,Hailo-8,resnet18_relu6_w1_0
+Image Classification,Offline,71,2340.283598,Hailo-8,resnet18_relu6_w1_0
 Image Classification,Offline,70.79,2318.781481,Hailo-8,resnet18_relu_w1_0
 Image Classification,Offline,72.09,2261.114978,Hailo-8,resnet18_silu_w1_0
-Image Classification,Offline,72.47,1367.787392,Apple M4 ANE,resnet18_silu_w1_0
-Image Classification,Offline,66.81,159.75328969999995,Apple M4 ANE,resnet18_selu_w1_0
-Image Classification,Offline,71.22,1555.670027,Apple M4 ANE,resnet18_relu6_w1_0
-Image Classification,Offline,71.04,1601.95344,Apple M4 ANE,resnet18_relu_w1_0
-Image Classification,Offline,69.95,1599.61758,Apple M4 ANE,resnet18_prelu_w1_0
-Image Classification,Offline,71.97,197.2474662,Apple M4 ANE,resnet18_mish_w1_0
-Image Classification,Offline,71.5,1598.232775,Apple M4 ANE,resnet18_leakyrelu_w1_0
-Image Classification,Offline,71.44,1296.863574,Apple M4 ANE,resnet18_hardswish_w1_0
-Image Classification,Offline,72.23,139.553994,Apple M4 ANE,resnet18_gelu_w1_0
-Image Classification,Offline,68.66,161.4118605,Apple M4 ANE,resnet18_elu_w1_0
-Image Classification,Offline,72.54,134.61979530000002,Apple M4 CPU,resnet18_silu_w1_0
-Image Classification,Offline,66.79,133.9726785,Apple M4 CPU,resnet18_selu_w1_0
-Image Classification,Offline,71.24,138.34143909999997,Apple M4 CPU,resnet18_relu6_w1_0
-Image Classification,Offline,71.03,138.67330669999998,Apple M4 CPU,resnet18_relu_w1_0
-Image Classification,Offline,69.95,136.941907,Apple M4 CPU,resnet18_prelu_w1_0
-Image Classification,Offline,71.96,99.97633618,Apple M4 CPU,resnet18_mish_w1_0
-Image Classification,Offline,71.54,138.16048,Apple M4 CPU,resnet18_leakyrelu_w1_0
-Image Classification,Offline,71.43,134.45065280000003,Apple M4 CPU,resnet18_hardswish_w1_0
-Image Classification,Offline,72.21,130.3885273,Apple M4 CPU,resnet18_gelu_w1_0
-Image Classification,Offline,68.68,132.552051,Apple M4 CPU,resnet18_elu_w1_0
-Image Classification,Offline,72.54,4096.06584,RTX PRO 6000 Max-Q,resnet18_silu_w1_0
-Image Classification,Offline,66.79,4102.298511,RTX PRO 6000 Max-Q,resnet18_selu_w1_0
-Image Classification,Offline,71.24,4036.197412,RTX PRO 6000 Max-Q,resnet18_relu6_w1_0
-Image Classification,Offline,71.03,4202.288546,RTX PRO 6000 Max-Q,resnet18_relu_w1_0
-Image Classification,Offline,69.95,4068.403561,RTX PRO 6000 Max-Q,resnet18_prelu_w1_0
-Image Classification,Offline,71.96,3796.964718,RTX PRO 6000 Max-Q,resnet18_mish_w1_0
-Image Classification,Offline,71.54,4094.741421,RTX PRO 6000 Max-Q,resnet18_leakyrelu_w1_0
-Image Classification,Offline,71.43,3687.892705,RTX PRO 6000 Max-Q,resnet18_hardswish_w1_0
-Image Classification,Offline,72.21,4065.456468,RTX PRO 6000 Max-Q,resnet18_gelu_w1_0
-Image Classification,Offline,68.68,4116.050508,RTX PRO 6000 Max-Q,resnet18_elu_w1_0
 Image Classification,Offline,71.88,45.18995685,Qualcomm QCS6490,resnet18_gelu_w1_0
 Image Classification,Offline,70.01,97.85642795,Qualcomm QCS6490,resnet18_hardswish_w1_0
 Image Classification,Offline,71.82,24.27122023,Qualcomm QCS6490,resnet18_mish_w1_0
@@ -67,3 +37,33 @@ Image Classification,Offline,68.33,389.222559,Qualcomm QCS6490,resnet18_elu_w1_0
 Image Classification,Offline,66.46,93.3809192,Qualcomm QCS6490,resnet18_selu_w1_0
 Image Classification,Offline,71.03,587.3528919,Qualcomm QCS6490,resnet18_relu6_w1_0
 Image Classification,Offline,71.02,584.1822778,Qualcomm QCS6490,resnet18_relu_w1_0
+Image Classification,Offline,71.59,954.9271241,NVIDIA Jetson Orin Nano,resnet18_silu_w1_0
+Image Classification,Offline,66.58,961.6122614,NVIDIA Jetson Orin Nano,resnet18_selu_w1_0
+Image Classification,Offline,71.16,610.8166071,NVIDIA Jetson Orin Nano,resnet18_relu6_w1_0
+Image Classification,Offline,71.01,1213.635248,NVIDIA Jetson Orin Nano,resnet18_relu_w1_0
+Image Classification,Offline,69.48,902.8201179,NVIDIA Jetson Orin Nano,resnet18_prelu_w1_0
+Image Classification,Offline,71.66,870.2375589,NVIDIA Jetson Orin Nano,resnet18_mish_w1_0
+Image Classification,Offline,70.55,966.889273,NVIDIA Jetson Orin Nano,resnet18_leakyrelu_w1_0
+Image Classification,Offline,70.96,878.6967964,NVIDIA Jetson Orin Nano,resnet18_hardswish_w1_0
+Image Classification,Offline,71.69,880.479536,NVIDIA Jetson Orin Nano,resnet18_gelu_w1_0
+Image Classification,Offline,68.35,978.6887012,NVIDIA Jetson Orin Nano,resnet18_elu_w1_0
+Image Classification,Offline,71.68,3276.461383,Apple M4 ANE (INT8),resnet18_silu_w1_0
+Image Classification,Offline,66.03,3256.367593,Apple M4 ANE (INT8),resnet18_selu_w1_0
+Image Classification,Offline,70.87,3259.498993,Apple M4 ANE (INT8),resnet18_relu6_w1_0
+Image Classification,Offline,70.86,3895.133058,Apple M4 ANE (INT8),resnet18_relu_w1_0
+Image Classification,Offline,69.3,3708.428587,Apple M4 ANE (INT8),resnet18_prelu_w1_0
+Image Classification,Offline,70.77,2212.58593,Apple M4 ANE (INT8),resnet18_mish_w1_0
+Image Classification,Offline,70.92,3709.000371,Apple M4 ANE (INT8),resnet18_leakyrelu_w1_0
+Image Classification,Offline,70.65,3255.627294,Apple M4 ANE (INT8),resnet18_hardswish_w1_0
+Image Classification,Offline,71.67,3254.994371,Apple M4 ANE (INT8),resnet18_gelu_w1_0
+Image Classification,Offline,68.27,3272.067259,Apple M4 ANE (INT8),resnet18_elu_w1_0
+Image Classification,Offline,72.54,134.6197953,Apple M4 ANE (CPU),resnet18_silu_w1_0
+Image Classification,Offline,66.79,133.9726785,Apple M4 ANE (CPU),resnet18_selu_w1_0
+Image Classification,Offline,71.24,138.3414391,Apple M4 ANE (CPU),resnet18_relu6_w1_0
+Image Classification,Offline,71.03,138.6733067,Apple M4 ANE (CPU),resnet18_relu_w1_0
+Image Classification,Offline,69.95,136.941907,Apple M4 ANE (CPU),resnet18_prelu_w1_0
+Image Classification,Offline,71.96,99.97633618,Apple M4 ANE (CPU),resnet18_mish_w1_0
+Image Classification,Offline,71.54,138.16048,Apple M4 ANE (CPU),resnet18_leakyrelu_w1_0
+Image Classification,Offline,71.43,134.4506528,Apple M4 ANE (CPU),resnet18_hardswish_w1_0
+Image Classification,Offline,72.21,130.3885273,Apple M4 ANE (CPU),resnet18_gelu_w1_0
+Image Classification,Offline,68.68,132.552051,Apple M4 ANE (CPU),resnet18_elu_w1_0

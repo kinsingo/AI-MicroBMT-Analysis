@@ -1,0 +1,10 @@
+# Verified Apple Silicon Python 3.13 conversion environment.
+coremltools==9.0
+torch==2.7.0
+torchvision==0.22.0
+onnx==1.18.0
+onnx2torch==1.5.15
+numpy==2.2.6
+opencv-python-headless==4.12.0.88
+Pillow==11.3.0
+protobuf==5.29.5

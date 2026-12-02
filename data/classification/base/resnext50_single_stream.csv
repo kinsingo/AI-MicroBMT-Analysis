@@ -1,12 +1,8 @@
 task,scenario,accuracy,sample_latency_average,accelerator_type,benchmark_model
-Image Classification,Single-Stream,79.06,6.509545898,Apple M4 ANE,resnext50_c64_w1_0
-Image Classification,Single-Stream,79.83,2.247399895,Apple M4 ANE,resnext50_c32_w1_0
-Image Classification,Single-Stream,79.28,1.358576304,Apple M4 ANE,resnext50_c16_w1_0
-Image Classification,Single-Stream,77.06,0.907290436,Apple M4 ANE,resnext50_c8_w1_0
-Image Classification,Single-Stream,79.1,161.737255,Apple M4 CPU,resnext50_c64_w1_0
-Image Classification,Single-Stream,79.9,89.03554222,Apple M4 CPU,resnext50_c32_w1_0
-Image Classification,Single-Stream,79.25,48.58945796,Apple M4 CPU,resnext50_c16_w1_0
-Image Classification,Single-Stream,77.07,27.80992115,Apple M4 CPU,resnext50_c8_w1_0
+Image Classification,Single-Stream,79.1,161.737255,Apple M4 ANE (CPU),resnext50_c64_w1_0
+Image Classification,Single-Stream,79.9,89.03554222,Apple M4 ANE (CPU),resnext50_c32_w1_0
+Image Classification,Single-Stream,79.25,48.58945796,Apple M4 ANE (CPU),resnext50_c16_w1_0
+Image Classification,Single-Stream,77.07,27.80992115,Apple M4 ANE (CPU),resnext50_c8_w1_0
 Image Classification,Single-Stream,76.78,1.996743444,Mobilint-ARIES,resnext50_c8_w1_0
 Image Classification,Single-Stream,79.14,4.46026818,Mobilint-ARIES,resnext50_c16_w1_0
 Image Classification,Single-Stream,79.59,13.02225286,Mobilint-ARIES,resnext50_c32_w1_0
@@ -22,7 +18,31 @@ Image Classification,Single-Stream,76.98,3.393874498,Qualcomm QCS6490,resnext50_
 Image Classification,Single-Stream,78.83,13.35809964,Qualcomm QCS6490,resnext50_c64_w1_0
 Image Classification,Single-Stream,79.62,8.255986829,Qualcomm QCS6490,resnext50_c32_w1_0
 Image Classification,Single-Stream,79.06,4.363367704,Qualcomm QCS6490,resnext50_c16_w1_0
-Image Classification,Single-Stream,79.1,5.161503265,RTX PRO 6000 Max-Q,resnext50_c64_w1_0
-Image Classification,Single-Stream,79.9,3.692858548,RTX PRO 6000 Max-Q,resnext50_c32_w1_0
-Image Classification,Single-Stream,79.25,2.506436687,RTX PRO 6000 Max-Q,resnext50_c16_w1_0
-Image Classification,Single-Stream,77.07,1.926864334,RTX PRO 6000 Max-Q,resnext50_c8_w1_0
+Image Classification,Single-Stream,78.72,5.464103843,NVIDIA Jetson Orin Nano,resnext50_c64_w1_0
+Image Classification,Single-Stream,79.55,3.820811627,NVIDIA Jetson Orin Nano,resnext50_c32_w1_0
+Image Classification,Single-Stream,79.06,2.904309785,NVIDIA Jetson Orin Nano,resnext50_c16_w1_0
+Image Classification,Single-Stream,77.04,2.73581049,NVIDIA Jetson Orin Nano,resnext50_c8_w1_0
+Image Classification,Single-Stream,79.1,968.4337475,Qualcomm QCS6490 (CPU),resnext50_c64_w1_0
+Image Classification,Single-Stream,79.9,517.5977318,Qualcomm QCS6490 (CPU),resnext50_c32_w1_0
+Image Classification,Single-Stream,79.25,284.503248,Qualcomm QCS6490 (CPU),resnext50_c16_w1_0
+Image Classification,Single-Stream,77.07,170.3622864,Qualcomm QCS6490 (CPU),resnext50_c8_w1_0
+Image Classification,Single-Stream,79.25,160.3926755,Hailo-8 (CPU),resnext50_c16_w1_0
+Image Classification,Single-Stream,79.9,275.6959654,Hailo-8 (CPU),resnext50_c32_w1_0
+Image Classification,Single-Stream,79.1,546.1548385,Hailo-8 (CPU),resnext50_c64_w1_0
+Image Classification,Single-Stream,77.07,112.8199357,Hailo-8 (CPU),resnext50_c8_w1_0
+Image Classification,Single-Stream,77.07,11.69619748,Mobilint-ARIES (CPU),resnext50_c8_w1_0
+Image Classification,Single-Stream,79.25,19.73876954,Mobilint-ARIES (CPU),resnext50_c16_w1_0
+Image Classification,Single-Stream,79.9,34.52416722,Mobilint-ARIES (CPU),resnext50_c32_w1_0
+Image Classification,Single-Stream,79.1,65.09295004,Mobilint-ARIES (CPU),resnext50_c64_w1_0
+Image Classification,Single-Stream,77.07,77.49419168,DeepX M1 (CPU),resnext50_c8_w1_0
+Image Classification,Single-Stream,79.1,441.8494696,DeepX M1 (CPU),resnext50_c64_w1_0
+Image Classification,Single-Stream,79.9,229.2179568,DeepX M1 (CPU),resnext50_c32_w1_0
+Image Classification,Single-Stream,79.25,131.3237484,DeepX M1 (CPU),resnext50_c16_w1_0
+Image Classification,Single-Stream,78.83,2.181504424,Apple M4 ANE (INT8),resnext50_c64_w1_0
+Image Classification,Single-Stream,79.58,1.202461633,Apple M4 ANE (INT8),resnext50_c32_w1_0
+Image Classification,Single-Stream,79.01,0.743810216,Apple M4 ANE (INT8),resnext50_c16_w1_0
+Image Classification,Single-Stream,77.12,0.5250271,Apple M4 ANE (INT8),resnext50_c8_w1_0
+Image Classification,Single-Stream,79.1,435.2734871,NVIDIA Jetson Orin Nano (CPU),resnext50_c64_w1_0
+Image Classification,Single-Stream,79.9,228.1029295,NVIDIA Jetson Orin Nano (CPU),resnext50_c32_w1_0
+Image Classification,Single-Stream,79.25,125.9593963,NVIDIA Jetson Orin Nano (CPU),resnext50_c16_w1_0
+Image Classification,Single-Stream,77.07,74.576443,NVIDIA Jetson Orin Nano (CPU),resnext50_c8_w1_0

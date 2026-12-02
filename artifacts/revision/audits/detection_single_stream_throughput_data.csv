@@ -1,0 +1,61 @@
+scenario,accelerator,model,status,throughput_original,throughput_scaled,plot_radius
+Single-Stream,Mobilint-ARIES,yolov5nu,measured,97.3152062936,68.6749955907,68.6749955907
+Single-Stream,Mobilint-ARIES,yolov5su,measured,68.3280379468,63.4463004245,63.4463004245
+Single-Stream,Mobilint-ARIES,yolov5mu,measured,38.0249654964,54.8450798292,54.8450798292
+Single-Stream,Mobilint-ARIES,yolov7,measured,35.0711041104,53.6669711784,53.6669711784
+Single-Stream,Mobilint-ARIES,yolov7x,measured,22.1204278964,47.0096543838,47.0096543838
+Single-Stream,Mobilint-ARIES,yolov8n,measured,87.984427974,67.1824455068,67.1824455068
+Single-Stream,Mobilint-ARIES,yolov8s,measured,59.9837719424,61.5268040266,61.5268040266
+Single-Stream,Mobilint-ARIES,yolov8m,measured,33.3661926713,52.9422477697,52.9422477697
+Single-Stream,Mobilint-ARIES,yolov9t,measured,78.2157799228,65.4419005236,65.4419005236
+Single-Stream,Mobilint-ARIES,yolov9s,measured,55.2937088184,60.3290047337,60.3290047337
+Single-Stream,Mobilint-ARIES,yolov9m,measured,34.6059682422,53.4727064391,53.4727064391
+Single-Stream,Mobilint-ARIES,yolov10n,measured,70.7281667116,63.9557164187,63.9557164187
+Single-Stream,Mobilint-ARIES,yolov10s,measured,54.5144752973,60.1203686726,60.1203686726
+Single-Stream,Mobilint-ARIES,yolov10m,measured,28.7829058571,50.7997744915,50.7997744915
+Single-Stream,Mobilint-ARIES,yolo11n,measured,90.300314184,67.5670111163,67.5670111163
+Single-Stream,Mobilint-ARIES,yolo11s,measured,57.8671647706,60.9980760416,60.9980760416
+Single-Stream,Mobilint-ARIES,yolo11m,measured,35.7728132179,53.9553514624,53.9553514624
+Single-Stream,Mobilint-ARIES,yolo12n,measured,43.4093789802,56.7796560859,56.7796560859
+Single-Stream,Mobilint-ARIES,yolo12s,measured,29.9091624968,51.3553506431,51.3553506431
+Single-Stream,Mobilint-ARIES,yolo12m,measured,19.9051483771,45.5020800784,45.5020800784
+Single-Stream,DeepX M1,yolov5nu,measured,37.0371319893,54.4613239626,54.4613239626
+Single-Stream,DeepX M1,yolov5su,measured,21.7750976417,46.7844064642,46.7844064642
+Single-Stream,DeepX M1,yolov5mu,measured,25.3664588691,48.9760679334,48.9760679334
+Single-Stream,DeepX M1,yolov7,measured,15.872859092,42.2946411145,42.2946411145
+Single-Stream,DeepX M1,yolov7x,measured,12.8577454159,39.348047022,39.348047022
+Single-Stream,DeepX M1,yolov8n,measured,34.2687902853,53.3302903125,53.3302903125
+Single-Stream,DeepX M1,yolov8s,measured,31.8056119165,52.2466379602,52.2466379602
+Single-Stream,DeepX M1,yolov8m,measured,18.875352275,44.7459799024,44.7459799024
+Single-Stream,DeepX M1,yolov9t,measured,33.9854024479,53.2095368409,53.2095368409
+Single-Stream,DeepX M1,yolov9s,measured,31.576594387,52.1417805226,52.1417805226
+Single-Stream,DeepX M1,yolov9m,measured,18.9300735098,44.7871329686,44.7871329686
+Single-Stream,DeepX M1,yolov10n,measured,30.5310195443,51.6534967,51.6534967
+Single-Stream,DeepX M1,yolov10s,measured,23.7833683107,48.0492623797,48.0492623797
+Single-Stream,DeepX M1,yolov10m,measured,20.4354723965,45.8770488495,45.8770488495
+Single-Stream,DeepX M1,yolo11n,measured,30.1600300848,51.4763433335,51.4763433335
+Single-Stream,DeepX M1,yolo11s,measured,20.9242500148,46.2145160159,46.2145160159
+Single-Stream,DeepX M1,yolo11m,measured,17.8552013559,43.957302321,43.957302321
+Single-Stream,DeepX M1,yolo12n,measured,13.6518498611,40.1820877104,40.1820877104
+Single-Stream,DeepX M1,yolo12s,measured,7.82354169445,32.5912628814,32.5912628814
+Single-Stream,DeepX M1,yolo12m,measured,5.55456781453,28.1419137828,28.1419137828
+Single-Stream,Hailo-8,yolov5nu,measured,30.2591691697,51.5238894871,51.5238894871
+Single-Stream,Hailo-8,yolov5su,measured,28.3972142099,50.6046737808,50.6046737808
+Single-Stream,Hailo-8,yolov5mu,measured,17.3786390284,43.5741301999,43.5741301999
+Single-Stream,Hailo-8,yolov7,measured,20.7799818339,46.1156978128,46.1156978128
+Single-Stream,Hailo-8,yolov7x,measured,11.4278126401,37.7179416056,37.7179416056
+Single-Stream,Hailo-8,yolov8n,measured,30.7152078221,51.7406767073,51.7406767073
+Single-Stream,Hailo-8,yolov8s,measured,28.1958881574,50.501814495,50.501814495
+Single-Stream,Hailo-8,yolov8m,measured,18.7274378302,44.6341713219,44.6341713219
+Single-Stream,Hailo-8,yolov9t,measured,25.0168133187,48.7762519878,48.7762519878
+Single-Stream,Hailo-8,yolov9s,measured,22.4572082764,47.2261081854,47.2261081854
+Single-Stream,Hailo-8,yolov9m,measured,19.5219223835,45.2251491689,45.2251491689
+Single-Stream,Hailo-8,yolov10n,measured,31.2429039945,51.9876707484,51.9876707484
+Single-Stream,Hailo-8,yolov10s,measured,25.8278393234,49.2357209129,49.2357209129
+Single-Stream,Hailo-8,yolov10m,measured,19.4786913054,45.1935850129,45.1935850129
+Single-Stream,Hailo-8,yolo11n,measured,25.7423783151,49.187964326,49.187964326
+Single-Stream,Hailo-8,yolo11s,measured,20.5827944606,45.9795679753,45.9795679753
+Single-Stream,Hailo-8,yolo11m,measured,15.3066052826,41.7836983583,41.7836983583
+Single-Stream,Hailo-8,yolo12n,missing_deployment,,,
+Single-Stream,Hailo-8,yolo12s,missing_deployment,,,
+Single-Stream,Hailo-8,yolo12m,missing_deployment,,,

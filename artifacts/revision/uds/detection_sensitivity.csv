@@ -1,0 +1,181 @@
+Experiment,Setting,SupportAndBounds,Profile,Winner,Score,RunnerUp,RunnerUpScore,Margin,RetainsOriginalWinner,CommonModels,OfflineModels,FixedNModels
+canonical,declared,common,Accuracy-first,Mobilint-ARIES,0.7672220625867003,DeepX M1,0.6962257495735796,0.0709963130131207,1,11,11,4
+weight,S1 x 0.8,fixed,Accuracy-first,Mobilint-ARIES,0.76417034139174,DeepX M1,0.6868700168389651,0.07730032455277491,1,11,11,4
+weight,S1 x 1.2,fixed,Accuracy-first,Mobilint-ARIES,0.7700642235279295,DeepX M1,0.7049390285581778,0.06512519496975167,1,11,11,4
+weight,S2 x 0.8,fixed,Accuracy-first,Mobilint-ARIES,0.7668742773228006,DeepX M1,0.7017559639764921,0.06511831334630847,1,11,11,4
+weight,S2 x 1.2,fixed,Accuracy-first,Mobilint-ARIES,0.7675517810836442,DeepX M1,0.6909828190357536,0.07656896204789054,1,11,11,4
+weight,S3 x 0.8,fixed,Accuracy-first,Mobilint-ARIES,0.772881326582367,DeepX M1,0.6842456542288101,0.08863567235355685,1,11,11,4
+weight,S3 x 1.2,fixed,Accuracy-first,Mobilint-ARIES,0.7621358886159111,DeepX M1,0.7069926707062206,0.055143217909690456,1,11,11,4
+weight,S4 x 0.8,fixed,Accuracy-first,Mobilint-ARIES,0.7688339429951784,DeepX M1,0.7041414693285023,0.06469247366667608,1,11,11,4
+weight,S4 x 1.2,fixed,Accuracy-first,Mobilint-ARIES,0.7656939162254158,DeepX M1,0.688721236039692,0.07697268018572379,1,11,11,4
+weight,S5 x 0.8,fixed,Accuracy-first,Mobilint-ARIES,0.7688066391702636,DeepX M1,0.7030746323042338,0.06573200686602976,1,11,11,4
+weight,S5 x 1.2,fixed,Accuracy-first,Mobilint-ARIES,0.7657462981290469,DeepX M1,0.6898471763866615,0.07589912174238544,1,11,11,4
+weight,S6 x 0.8,fixed,Accuracy-first,Mobilint-ARIES,0.7619316549182162,DeepX M1,0.6969125094768955,0.0650191454413207,1,11,11,4
+weight,S6 x 1.2,fixed,Accuracy-first,Mobilint-ARIES,0.7722824525304677,DeepX M1,0.6955688487964949,0.07671360373397274,1,11,11,4
+canonical,declared,common,Latency-first,Mobilint-ARIES,0.7823082089940908,DeepX M1,0.6409591471634517,0.1413490618306391,1,11,11,4
+weight,S1 x 0.8,fixed,Latency-first,Mobilint-ARIES,0.7798126590952554,DeepX M1,0.6295659359989707,0.15024672309628473,1,11,11,4
+weight,S1 x 1.2,fixed,Latency-first,Mobilint-ARIES,0.7846323906595297,DeepX M1,0.651569991896037,0.13306239876349268,1,11,11,4
+weight,S2 x 0.8,fixed,Latency-first,Mobilint-ARIES,0.7824429686715582,DeepX M1,0.6492175259407009,0.13322544273085724,1,11,11,4
+weight,S2 x 1.2,fixed,Latency-first,Mobilint-ARIES,0.7821870958662402,DeepX M1,0.6335370599079494,0.14865003595829085,1,11,11,4
+weight,S3 x 0.8,fixed,Latency-first,Mobilint-ARIES,0.7854736359072546,DeepX M1,0.6336190568955125,0.15185457901174215,1,11,11,4
+weight,S3 x 1.2,fixed,Latency-first,Mobilint-ARIES,0.7793072198426497,DeepX M1,0.6479179340408487,0.13138928580180098,1,11,11,4
+weight,S4 x 0.8,fixed,Latency-first,Mobilint-ARIES,0.7843334084822233,DeepX M1,0.6473607134276859,0.13697269505453746,1,11,11,4
+weight,S4 x 1.2,fixed,Latency-first,Mobilint-ARIES,0.7803882146741727,DeepX M1,0.634890129796061,0.14549808487811178,1,11,11,4
+weight,S5 x 0.8,fixed,Latency-first,Mobilint-ARIES,0.784448956873779,DeepX M1,0.6457705514642395,0.13867840540953957,1,11,11,4
+weight,S5 x 1.2,fixed,Latency-first,Mobilint-ARIES,0.7803144652606472,DeepX M1,0.6364781397245207,0.14383632553612646,1,11,11,4
+weight,S6 x 0.8,fixed,Latency-first,Mobilint-ARIES,0.7773606682894111,DeepX M1,0.6403898479210829,0.1369708203683282,1,11,11,4
+weight,S6 x 1.2,fixed,Latency-first,Mobilint-ARIES,0.7870406392333497,DeepX M1,0.6415036942648481,0.14553694496850156,1,11,11,4
+canonical,declared,common,Throughput-first,Mobilint-ARIES,0.7727711693885185,DeepX M1,0.6293496877836688,0.1434214816048497,1,11,11,4
+weight,S1 x 0.8,fixed,Throughput-first,Mobilint-ARIES,0.7699240235595238,DeepX M1,0.6175284781167074,0.15239554544281642,1,11,11,4
+weight,S1 x 1.2,fixed,Throughput-first,Mobilint-ARIES,0.7754228030575822,DeepX M1,0.6403591405636287,0.1350636624939534,1,11,11,4
+weight,S2 x 0.8,fixed,Throughput-first,Mobilint-ARIES,0.7725754144479563,DeepX M1,0.6330476813156248,0.13952773313233147,1,11,11,4
+weight,S2 x 1.2,fixed,Throughput-first,Mobilint-ARIES,0.7729567552412593,DeepX M1,0.6258437978118145,0.14711295742944475,1,11,11,4
+weight,S3 x 0.8,fixed,Throughput-first,Mobilint-ARIES,0.7756753075453653,DeepX M1,0.6216915301354615,0.15398377740990377,1,11,11,4
+weight,S3 x 1.2,fixed,Throughput-first,Mobilint-ARIES,0.7700178955515079,DeepX M1,0.6366100190605408,0.13340787649096708,1,11,11,4
+weight,S4 x 0.8,fixed,Throughput-first,Mobilint-ARIES,0.7763983661046462,DeepX M1,0.641859417883092,0.1345389482215542,1,11,11,4
+weight,S4 x 1.2,fixed,Throughput-first,Mobilint-ARIES,0.7695112837322519,DeepX M1,0.6181067657955798,0.1514045179366721,1,11,11,4
+weight,S5 x 0.8,fixed,Throughput-first,Mobilint-ARIES,0.7745603213380475,DeepX M1,0.633733093581976,0.14082722775607148,1,11,11,4
+weight,S5 x 1.2,fixed,Throughput-first,Mobilint-ARIES,0.7711048776586997,DeepX M1,0.6252672883921124,0.1458375892665873,1,11,11,4
+weight,S6 x 0.8,fixed,Throughput-first,Mobilint-ARIES,0.7676068777837121,DeepX M1,0.6285165371917595,0.13909034059195258,1,11,11,4
+weight,S6 x 1.2,fixed,Throughput-first,Mobilint-ARIES,0.7777109265757246,DeepX M1,0.6301466144367996,0.14756431213892496,1,11,11,4
+canonical,declared,common,Concurrency-first,Mobilint-ARIES,0.7791447723420822,DeepX M1,0.6364764551916576,0.1426683171504246,1,11,11,4
+weight,S1 x 0.8,fixed,Concurrency-first,Mobilint-ARIES,0.775849180357993,DeepX M1,0.6218939647354558,0.15395521562253722,1,11,11,4
+weight,S1 x 1.2,fixed,Concurrency-first,Mobilint-ARIES,0.7821598884126318,DeepX M1,0.6498178826303105,0.13234200578232136,1,11,11,4
+weight,S2 x 0.8,fixed,Concurrency-first,Mobilint-ARIES,0.7791308094031327,DeepX M1,0.6390484648083885,0.14008234459474422,1,11,11,4
+weight,S2 x 1.2,fixed,Concurrency-first,Mobilint-ARIES,0.7791582474927715,DeepX M1,0.6339942974392668,0.1451639500535047,1,11,11,4
+weight,S3 x 0.8,fixed,Concurrency-first,Mobilint-ARIES,0.7811787025806065,DeepX M1,0.6315462110875566,0.1496324914930499,1,11,11,4
+weight,S3 x 1.2,fixed,Concurrency-first,Mobilint-ARIES,0.7771818964350349,DeepX M1,0.6412344636938687,0.13594743274116616,1,11,11,4
+weight,S4 x 0.8,fixed,Concurrency-first,Mobilint-ARIES,0.7824357651171906,DeepX M1,0.6471357331764368,0.1353000319407538,1,11,11,4
+weight,S4 x 1.2,fixed,Concurrency-first,Mobilint-ARIES,0.7761338640584724,DeepX M1,0.6267243498013279,0.14940951425714455,1,11,11,4
+weight,S5 x 0.8,fixed,Concurrency-first,Mobilint-ARIES,0.7822379751355772,DeepX M1,0.6435765481317745,0.1386614270038028,1,11,11,4
+weight,S5 x 1.2,fixed,Concurrency-first,Mobilint-ARIES,0.7763648052745108,DeepX M1,0.6300953590049706,0.1462694462695402,1,11,11,4
+weight,S6 x 0.8,fixed,Concurrency-first,Mobilint-ARIES,0.7741253353498568,DeepX M1,0.6358052765862935,0.13832005876356335,1,11,11,4
+weight,S6 x 1.2,fixed,Concurrency-first,Mobilint-ARIES,0.7839459729433413,DeepX M1,0.6371184521185278,0.14682752082481354,1,11,11,4
+gate,"loss=2,speedup=0.8,floor=10",recomputed,Accuracy-first,DeepX M1,0.7391421246727952,Mobilint-ARIES,0.7075552091723772,0.03158691550041792,0,4,4,1
+gate,"loss=2,speedup=0.8,floor=10",recomputed,Latency-first,Mobilint-ARIES,0.75566521171486,DeepX M1,0.7131801218118541,0.042485089903005924,1,4,4,1
+gate,"loss=2,speedup=0.8,floor=10",recomputed,Throughput-first,Mobilint-ARIES,0.7457261046361474,DeepX M1,0.6982035231653316,0.04752258147081578,1,4,4,1
+gate,"loss=2,speedup=0.8,floor=10",recomputed,Concurrency-first,Mobilint-ARIES,0.733236039722053,DeepX M1,0.7068961362256502,0.026339903496402806,1,4,4,1
+gate,"loss=2,speedup=0.8,floor=15",recomputed,Accuracy-first,DeepX M1,0.7391421246727952,Mobilint-ARIES,0.7075552091723772,0.03158691550041792,0,4,4,1
+gate,"loss=2,speedup=0.8,floor=15",recomputed,Latency-first,Mobilint-ARIES,0.75566521171486,DeepX M1,0.7131801218118541,0.042485089903005924,1,4,4,1
+gate,"loss=2,speedup=0.8,floor=15",recomputed,Throughput-first,Mobilint-ARIES,0.7457261046361474,DeepX M1,0.6982035231653316,0.04752258147081578,1,4,4,1
+gate,"loss=2,speedup=0.8,floor=15",recomputed,Concurrency-first,Mobilint-ARIES,0.733236039722053,DeepX M1,0.7068961362256502,0.026339903496402806,1,4,4,1
+gate,"loss=2,speedup=0.8,floor=20",recomputed,Accuracy-first,DeepX M1,0.7391421246727952,Mobilint-ARIES,0.7075552091723772,0.03158691550041792,0,4,4,1
+gate,"loss=2,speedup=0.8,floor=20",recomputed,Latency-first,Mobilint-ARIES,0.75566521171486,DeepX M1,0.7131801218118541,0.042485089903005924,1,4,4,1
+gate,"loss=2,speedup=0.8,floor=20",recomputed,Throughput-first,Mobilint-ARIES,0.7457261046361474,DeepX M1,0.6982035231653316,0.04752258147081578,1,4,4,1
+gate,"loss=2,speedup=0.8,floor=20",recomputed,Concurrency-first,Mobilint-ARIES,0.733236039722053,DeepX M1,0.7068961362256502,0.026339903496402806,1,4,4,1
+gate,"loss=2,speedup=1,floor=10",recomputed,Accuracy-first,DeepX M1,0.7264283301767102,Mobilint-ARIES,0.7063993099895823,0.02002902018712782,0,4,4,1
+gate,"loss=2,speedup=1,floor=10",recomputed,Latency-first,Mobilint-ARIES,0.7533534133492702,DeepX M1,0.696641421708573,0.05671199164069718,1,4,4,1
+gate,"loss=2,speedup=1,floor=10",recomputed,Throughput-first,Mobilint-ARIES,0.7445702054533524,DeepX M1,0.6854897286692466,0.05908047678410577,1,4,4,1
+gate,"loss=2,speedup=1,floor=10",recomputed,Concurrency-first,Mobilint-ARIES,0.7324654402668563,DeepX M1,0.693235088043075,0.03923035222378135,1,4,4,1
+gate,"loss=2,speedup=1,floor=15",recomputed,Accuracy-first,DeepX M1,0.7264283301767102,Mobilint-ARIES,0.7063993099895823,0.02002902018712782,0,4,4,1
+gate,"loss=2,speedup=1,floor=15",recomputed,Latency-first,Mobilint-ARIES,0.7533534133492702,DeepX M1,0.696641421708573,0.05671199164069718,1,4,4,1
+gate,"loss=2,speedup=1,floor=15",recomputed,Throughput-first,Mobilint-ARIES,0.7445702054533524,DeepX M1,0.6854897286692466,0.05908047678410577,1,4,4,1
+gate,"loss=2,speedup=1,floor=15",recomputed,Concurrency-first,Mobilint-ARIES,0.7324654402668563,DeepX M1,0.693235088043075,0.03923035222378135,1,4,4,1
+gate,"loss=2,speedup=1,floor=20",recomputed,Accuracy-first,DeepX M1,0.7264283301767102,Mobilint-ARIES,0.7063993099895823,0.02002902018712782,0,4,4,1
+gate,"loss=2,speedup=1,floor=20",recomputed,Latency-first,Mobilint-ARIES,0.7533534133492702,DeepX M1,0.696641421708573,0.05671199164069718,1,4,4,1
+gate,"loss=2,speedup=1,floor=20",recomputed,Throughput-first,Mobilint-ARIES,0.7445702054533524,DeepX M1,0.6854897286692466,0.05908047678410577,1,4,4,1
+gate,"loss=2,speedup=1,floor=20",recomputed,Concurrency-first,Mobilint-ARIES,0.7324654402668563,DeepX M1,0.693235088043075,0.03923035222378135,1,4,4,1
+gate,"loss=2,speedup=1.2,floor=10",recomputed,Accuracy-first,DeepX M1,0.7139303431959099,Mobilint-ARIES,0.7053086285549297,0.00862171464098016,0,4,4,1
+gate,"loss=2,speedup=1.2,floor=10",recomputed,Latency-first,Mobilint-ARIES,0.751172050479965,DeepX M1,0.6805343366358614,0.07063771384410367,1,4,4,1
+gate,"loss=2,speedup=1.2,floor=10",recomputed,Throughput-first,Mobilint-ARIES,0.7434795240186999,DeepX M1,0.6729917416884463,0.07048778233025355,1,4,4,1
+gate,"loss=2,speedup=1.2,floor=10",recomputed,Concurrency-first,Mobilint-ARIES,0.7317383193104212,DeepX M1,0.6797179115373564,0.052020407773064825,1,4,4,1
+gate,"loss=2,speedup=1.2,floor=15",recomputed,Accuracy-first,DeepX M1,0.7139303431959099,Mobilint-ARIES,0.7053086285549297,0.00862171464098016,0,4,4,1
+gate,"loss=2,speedup=1.2,floor=15",recomputed,Latency-first,Mobilint-ARIES,0.751172050479965,DeepX M1,0.6805343366358614,0.07063771384410367,1,4,4,1
+gate,"loss=2,speedup=1.2,floor=15",recomputed,Throughput-first,Mobilint-ARIES,0.7434795240186999,DeepX M1,0.6729917416884463,0.07048778233025355,1,4,4,1
+gate,"loss=2,speedup=1.2,floor=15",recomputed,Concurrency-first,Mobilint-ARIES,0.7317383193104212,DeepX M1,0.6797179115373564,0.052020407773064825,1,4,4,1
+gate,"loss=2,speedup=1.2,floor=20",recomputed,Accuracy-first,DeepX M1,0.7139303431959099,Mobilint-ARIES,0.7053086285549297,0.00862171464098016,0,4,4,1
+gate,"loss=2,speedup=1.2,floor=20",recomputed,Latency-first,Mobilint-ARIES,0.751172050479965,DeepX M1,0.6805343366358614,0.07063771384410367,1,4,4,1
+gate,"loss=2,speedup=1.2,floor=20",recomputed,Throughput-first,Mobilint-ARIES,0.7434795240186999,DeepX M1,0.6729917416884463,0.07048778233025355,1,4,4,1
+gate,"loss=2,speedup=1.2,floor=20",recomputed,Concurrency-first,Mobilint-ARIES,0.7317383193104212,DeepX M1,0.6797179115373564,0.052020407773064825,1,4,4,1
+gate,"loss=4,speedup=0.8,floor=10",recomputed,Accuracy-first,Mobilint-ARIES,0.7693874464082516,DeepX M1,0.7100894562971699,0.05929799011108172,1,11,11,4
+gate,"loss=4,speedup=0.8,floor=10",recomputed,Latency-first,Mobilint-ARIES,0.7866389766371935,DeepX M1,0.6597976717217433,0.1268413049154502,1,11,11,4
+gate,"loss=4,speedup=0.8,floor=10",recomputed,Throughput-first,Mobilint-ARIES,0.7749365532100698,DeepX M1,0.6432133945072591,0.1317231587028107,1,11,11,4
+gate,"loss=4,speedup=0.8,floor=10",recomputed,Concurrency-first,Mobilint-ARIES,0.7805883615564498,DeepX M1,0.6509041115259031,0.12968425003054673,1,11,11,4
+gate,"loss=4,speedup=0.8,floor=15",recomputed,Accuracy-first,Mobilint-ARIES,0.7693874464082516,DeepX M1,0.7100894562971699,0.05929799011108172,1,11,11,4
+gate,"loss=4,speedup=0.8,floor=15",recomputed,Latency-first,Mobilint-ARIES,0.7866389766371935,DeepX M1,0.6597976717217433,0.1268413049154502,1,11,11,4
+gate,"loss=4,speedup=0.8,floor=15",recomputed,Throughput-first,Mobilint-ARIES,0.7749365532100698,DeepX M1,0.6432133945072591,0.1317231587028107,1,11,11,4
+gate,"loss=4,speedup=0.8,floor=15",recomputed,Concurrency-first,Mobilint-ARIES,0.7805883615564498,DeepX M1,0.6509041115259031,0.12968425003054673,1,11,11,4
+gate,"loss=4,speedup=0.8,floor=20",recomputed,Accuracy-first,Mobilint-ARIES,0.7693874464082516,DeepX M1,0.7100894562971699,0.05929799011108172,1,11,11,4
+gate,"loss=4,speedup=0.8,floor=20",recomputed,Latency-first,Mobilint-ARIES,0.7866389766371935,DeepX M1,0.6597976717217433,0.1268413049154502,1,11,11,4
+gate,"loss=4,speedup=0.8,floor=20",recomputed,Throughput-first,Mobilint-ARIES,0.7749365532100698,DeepX M1,0.6432133945072591,0.1317231587028107,1,11,11,4
+gate,"loss=4,speedup=0.8,floor=20",recomputed,Concurrency-first,Mobilint-ARIES,0.7805883615564498,DeepX M1,0.6509041115259031,0.12968425003054673,1,11,11,4
+gate,"loss=4,speedup=1,floor=10",recomputed,Accuracy-first,Mobilint-ARIES,0.7672220625867003,DeepX M1,0.6962257495735796,0.0709963130131207,1,11,11,4
+gate,"loss=4,speedup=1,floor=10",recomputed,Latency-first,Mobilint-ARIES,0.7823082089940908,DeepX M1,0.6409591471634517,0.1413490618306391,1,11,11,4
+gate,"loss=4,speedup=1,floor=10",recomputed,Throughput-first,Mobilint-ARIES,0.7727711693885185,DeepX M1,0.6293496877836688,0.1434214816048497,1,11,11,4
+gate,"loss=4,speedup=1,floor=10",recomputed,Concurrency-first,Mobilint-ARIES,0.7791447723420822,DeepX M1,0.6364764551916576,0.1426683171504246,1,11,11,4
+gate,"loss=4,speedup=1,floor=20",recomputed,Accuracy-first,Mobilint-ARIES,0.7672220625867003,DeepX M1,0.6962257495735796,0.0709963130131207,1,11,11,4
+gate,"loss=4,speedup=1,floor=20",recomputed,Latency-first,Mobilint-ARIES,0.7823082089940908,DeepX M1,0.6409591471634517,0.1413490618306391,1,11,11,4
+gate,"loss=4,speedup=1,floor=20",recomputed,Throughput-first,Mobilint-ARIES,0.7727711693885185,DeepX M1,0.6293496877836688,0.1434214816048497,1,11,11,4
+gate,"loss=4,speedup=1,floor=20",recomputed,Concurrency-first,Mobilint-ARIES,0.7791447723420822,DeepX M1,0.6364764551916576,0.1426683171504246,1,11,11,4
+gate,"loss=4,speedup=1.2,floor=10",recomputed,Accuracy-first,Mobilint-ARIES,0.7651788533101331,DeepX M1,0.682642730319474,0.08253612299065916,1,11,11,4
+gate,"loss=4,speedup=1.2,floor=10",recomputed,Latency-first,Mobilint-ARIES,0.7782217904409563,DeepX M1,0.6226819975441291,0.15553979289682718,1,11,11,4
+gate,"loss=4,speedup=1.2,floor=10",recomputed,Throughput-first,Mobilint-ARIES,0.7707279601119514,DeepX M1,0.6157666685295632,0.15496129158238825,1,11,11,4
+gate,"loss=4,speedup=1.2,floor=10",recomputed,Concurrency-first,Mobilint-ARIES,0.7777826328243709,DeepX M1,0.6222359238370687,0.15554670898730216,1,11,11,4
+gate,"loss=4,speedup=1.2,floor=15",recomputed,Accuracy-first,Mobilint-ARIES,0.7651788533101331,DeepX M1,0.682642730319474,0.08253612299065916,1,11,11,4
+gate,"loss=4,speedup=1.2,floor=15",recomputed,Latency-first,Mobilint-ARIES,0.7782217904409563,DeepX M1,0.6226819975441291,0.15553979289682718,1,11,11,4
+gate,"loss=4,speedup=1.2,floor=15",recomputed,Throughput-first,Mobilint-ARIES,0.7707279601119514,DeepX M1,0.6157666685295632,0.15496129158238825,1,11,11,4
+gate,"loss=4,speedup=1.2,floor=15",recomputed,Concurrency-first,Mobilint-ARIES,0.7777826328243709,DeepX M1,0.6222359238370687,0.15554670898730216,1,11,11,4
+gate,"loss=4,speedup=1.2,floor=20",recomputed,Accuracy-first,Mobilint-ARIES,0.7651788533101331,DeepX M1,0.682642730319474,0.08253612299065916,1,11,11,4
+gate,"loss=4,speedup=1.2,floor=20",recomputed,Latency-first,Mobilint-ARIES,0.7782217904409563,DeepX M1,0.6226819975441291,0.15553979289682718,1,11,11,4
+gate,"loss=4,speedup=1.2,floor=20",recomputed,Throughput-first,Mobilint-ARIES,0.7707279601119514,DeepX M1,0.6157666685295632,0.15496129158238825,1,11,11,4
+gate,"loss=4,speedup=1.2,floor=20",recomputed,Concurrency-first,Mobilint-ARIES,0.7777826328243709,DeepX M1,0.6222359238370687,0.15554670898730216,1,11,11,4
+gate,"loss=6,speedup=0.8,floor=10",recomputed,Accuracy-first,Mobilint-ARIES,0.7896115579550366,DeepX M1,0.703892190995987,0.08571936695904958,1,13,13,5
+gate,"loss=6,speedup=0.8,floor=10",recomputed,Latency-first,Mobilint-ARIES,0.8024685869877928,DeepX M1,0.6481059022912705,0.15436268469652226,1,13,13,5
+gate,"loss=6,speedup=0.8,floor=10",recomputed,Throughput-first,Mobilint-ARIES,0.7908148654049002,DeepX M1,0.6297718814708806,0.1610429839340196,1,13,13,5
+gate,"loss=6,speedup=0.8,floor=10",recomputed,Concurrency-first,Mobilint-ARIES,0.8010519528394321,DeepX M1,0.6354766675138297,0.1655752853256024,1,13,13,5
+gate,"loss=6,speedup=0.8,floor=15",recomputed,Accuracy-first,Mobilint-ARIES,0.7896115579550366,DeepX M1,0.703892190995987,0.08571936695904958,1,13,13,5
+gate,"loss=6,speedup=0.8,floor=15",recomputed,Latency-first,Mobilint-ARIES,0.8024685869877928,DeepX M1,0.6481059022912705,0.15436268469652226,1,13,13,5
+gate,"loss=6,speedup=0.8,floor=15",recomputed,Throughput-first,Mobilint-ARIES,0.7908148654049002,DeepX M1,0.6297718814708806,0.1610429839340196,1,13,13,5
+gate,"loss=6,speedup=0.8,floor=15",recomputed,Concurrency-first,Mobilint-ARIES,0.8010519528394321,DeepX M1,0.6354766675138297,0.1655752853256024,1,13,13,5
+gate,"loss=6,speedup=0.8,floor=20",recomputed,Accuracy-first,Mobilint-ARIES,0.7896115579550366,DeepX M1,0.703892190995987,0.08571936695904958,1,13,13,5
+gate,"loss=6,speedup=0.8,floor=20",recomputed,Latency-first,Mobilint-ARIES,0.8024685869877928,DeepX M1,0.6481059022912705,0.15436268469652226,1,13,13,5
+gate,"loss=6,speedup=0.8,floor=20",recomputed,Throughput-first,Mobilint-ARIES,0.7908148654049002,DeepX M1,0.6297718814708806,0.1610429839340196,1,13,13,5
+gate,"loss=6,speedup=0.8,floor=20",recomputed,Concurrency-first,Mobilint-ARIES,0.8010519528394321,DeepX M1,0.6354766675138297,0.1655752853256024,1,13,13,5
+gate,"loss=6,speedup=1,floor=10",recomputed,Accuracy-first,Mobilint-ARIES,0.78731823368595,DeepX M1,0.689900285453498,0.09741794823245198,1,13,13,5
+gate,"loss=6,speedup=1,floor=10",recomputed,Latency-first,Mobilint-ARIES,0.7978819384496195,DeepX M1,0.6290109800951814,0.1688709583544381,1,13,13,5
+gate,"loss=6,speedup=1,floor=10",recomputed,Throughput-first,Mobilint-ARIES,0.7885215411358135,DeepX M1,0.6157799759283916,0.1727415652074219,1,13,13,5
+gate,"loss=6,speedup=1,floor=10",recomputed,Concurrency-first,Mobilint-ARIES,0.7995230699933744,DeepX M1,0.6209635453003184,0.17855952469305603,1,13,13,5
+gate,"loss=6,speedup=1,floor=15",recomputed,Accuracy-first,Mobilint-ARIES,0.78731823368595,DeepX M1,0.689900285453498,0.09741794823245198,1,13,13,5
+gate,"loss=6,speedup=1,floor=15",recomputed,Latency-first,Mobilint-ARIES,0.7978819384496195,DeepX M1,0.6290109800951814,0.1688709583544381,1,13,13,5
+gate,"loss=6,speedup=1,floor=15",recomputed,Throughput-first,Mobilint-ARIES,0.7885215411358135,DeepX M1,0.6157799759283916,0.1727415652074219,1,13,13,5
+gate,"loss=6,speedup=1,floor=15",recomputed,Concurrency-first,Mobilint-ARIES,0.7995230699933744,DeepX M1,0.6209635453003184,0.17855952469305603,1,13,13,5
+gate,"loss=6,speedup=1,floor=20",recomputed,Accuracy-first,Mobilint-ARIES,0.78731823368595,DeepX M1,0.689900285453498,0.09741794823245198,1,13,13,5
+gate,"loss=6,speedup=1,floor=20",recomputed,Latency-first,Mobilint-ARIES,0.7978819384496195,DeepX M1,0.6290109800951814,0.1688709583544381,1,13,13,5
+gate,"loss=6,speedup=1,floor=20",recomputed,Throughput-first,Mobilint-ARIES,0.7885215411358135,DeepX M1,0.6157799759283916,0.1727415652074219,1,13,13,5
+gate,"loss=6,speedup=1,floor=20",recomputed,Concurrency-first,Mobilint-ARIES,0.7995230699933744,DeepX M1,0.6209635453003184,0.17855952469305603,1,13,13,5
+gate,"loss=6,speedup=1.2,floor=10",recomputed,Accuracy-first,Mobilint-ARIES,0.7851543025739971,DeepX M1,0.6761963005703837,0.10895800200361339,1,13,13,5
+gate,"loss=6,speedup=1.2,floor=10",recomputed,Latency-first,Mobilint-ARIES,0.7935540762257138,DeepX M1,0.6104918992178416,0.1830621770078722,1,13,13,5
+gate,"loss=6,speedup=1.2,floor=10",recomputed,Throughput-first,Mobilint-ARIES,0.7863576100238608,DeepX M1,0.6020759910452773,0.18428161897858353,1,13,13,5
+gate,"loss=6,speedup=1.2,floor=10",recomputed,Concurrency-first,Mobilint-ARIES,0.7980804492520724,DeepX M1,0.606642370193057,0.19143807905901544,1,13,13,5
+gate,"loss=6,speedup=1.2,floor=15",recomputed,Accuracy-first,Mobilint-ARIES,0.7851543025739971,DeepX M1,0.6761963005703837,0.10895800200361339,1,13,13,5
+gate,"loss=6,speedup=1.2,floor=15",recomputed,Latency-first,Mobilint-ARIES,0.7935540762257138,DeepX M1,0.6104918992178416,0.1830621770078722,1,13,13,5
+gate,"loss=6,speedup=1.2,floor=15",recomputed,Throughput-first,Mobilint-ARIES,0.7863576100238608,DeepX M1,0.6020759910452773,0.18428161897858353,1,13,13,5
+gate,"loss=6,speedup=1.2,floor=15",recomputed,Concurrency-first,Mobilint-ARIES,0.7980804492520724,DeepX M1,0.606642370193057,0.19143807905901544,1,13,13,5
+gate,"loss=6,speedup=1.2,floor=20",recomputed,Accuracy-first,Mobilint-ARIES,0.7851543025739971,DeepX M1,0.6761963005703837,0.10895800200361339,1,13,13,5
+gate,"loss=6,speedup=1.2,floor=20",recomputed,Latency-first,Mobilint-ARIES,0.7935540762257138,DeepX M1,0.6104918992178416,0.1830621770078722,1,13,13,5
+gate,"loss=6,speedup=1.2,floor=20",recomputed,Throughput-first,Mobilint-ARIES,0.7863576100238608,DeepX M1,0.6020759910452773,0.18428161897858353,1,13,13,5
+gate,"loss=6,speedup=1.2,floor=20",recomputed,Concurrency-first,Mobilint-ARIES,0.7980804492520724,DeepX M1,0.606642370193057,0.19143807905901544,1,13,13,5
+omit_stack,Mobilint-ARIES,fixed,Accuracy-first,DeepX M1,0.6962257495735796,Hailo-8,0.5018006396941661,0.19442510987941353,0,11,11,4
+omit_stack,Mobilint-ARIES,recomputed,Accuracy-first,DeepX M1,0.7539278076520153,Hailo-8,0.5537396394929958,0.20018816815901952,0,14,14,5
+omit_stack,Mobilint-ARIES,fixed,Latency-first,DeepX M1,0.6409591471634517,Hailo-8,0.4996953706245634,0.14126377653888833,0,11,11,4
+omit_stack,Mobilint-ARIES,recomputed,Latency-first,DeepX M1,0.7155868221581556,Hailo-8,0.5625765625780198,0.1530102595801358,0,14,14,5
+omit_stack,Mobilint-ARIES,fixed,Throughput-first,DeepX M1,0.6293496877836688,Hailo-8,0.48016043468300207,0.14918925310066677,0,11,11,4
+omit_stack,Mobilint-ARIES,recomputed,Throughput-first,DeepX M1,0.6967719448078513,Hailo-8,0.5361965149962491,0.16057542981160222,0,14,14,5
+omit_stack,Mobilint-ARIES,fixed,Concurrency-first,DeepX M1,0.6364764551916576,Hailo-8,0.5000708095629796,0.13640564562867807,0,11,11,4
+omit_stack,Mobilint-ARIES,recomputed,Concurrency-first,DeepX M1,0.6930100854217556,Hailo-8,0.5493291409532621,0.14368094446849344,0,14,14,5
+omit_stack,DeepX M1,fixed,Accuracy-first,Mobilint-ARIES,0.7672220625867003,Hailo-8,0.5018006396941661,0.26542142289253423,1,11,11,4
+omit_stack,DeepX M1,recomputed,Accuracy-first,Mobilint-ARIES,0.7672220625867003,Hailo-8,0.5018006396941661,0.26542142289253423,1,11,11,4
+omit_stack,DeepX M1,fixed,Latency-first,Mobilint-ARIES,0.7823082089940908,Hailo-8,0.4996953706245634,0.28261283836952744,1,11,11,4
+omit_stack,DeepX M1,recomputed,Latency-first,Mobilint-ARIES,0.7823082089940908,Hailo-8,0.4996953706245634,0.28261283836952744,1,11,11,4
+omit_stack,DeepX M1,fixed,Throughput-first,Mobilint-ARIES,0.7727711693885185,Hailo-8,0.48016043468300207,0.29261073470551646,1,11,11,4
+omit_stack,DeepX M1,recomputed,Throughput-first,Mobilint-ARIES,0.7727711693885185,Hailo-8,0.48016043468300207,0.29261073470551646,1,11,11,4
+omit_stack,DeepX M1,fixed,Concurrency-first,Mobilint-ARIES,0.7791447723420822,Hailo-8,0.5000708095629796,0.2790739627791027,1,11,11,4
+omit_stack,DeepX M1,recomputed,Concurrency-first,Mobilint-ARIES,0.7791447723420822,Hailo-8,0.5000708095629796,0.2790739627791027,1,11,11,4
+omit_stack,Hailo-8,fixed,Accuracy-first,Mobilint-ARIES,0.7672220625867003,DeepX M1,0.6962257495735796,0.0709963130131207,1,11,11,4
+omit_stack,Hailo-8,recomputed,Accuracy-first,Mobilint-ARIES,0.74285792323316,DeepX M1,0.665938766270255,0.07691915696290508,1,16,16,4
+omit_stack,Hailo-8,fixed,Latency-first,Mobilint-ARIES,0.7823082089940908,DeepX M1,0.6409591471634517,0.1413490618306391,1,11,11,4
+omit_stack,Hailo-8,recomputed,Latency-first,Mobilint-ARIES,0.7588742223719028,DeepX M1,0.6059926969987321,0.15288152537317068,1,16,16,4
+omit_stack,Hailo-8,fixed,Throughput-first,Mobilint-ARIES,0.7727711693885185,DeepX M1,0.6293496877836688,0.1434214816048497,1,11,11,4
+omit_stack,Hailo-8,recomputed,Throughput-first,Mobilint-ARIES,0.7522848173674256,DeepX M1,0.594211559359797,0.15807325800762861,1,16,16,4
+omit_stack,Hailo-8,fixed,Concurrency-first,Mobilint-ARIES,0.7791447723420822,DeepX M1,0.6364764551916576,0.1426683171504246,1,11,11,4
+omit_stack,Hailo-8,recomputed,Concurrency-first,Mobilint-ARIES,0.7643487934873912,DeepX M1,0.608075137694291,0.15627365579310015,1,16,16,4

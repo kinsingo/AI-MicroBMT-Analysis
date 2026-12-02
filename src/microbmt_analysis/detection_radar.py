@@ -1,8 +1,6 @@
 """Reproduce the manuscript's object-detection throughput radar Figure.
 
-Missing deployments remain missing in the exported numeric data.  They are
-mapped to the radial origin only while rendering, as declared by the Figure
-caption; Single-Stream measurements are never substituted for missing Offline
+Missing deployments remain missing in the exported numeric data.  They appear as gaps in the plotted curves; Single-Stream measurements are never substituted for missing Offline
 measurements.
 """
 
@@ -25,22 +23,9 @@ import pandas as pd
 
 
 FAMILIES = ("yolov5", "yolov7", "yolov8", "yolov9", "yolov10", "yolo11", "yolo12")
-DEVICES = (
-    "Apple M4 CPU",
-    "Apple M4 ANE",
-    "Mobilint-ARIES",
-    "DeepX M1",
-    "Hailo-8",
-    "RTX PRO 6000 Max-Q",
-)
-COLORS = {
-    "Apple M4 CPU": "#9467bd",
-    "Apple M4 ANE": "#d62728",
-    "Mobilint-ARIES": "#2ca02c",
-    "DeepX M1": "#ff7f0e",
-    "Hailo-8": "#1f77b4",
-    "RTX PRO 6000 Max-Q": "#e377c2",
-}
+from .config import BASELINE_DEVICE, ACCELERATOR_COLORS as COLORS, PAPER_CONFIG
+
+DEVICES = tuple(PAPER_CONFIG["detection"]["cohort_devices"])
 MODEL_SUFFIXES = (
     "_opset12_bgr2rgb_normalized_quantized_model_compiled",
     "_bgr2rgb_normalized_quantized_model_compiled",
@@ -118,7 +103,7 @@ def _read_inputs(data_dir: Path, scenario: str) -> tuple[pd.DataFrame, list[dict
             }
         )
     combined = pd.concat(frames, ignore_index=True)
-    selected = combined[combined["accelerator_type"].isin(DEVICES)].copy()
+    selected = combined[combined["accelerator_type"].isin((*DEVICES, BASELINE_DEVICE))].copy()
     if selected.duplicated(["accelerator_type", "normalized_model"]).any():
         duplicate = selected.loc[
             selected.duplicated(["accelerator_type", "normalized_model"], keep=False),
@@ -130,9 +115,14 @@ def _read_inputs(data_dir: Path, scenario: str) -> tuple[pd.DataFrame, list[dict
 
 def _build_long_data(single: pd.DataFrame, offline: pd.DataFrame) -> tuple[pd.DataFrame, list[str]]:
     cpu_models = set(
-        single.loc[single["accelerator_type"].eq("Apple M4 CPU"), "normalized_model"]
-    ) & set(offline.loc[offline["accelerator_type"].eq("Apple M4 CPU"), "normalized_model"])
-    models = sorted(cpu_models)
+        single.loc[single["accelerator_type"].eq(BASELINE_DEVICE), "normalized_model"]
+    ) & set(offline.loc[offline["accelerator_type"].eq(BASELINE_DEVICE), "normalized_model"])
+    def model_order(model):
+        family = next(name for name in FAMILIES if model.startswith(name))
+        size = model[len(family):].rstrip("u")
+        return FAMILIES.index(family), ("", "t", "n", "s", "m", "x").index(size)
+
+    models = sorted(cpu_models, key=model_order)
     if len(models) != 20:
         raise DetectionRadarError(f"Expected the 20-model CPU reference set, found {len(models)}")
 
@@ -181,7 +171,7 @@ def _build_long_data(single: pd.DataFrame, offline: pd.DataFrame) -> tuple[pd.Da
         np.log10(long["throughput_original"] + 1.0) * (100.0 / max_log),
         np.nan,
     )
-    long["plot_radius"] = long["throughput_scaled"].fillna(0.0)
+    long["plot_radius"] = long["throughput_scaled"]
     if len(long) != 2 * len(DEVICES) * len(models):
         raise DetectionRadarError(f"Unexpected long-data size: {len(long)}")
     return long, models
@@ -190,51 +180,43 @@ def _build_long_data(single: pd.DataFrame, offline: pd.DataFrame) -> tuple[pd.Da
 def _plot(long: pd.DataFrame, models: list[str], output: Path) -> None:
     angles = np.linspace(0, 2 * np.pi, len(models), endpoint=False).tolist()
     closed_angles = angles + angles[:1]
-    figure = plt.figure(figsize=(14.4, 2423 / 300), dpi=300)
-    axes = [figure.add_subplot(121, projection="polar"), figure.add_subplot(122, projection="polar")]
-
-    for axis, scenario, title in zip(
-        axes,
-        ("Single-Stream", "Offline"),
-        ("(a) Single-Stream Throughput", "(b) Offline Throughput"),
-    ):
+    figure, axes = plt.subplots(2, 1, subplot_kw={"projection": "polar"}, figsize=(3.8, 5.9))
+    max_log = np.log10(1 + long["throughput_original"].max())
+    ticks = [value for value in (1, 3, 10, 30, 100, 300, 1000) if np.log10(1 + value) < max_log]
+    for axis, scenario in zip(axes, ("Single-Stream", "Offline")):
         subset = long[long["scenario"].eq(scenario)]
         for device in DEVICES:
             indexed = subset[subset["accelerator"].eq(device)].set_index("model")
-            values = [float(indexed.loc[model, "plot_radius"]) for model in models]
-            values += values[:1]
-            axis.plot(closed_angles, values, "o-", linewidth=2, markersize=3, label=device, color=COLORS[device])
-            axis.fill(closed_angles, values, alpha=0.15, color=COLORS[device])
+            values = indexed.loc[models, "plot_radius"].to_list()
+            axis.plot(closed_angles, values + values[:1], marker="o", linewidth=1,
+                      markersize=1.8, label=device, color=COLORS[device])
         axis.set_theta_offset(np.pi / 2)
         axis.set_theta_direction(-1)
-        axis.set_xticks(angles)
-        axis.set_xticklabels(models, fontsize=8)
+        axis.set_xticks(angles, labels=[])
+        for angle, model in zip(angles, models):
+            rotation = 90 - np.degrees(angle)
+            flip = np.cos(np.radians(rotation)) < -1e-8
+            axis.text(angle, 104, model, fontsize=6.8, rotation=rotation + (180 if flip else 0),
+                      rotation_mode="anchor", va="center", ha="right" if flip else "left")
         axis.set_ylim(0, 100)
-        axis.set_yticks([20, 40, 60, 80, 100])
-        axis.set_yticklabels(["20", "40", "60", "80", "100"], fontsize=8)
-        axis.set_title(title, fontsize=13, fontweight="bold", pad=15)
-
-    handles, labels = axes[0].get_legend_handles_labels()
-    figure.legend(
-        handles,
-        labels,
-        loc="upper center",
-        bbox_to_anchor=(0.5, 0.985),
-        ncol=3,
-        fontsize=11,
-        frameon=True,
-    )
-    figure.subplots_adjust(left=0.04, right=0.98, bottom=0.04, top=0.82, wspace=0.26)
-    output.parent.mkdir(parents=True, exist_ok=True)
-    figure.savefig(output, dpi=300, facecolor="white")
+        axis.set_yticks([100 * np.log10(1 + value) / max_log for value in ticks],
+                        labels=[str(value) for value in ticks], fontsize=6.5)
+        axis.grid(linewidth=.45, alpha=.7)
+    figure.text(.035, .93, "(a) Single-Stream", fontsize=9, va="top")
+    figure.text(.035, .44, "(b) Offline", fontsize=9, va="top")
+    figure.legend(*axes[0].get_legend_handles_labels(), loc="upper center", ncol=3,
+                  frameon=False, fontsize=7.8, columnspacing=1)
+    figure.subplots_adjust(left=.14, right=.86, bottom=.080, top=.855, hspace=.66)
+    figure.savefig(output, dpi=400, facecolor="white")
     plt.close(figure)
 
 
-def run(repo_root: Path) -> list[Path]:
+def run(repo_root: Path, artifact_root: Path | None = None) -> list[Path]:
     data_dir = repo_root / "data" / "detection" / "base"
-    figure_dir = repo_root / "artifacts" / "figures"
-    derived_dir = repo_root / "artifacts" / "derived" / "detection_radar"
-    audit_dir = repo_root / "artifacts" / "audits"
+    artifact_root = artifact_root or repo_root / "artifacts" / "revision"
+    figure_dir = artifact_root / "figures"
+    derived_dir = artifact_root / "detection_radar"
+    audit_dir = artifact_root / "audits"
     figure_dir.mkdir(parents=True, exist_ok=True)
     derived_dir.mkdir(parents=True, exist_ok=True)
     audit_dir.mkdir(parents=True, exist_ok=True)
@@ -263,7 +245,7 @@ def run(repo_root: Path) -> list[Path]:
         "devices": list(DEVICES),
         "scaling": "100 * log10(throughput + 1) / global_max_log10",
         "missing_measurements": missing[["scenario", "accelerator", "model"]].to_dict("records"),
-        "missing_policy": "NA in numeric data; radial origin only in the visualization",
+        "missing_policy": "NA in numeric data; gap in the plotted curve",
         "offline_fallback_used": False,
         "input_sources": single_sources + offline_sources,
     }

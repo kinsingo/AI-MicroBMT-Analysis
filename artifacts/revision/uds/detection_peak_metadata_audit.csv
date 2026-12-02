@@ -1,0 +1,4 @@
+Device,VendorPeakTOPS,ReportedPrecision,Sparsity,Source,SourceURL
+Mobilint-ARIES,80.0,INT8,dense,ARIES MLA100,https://www.mobilint.com/products/aries/mla100-pcie-card
+DeepX M1,25.0,INT8,,DX-M1,https://deepx.ai/products/dx-m1/
+Hailo-8,26.0,INT8,,Hailo-8,https://hailo.ai/hailo-files/hailo-8-m-2-key-m-et-datasheet-en/

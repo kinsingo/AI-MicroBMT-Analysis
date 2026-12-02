@@ -5,12 +5,15 @@ Object Detection,Single-Stream,62.07860184,33.43457043,Mobilint-ARIES,yolo12s
 Object Detection,Single-Stream,62.30085373,127.8193482,DeepX M1,yolo12s
 Object Detection,Single-Stream,55.4330101,73.25014633,DeepX M1,yolo12n
 Object Detection,Single-Stream,66.80801392,180.0320085,DeepX M1,yolo12m
-Object Detection,Single-Stream,62.78076935,52.47888634,Apple M4 ANE,yolo12s
-Object Detection,Single-Stream,55.77677917,37.11206408,Apple M4 ANE,yolo12n
-Object Detection,Single-Stream,67.24602509,88.93245205,Apple M4 ANE,yolo12m
-Object Detection,Single-Stream,62.77750778,143.7807615,Apple M4 CPU,yolo12s
-Object Detection,Single-Stream,55.77432632,61.65644764,Apple M4 CPU,yolo12n
-Object Detection,Single-Stream,67.24850464,332.3498842,Apple M4 CPU,yolo12m
-Object Detection,Single-Stream,62.77745819,9.554023825,RTX PRO 6000 Max-Q,yolo12s
-Object Detection,Single-Stream,55.77431488,7.001922232,RTX PRO 6000 Max-Q,yolo12n
-Object Detection,Single-Stream,67.24837494,15.87897827,RTX PRO 6000 Max-Q,yolo12m
+Object Detection,Single-Stream,62.77750778,143.7807615,Apple M4 ANE (CPU),yolo12s
+Object Detection,Single-Stream,55.77432632,61.65644764,Apple M4 ANE (CPU),yolo12n
+Object Detection,Single-Stream,67.24850464,332.3498842,Apple M4 ANE (CPU),yolo12m
+Object Detection,Single-Stream,62.77745819,397.2335193,DeepX M1 (CPU),yolo12s
+Object Detection,Single-Stream,55.77431488,179.4571805,DeepX M1 (CPU),yolo12n
+Object Detection,Single-Stream,67.24843597,1058.526765,DeepX M1 (CPU),yolo12m
+Object Detection,Single-Stream,62.77745819,612.6867759,Hailo-8 (CPU),yolo12s
+Object Detection,Single-Stream,55.77433014,269.2525073,Hailo-8 (CPU),yolo12n
+Object Detection,Single-Stream,67.24842834,1540.086073,Hailo-8 (CPU),yolo12m
+Object Detection,Single-Stream,62.7775116,67.91715024,Mobilint-ARIES (CPU),yolo12s
+Object Detection,Single-Stream,55.7743187,30.58837902,Mobilint-ARIES (CPU),yolo12n
+Object Detection,Single-Stream,67.24843597,157.3984658,Mobilint-ARIES (CPU),yolo12m

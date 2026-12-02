@@ -1,0 +1,32 @@
+{
+  "activation_order": [
+    "ELU",
+    "GELU",
+    "HARDSWISH",
+    "LEAKYRELU",
+    "MISH",
+    "PRELU",
+    "RELU",
+    "RELU6",
+    "SELU",
+    "SILU"
+  ],
+  "formulae": {
+    "relative_accuracy_drop_pct": "100 * (CPU accuracy - deployment-target accuracy) / CPU accuracy",
+    "speedup": "CPU latency / deployment-target latency"
+  },
+  "models": [
+    "MobileNetV2",
+    "ResNet18"
+  ],
+  "npu_targets": [
+    "Mobilint-ARIES",
+    "DeepX M1",
+    "Hailo-8",
+    "Qualcomm QCS6490",
+    "NVIDIA Jetson Orin Nano",
+    "Apple M4 ANE (INT8)"
+  ],
+  "quality_rows": 116,
+  "speedup_rows": 116
+}

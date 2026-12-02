@@ -1,0 +1,73 @@
+task,scenario,query_samples,accuracy,samples_per_second,accelerator_type,benchmark_model
+Image Classification,Multi-Stream,8,77.02,816.9985645,DeepX M1,resnet50_w1_0
+Image Classification,Multi-Stream,8,79.11,495.5963439,DeepX M1,resnet101_w1_0
+Image Classification,Multi-Stream,8,68.28,2387.366272,DeepX M1,mobilenetv2_w1_0
+Image Classification,Multi-Stream,4,77.02,638.6989867,DeepX M1,resnet50_w1_0
+Image Classification,Multi-Stream,4,79.11,384.0597637,DeepX M1,resnet101_w1_0
+Image Classification,Multi-Stream,4,68.28,1720.136977,DeepX M1,mobilenetv2_w1_0
+Image Classification,Multi-Stream,3,77.02,633.6852801,DeepX M1,resnet50_w1_0
+Image Classification,Multi-Stream,3,79.11,419.650695,DeepX M1,resnet101_w1_0
+Image Classification,Multi-Stream,3,68.28,1555.901122,DeepX M1,mobilenetv2_w1_0
+Image Classification,Multi-Stream,2,77.02,467.9005761,DeepX M1,resnet50_w1_0
+Image Classification,Multi-Stream,2,79.11,313.1096701,DeepX M1,resnet101_w1_0
+Image Classification,Multi-Stream,2,68.28,1050.374781,DeepX M1,mobilenetv2_w1_0
+Image Classification,Multi-Stream,8,67.78,1365.999826,Hailo-8,mobilenetv2_w1_0
+Image Classification,Multi-Stream,8,79.21,90.13866988,Hailo-8,resnet101_w1_0
+Image Classification,Multi-Stream,8,76.94,632.4199884,Hailo-8,resnet50_w1_0
+Image Classification,Multi-Stream,4,67.78,900.4313742,Hailo-8,mobilenetv2_w1_0
+Image Classification,Multi-Stream,4,79.21,49.03229826,Hailo-8,resnet101_w1_0
+Image Classification,Multi-Stream,4,76.94,453.61372,Hailo-8,resnet50_w1_0
+Image Classification,Multi-Stream,3,67.78,811.6255858,Hailo-8,mobilenetv2_w1_0
+Image Classification,Multi-Stream,3,79.21,36.89730906,Hailo-8,resnet101_w1_0
+Image Classification,Multi-Stream,3,76.94,406.7132401,Hailo-8,resnet50_w1_0
+Image Classification,Multi-Stream,2,67.78,708.8608331,Hailo-8,mobilenetv2_w1_0
+Image Classification,Multi-Stream,2,79.21,24.93746794,Hailo-8,resnet101_w1_0
+Image Classification,Multi-Stream,2,76.94,353.7578503,Hailo-8,resnet50_w1_0
+Image Classification,Multi-Stream,8,79.24,1012.132699,Mobilint-ARIES,resnet101_w1_0
+Image Classification,Multi-Stream,8,76.83,1546.270293,Mobilint-ARIES,resnet50_w1_0
+Image Classification,Multi-Stream,8,67.57,4588.956539,Mobilint-ARIES,mobilenetv2_w1_0
+Image Classification,Multi-Stream,4,67.57,2671.864855,Mobilint-ARIES,mobilenetv2_w1_0
+Image Classification,Multi-Stream,4,76.83,1170.24969,Mobilint-ARIES,resnet50_w1_0
+Image Classification,Multi-Stream,4,79.24,837.2338,Mobilint-ARIES,resnet101_w1_0
+Image Classification,Multi-Stream,3,67.57,2147.988837,Mobilint-ARIES,mobilenetv2_w1_0
+Image Classification,Multi-Stream,3,76.83,1027.591809,Mobilint-ARIES,resnet50_w1_0
+Image Classification,Multi-Stream,3,79.24,757.7992797,Mobilint-ARIES,resnet101_w1_0
+Image Classification,Multi-Stream,2,67.57,1651.211753,Mobilint-ARIES,mobilenetv2_w1_0
+Image Classification,Multi-Stream,2,79.24,588.5778077,Mobilint-ARIES,resnet101_w1_0
+Image Classification,Multi-Stream,2,76.83,808.8569886,Mobilint-ARIES,resnet50_w1_0
+Image Classification,Multi-Stream,8,79.26,173.0064691,Qualcomm QCS6490,resnet101_w1_0
+Image Classification,Multi-Stream,8,76.62,256.1500908,Qualcomm QCS6490,resnet50_w1_0
+Image Classification,Multi-Stream,8,68.14,543.8710878,Qualcomm QCS6490,mobilenetv2_w1_0
+Image Classification,Multi-Stream,4,79.26,168.2496011,Qualcomm QCS6490,resnet101_w1_0
+Image Classification,Multi-Stream,4,76.62,267.2096767,Qualcomm QCS6490,resnet50_w1_0
+Image Classification,Multi-Stream,4,68.14,526.6564883,Qualcomm QCS6490,mobilenetv2_w1_0
+Image Classification,Multi-Stream,3,79.26,165.3661594,Qualcomm QCS6490,resnet101_w1_0
+Image Classification,Multi-Stream,3,76.62,256.7988344,Qualcomm QCS6490,resnet50_w1_0
+Image Classification,Multi-Stream,3,68.14,474.1306099,Qualcomm QCS6490,mobilenetv2_w1_0
+Image Classification,Multi-Stream,2,68.14,268.9396957,Qualcomm QCS6490,mobilenetv2_w1_0
+Image Classification,Multi-Stream,2,79.26,175.0629502,Qualcomm QCS6490,resnet101_w1_0
+Image Classification,Multi-Stream,2,76.62,262.4466959,Qualcomm QCS6490,resnet50_w1_0
+Image Classification,Multi-Stream,8,79.26,1122.452527,Apple M4 ANE (INT8),resnet101_w1_0
+Image Classification,Multi-Stream,8,76.81,1641.855111,Apple M4 ANE (INT8),resnet50_w1_0
+Image Classification,Multi-Stream,8,66.98,3478.678013,Apple M4 ANE (INT8),mobilenetv2_w1_0
+Image Classification,Multi-Stream,4,79.26,1096.308651,Apple M4 ANE (INT8),resnet101_w1_0
+Image Classification,Multi-Stream,4,76.81,1584.766267,Apple M4 ANE (INT8),resnet50_w1_0
+Image Classification,Multi-Stream,4,66.98,3231.178535,Apple M4 ANE (INT8),mobilenetv2_w1_0
+Image Classification,Multi-Stream,3,79.26,1077.104632,Apple M4 ANE (INT8),resnet101_w1_0
+Image Classification,Multi-Stream,3,76.81,1540.35914,Apple M4 ANE (INT8),resnet50_w1_0
+Image Classification,Multi-Stream,3,66.98,3062.090332,Apple M4 ANE (INT8),mobilenetv2_w1_0
+Image Classification,Multi-Stream,2,79.26,1041.773164,Apple M4 ANE (INT8),resnet101_w1_0
+Image Classification,Multi-Stream,2,76.81,1476.80813,Apple M4 ANE (INT8),resnet50_w1_0
+Image Classification,Multi-Stream,2,66.98,2873.679487,Apple M4 ANE (INT8),mobilenetv2_w1_0
+Image Classification,Multi-Stream,8,76.87,590.5854729,NVIDIA Jetson Orin Nano,resnet50_w1_0
+Image Classification,Multi-Stream,8,78.8,448.6568171,NVIDIA Jetson Orin Nano,resnet101_w1_0
+Image Classification,Multi-Stream,8,67.46,1062.992389,NVIDIA Jetson Orin Nano,mobilenetv2_w1_0
+Image Classification,Multi-Stream,4,78.8,420.876569,NVIDIA Jetson Orin Nano,resnet101_w1_0
+Image Classification,Multi-Stream,4,76.87,547.0878561,NVIDIA Jetson Orin Nano,resnet50_w1_0
+Image Classification,Multi-Stream,4,67.46,1001.178947,NVIDIA Jetson Orin Nano,mobilenetv2_w1_0
+Image Classification,Multi-Stream,3,78.8,385.991782,NVIDIA Jetson Orin Nano,resnet101_w1_0
+Image Classification,Multi-Stream,3,76.87,517.1497516,NVIDIA Jetson Orin Nano,resnet50_w1_0
+Image Classification,Multi-Stream,3,67.46,869.9129299,NVIDIA Jetson Orin Nano,mobilenetv2_w1_0
+Image Classification,Multi-Stream,2,78.8,358.0118005,NVIDIA Jetson Orin Nano,resnet101_w1_0
+Image Classification,Multi-Stream,2,76.87,479.5083191,NVIDIA Jetson Orin Nano,resnet50_w1_0
+Image Classification,Multi-Stream,2,67.46,716.6010101,NVIDIA Jetson Orin Nano,mobilenetv2_w1_0

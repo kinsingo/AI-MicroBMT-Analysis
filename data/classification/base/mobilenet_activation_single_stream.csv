@@ -1,48 +1,38 @@
 task,scenario,accuracy,sample_latency_average,accelerator_type,benchmark_model
-Image Classification,Single-Stream,69.57,0.686481421,Apple M4 ANE,mobilenetv2_silu_w1_0
-Image Classification,Single-Stream,62.68,12.39139497,Apple M4 ANE,mobilenetv2_selu_w1_0
-Image Classification,Single-Stream,67.71,0.446432129,Apple M4 ANE,mobilenetv2_relu6_w1_0
-Image Classification,Single-Stream,67.83,0.401711682,Apple M4 ANE,mobilenetv2_relu_w1_0
-Image Classification,Single-Stream,68.67,0.407435839,Apple M4 ANE,mobilenetv2_prelu_w1_0
-Image Classification,Single-Stream,69.8,26.25819965,Apple M4 ANE,mobilenetv2_mish_w1_0
-Image Classification,Single-Stream,68.38,0.407658383,Apple M4 ANE,mobilenetv2_leakyrelu_w1_0
-Image Classification,Single-Stream,69.09,0.8142387870000001,Apple M4 ANE,mobilenetv2_hardswish_w1_0
-Image Classification,Single-Stream,70.46,25.11034689,Apple M4 ANE,mobilenetv2_gelu_w1_0
-Image Classification,Single-Stream,65.84,12.21037059,Apple M4 ANE,mobilenetv2_elu_w1_0
-Image Classification,Single-Stream,69.57,9.802363386,Apple M4 CPU,mobilenetv2_silu_w1_0
-Image Classification,Single-Stream,62.73,9.460095424,Apple M4 CPU,mobilenetv2_selu_w1_0
-Image Classification,Single-Stream,67.65,8.320432676,Apple M4 CPU,mobilenetv2_relu6_w1_0
-Image Classification,Single-Stream,67.81,8.290890077,Apple M4 CPU,mobilenetv2_relu_w1_0
-Image Classification,Single-Stream,68.62,8.766328158,Apple M4 CPU,mobilenetv2_prelu_w1_0
-Image Classification,Single-Stream,69.86,20.95798212,Apple M4 CPU,mobilenetv2_mish_w1_0
-Image Classification,Single-Stream,68.34,8.312819302000001,Apple M4 CPU,mobilenetv2_leakyrelu_w1_0
-Image Classification,Single-Stream,69.05,9.638785446,Apple M4 CPU,mobilenetv2_hardswish_w1_0
-Image Classification,Single-Stream,70.42,11.58524334,Apple M4 CPU,mobilenetv2_gelu_w1_0
-Image Classification,Single-Stream,65.86,9.326798826000001,Apple M4 CPU,mobilenetv2_elu_w1_0
+Image Classification,Single-Stream,69.57,9.802363386,Apple M4 ANE (CPU),mobilenetv2_silu_w1_0
+Image Classification,Single-Stream,62.73,9.460095424,Apple M4 ANE (CPU),mobilenetv2_selu_w1_0
+Image Classification,Single-Stream,67.65,8.320432676,Apple M4 ANE (CPU),mobilenetv2_relu6_w1_0
+Image Classification,Single-Stream,67.81,8.290890077,Apple M4 ANE (CPU),mobilenetv2_relu_w1_0
+Image Classification,Single-Stream,68.62,8.766328158,Apple M4 ANE (CPU),mobilenetv2_prelu_w1_0
+Image Classification,Single-Stream,69.86,20.95798212,Apple M4 ANE (CPU),mobilenetv2_mish_w1_0
+Image Classification,Single-Stream,68.34,8.312819302,Apple M4 ANE (CPU),mobilenetv2_leakyrelu_w1_0
+Image Classification,Single-Stream,69.05,9.638785446,Apple M4 ANE (CPU),mobilenetv2_hardswish_w1_0
+Image Classification,Single-Stream,70.42,11.58524334,Apple M4 ANE (CPU),mobilenetv2_gelu_w1_0
+Image Classification,Single-Stream,65.86,9.326798826,Apple M4 ANE (CPU),mobilenetv2_elu_w1_0
 Image Classification,Single-Stream,63.4,0.885117285,Mobilint-ARIES,mobilenetv2_elu_w1_0
 Image Classification,Single-Stream,61.65,0.871273669,Mobilint-ARIES,mobilenetv2_gelu_w1_0
 Image Classification,Single-Stream,63.2,0.866056989,Mobilint-ARIES,mobilenetv2_hardswish_w1_0
-Image Classification,Single-Stream,67.76,0.8709065029999999,Mobilint-ARIES,mobilenetv2_leakyrelu_w1_0
-Image Classification,Single-Stream,68.0,0.864856159,Mobilint-ARIES,mobilenetv2_mish_w1_0
-Image Classification,Single-Stream,67.16,0.8603559709999999,Mobilint-ARIES,mobilenetv2_prelu_w1_0
+Image Classification,Single-Stream,67.76,0.870906503,Mobilint-ARIES,mobilenetv2_leakyrelu_w1_0
+Image Classification,Single-Stream,68,0.864856159,Mobilint-ARIES,mobilenetv2_mish_w1_0
+Image Classification,Single-Stream,67.16,0.860355971,Mobilint-ARIES,mobilenetv2_prelu_w1_0
 Image Classification,Single-Stream,67.16,0.867001998,Mobilint-ARIES,mobilenetv2_relu_w1_0
 Image Classification,Single-Stream,66.94,0.87275592,Mobilint-ARIES,mobilenetv2_relu6_w1_0
-Image Classification,Single-Stream,36.52,0.8743202520000001,Mobilint-ARIES,mobilenetv2_selu_w1_0
+Image Classification,Single-Stream,36.52,0.874320252,Mobilint-ARIES,mobilenetv2_selu_w1_0
 Image Classification,Single-Stream,66.3,0.868540917,Mobilint-ARIES,mobilenetv2_silu_w1_0
 Image Classification,Single-Stream,67.74,1.577386467,DeepX M1,mobilenetv2_gelu_w1_0
-Image Classification,Single-Stream,58.84,1.5439542080000002,DeepX M1,mobilenetv2_hardswish_w1_0
+Image Classification,Single-Stream,58.84,1.543954208,DeepX M1,mobilenetv2_hardswish_w1_0
 Image Classification,Single-Stream,64.6,1.658994448,DeepX M1,mobilenetv2_leakyrelu_w1_0
-Image Classification,Single-Stream,66.95,1.6831436709999998,DeepX M1,mobilenetv2_mish_w1_0
+Image Classification,Single-Stream,66.95,1.683143671,DeepX M1,mobilenetv2_mish_w1_0
 Image Classification,Single-Stream,0.39,6.892138519,DeepX M1,mobilenetv2_prelu_w1_0
-Image Classification,Single-Stream,67.41,1.6509788369999998,DeepX M1,mobilenetv2_relu6_w1_0
-Image Classification,Single-Stream,67.22,1.6665623319999998,DeepX M1,mobilenetv2_relu_w1_0
+Image Classification,Single-Stream,67.41,1.650978837,DeepX M1,mobilenetv2_relu6_w1_0
+Image Classification,Single-Stream,67.22,1.666562332,DeepX M1,mobilenetv2_relu_w1_0
 Image Classification,Single-Stream,62.61,92.14313292,DeepX M1,mobilenetv2_selu_w1_0
 Image Classification,Single-Stream,67.28,1.652530724,DeepX M1,mobilenetv2_silu_w1_0
-Image Classification,Single-Stream,65.26,2.1066362080000003,Hailo-8,mobilenetv2_elu_w1_0
-Image Classification,Single-Stream,66.72,2.1047956130000003,Hailo-8,mobilenetv2_gelu_w1_0
+Image Classification,Single-Stream,65.26,2.106636208,Hailo-8,mobilenetv2_elu_w1_0
+Image Classification,Single-Stream,66.72,2.104795613,Hailo-8,mobilenetv2_gelu_w1_0
 Image Classification,Single-Stream,55.53,2.103891898,Hailo-8,mobilenetv2_hardswish_w1_0
 Image Classification,Single-Stream,67.78,2.121402656,Hailo-8,mobilenetv2_leakyrelu_w1_0
-Image Classification,Single-Stream,65.97,2.1079303940000003,Hailo-8,mobilenetv2_mish_w1_0
+Image Classification,Single-Stream,65.97,2.107930394,Hailo-8,mobilenetv2_mish_w1_0
 Image Classification,Single-Stream,68.38,6.033577647,Hailo-8,mobilenetv2_prelu_w1_0
 Image Classification,Single-Stream,67.44,2.075760929,Hailo-8,mobilenetv2_relu6_w1_0
 Image Classification,Single-Stream,67.7,2.078007402,Hailo-8,mobilenetv2_relu_w1_0
@@ -50,20 +40,80 @@ Image Classification,Single-Stream,65.78,2.104261286,Hailo-8,mobilenetv2_silu_w1
 Image Classification,Single-Stream,36.86,45.39115182,Qualcomm QCS6490,mobilenetv2_hardswish_w1_0
 Image Classification,Single-Stream,53.02,48.09085003,Qualcomm QCS6490,mobilenetv2_selu_w1_0
 Image Classification,Single-Stream,55.19,110.5390031,Qualcomm QCS6490,mobilenetv2_gelu_w1_0
-Image Classification,Single-Stream,65.7,45.47049060000001,Qualcomm QCS6490,mobilenetv2_prelu_w1_0
+Image Classification,Single-Stream,65.7,45.4704906,Qualcomm QCS6490,mobilenetv2_prelu_w1_0
 Image Classification,Single-Stream,61.16,154.073054,Qualcomm QCS6490,mobilenetv2_mish_w1_0
 Image Classification,Single-Stream,47.86,2.879035089,Qualcomm QCS6490,mobilenetv2_silu_w1_0
 Image Classification,Single-Stream,67.01,2.517316995,Qualcomm QCS6490,mobilenetv2_relu_w1_0
 Image Classification,Single-Stream,66.96,2.476821135,Qualcomm QCS6490,mobilenetv2_relu6_w1_0
 Image Classification,Single-Stream,65.29,2.810117098,Qualcomm QCS6490,mobilenetv2_leakyrelu_w1_0
 Image Classification,Single-Stream,60.3,4.354893789,Qualcomm QCS6490,mobilenetv2_elu_w1_0
-Image Classification,Single-Stream,69.57,0.936452556,RTX PRO 6000 Max-Q,mobilenetv2_silu_w1_0
-Image Classification,Single-Stream,62.73,0.9185866,RTX PRO 6000 Max-Q,mobilenetv2_selu_w1_0
-Image Classification,Single-Stream,67.65,0.930129517,RTX PRO 6000 Max-Q,mobilenetv2_relu6_w1_0
-Image Classification,Single-Stream,67.81,0.966564256,RTX PRO 6000 Max-Q,mobilenetv2_relu_w1_0
-Image Classification,Single-Stream,68.62,0.933879346,RTX PRO 6000 Max-Q,mobilenetv2_prelu_w1_0
-Image Classification,Single-Stream,69.86,1.133314315,RTX PRO 6000 Max-Q,mobilenetv2_mish_w1_0
-Image Classification,Single-Stream,68.34,0.940102234,RTX PRO 6000 Max-Q,mobilenetv2_leakyrelu_w1_0
-Image Classification,Single-Stream,69.05,1.226754663,RTX PRO 6000 Max-Q,mobilenetv2_hardswish_w1_0
-Image Classification,Single-Stream,70.42,0.918144522,RTX PRO 6000 Max-Q,mobilenetv2_gelu_w1_0
-Image Classification,Single-Stream,65.86,0.927911143,RTX PRO 6000 Max-Q,mobilenetv2_elu_w1_0
+Image Classification,Single-Stream,69.57,35.44763588,NVIDIA Jetson Orin Nano (CPU),mobilenetv2_silu_w1_0
+Image Classification,Single-Stream,62.73,46.15215449,NVIDIA Jetson Orin Nano (CPU),mobilenetv2_selu_w1_0
+Image Classification,Single-Stream,67.65,30.6168625,NVIDIA Jetson Orin Nano (CPU),mobilenetv2_relu6_w1_0
+Image Classification,Single-Stream,67.81,30.40239367,NVIDIA Jetson Orin Nano (CPU),mobilenetv2_relu_w1_0
+Image Classification,Single-Stream,68.62,33.05358124,NVIDIA Jetson Orin Nano (CPU),mobilenetv2_prelu_w1_0
+Image Classification,Single-Stream,69.86,77.0109499,NVIDIA Jetson Orin Nano (CPU),mobilenetv2_mish_w1_0
+Image Classification,Single-Stream,68.34,30.72245393,NVIDIA Jetson Orin Nano (CPU),mobilenetv2_leakyrelu_w1_0
+Image Classification,Single-Stream,69.05,40.2276375,NVIDIA Jetson Orin Nano (CPU),mobilenetv2_hardswish_w1_0
+Image Classification,Single-Stream,70.42,40.87982864,NVIDIA Jetson Orin Nano (CPU),mobilenetv2_gelu_w1_0
+Image Classification,Single-Stream,65.86,44.15541854,NVIDIA Jetson Orin Nano (CPU),mobilenetv2_elu_w1_0
+Image Classification,Single-Stream,42.57,1.767174566,NVIDIA Jetson Orin Nano,mobilenetv2_silu_w1_0
+Image Classification,Single-Stream,59.53,4.063992798,NVIDIA Jetson Orin Nano,mobilenetv2_selu_w1_0
+Image Classification,Single-Stream,66.44,1.824615288,NVIDIA Jetson Orin Nano,mobilenetv2_relu6_w1_0
+Image Classification,Single-Stream,66,1.904516066,NVIDIA Jetson Orin Nano,mobilenetv2_relu_w1_0
+Image Classification,Single-Stream,66.99,3.916803143,NVIDIA Jetson Orin Nano,mobilenetv2_prelu_w1_0
+Image Classification,Single-Stream,42.33,4.08590385,NVIDIA Jetson Orin Nano,mobilenetv2_mish_w1_0
+Image Classification,Single-Stream,64.97,3.902412318,NVIDIA Jetson Orin Nano,mobilenetv2_leakyrelu_w1_0
+Image Classification,Single-Stream,12.36,4.408671664,NVIDIA Jetson Orin Nano,mobilenetv2_hardswish_w1_0
+Image Classification,Single-Stream,40.65,4.57675915,NVIDIA Jetson Orin Nano,mobilenetv2_gelu_w1_0
+Image Classification,Single-Stream,60.23,3.951171638,NVIDIA Jetson Orin Nano,mobilenetv2_elu_w1_0
+Image Classification,Single-Stream,69.05,99.94233837,Qualcomm QCS6490 (CPU),mobilenetv2_hardswish_w1_0
+Image Classification,Single-Stream,70.42,100.2921782,Qualcomm QCS6490 (CPU),mobilenetv2_gelu_w1_0
+Image Classification,Single-Stream,67.65,75.9456785,Qualcomm QCS6490 (CPU),mobilenetv2_relu6_w1_0
+Image Classification,Single-Stream,69.86,198.8248723,Qualcomm QCS6490 (CPU),mobilenetv2_mish_w1_0
+Image Classification,Single-Stream,69.57,90.61582446,Qualcomm QCS6490 (CPU),mobilenetv2_silu_w1_0
+Image Classification,Single-Stream,68.34,76.25348362,Qualcomm QCS6490 (CPU),mobilenetv2_leakyrelu_w1_0
+Image Classification,Single-Stream,68.62,83.69111723,Qualcomm QCS6490 (CPU),mobilenetv2_prelu_w1_0
+Image Classification,Single-Stream,65.86,85.08793532,Qualcomm QCS6490 (CPU),mobilenetv2_elu_w1_0
+Image Classification,Single-Stream,62.73,87.30577106,Qualcomm QCS6490 (CPU),mobilenetv2_selu_w1_0
+Image Classification,Single-Stream,67.81,74.42891345,Qualcomm QCS6490 (CPU),mobilenetv2_relu_w1_0
+Image Classification,Single-Stream,65.86,30.72719598,Hailo-8 (CPU),mobilenetv2_elu_w1_0
+Image Classification,Single-Stream,70.42,36.88344892,Hailo-8 (CPU),mobilenetv2_gelu_w1_0
+Image Classification,Single-Stream,69.05,53.51421938,Hailo-8 (CPU),mobilenetv2_hardswish_w1_0
+Image Classification,Single-Stream,68.34,22.84718015,Hailo-8 (CPU),mobilenetv2_leakyrelu_w1_0
+Image Classification,Single-Stream,69.86,139.9079899,Hailo-8 (CPU),mobilenetv2_mish_w1_0
+Image Classification,Single-Stream,68.62,29.06566956,Hailo-8 (CPU),mobilenetv2_prelu_w1_0
+Image Classification,Single-Stream,67.65,23.77490959,Hailo-8 (CPU),mobilenetv2_relu6_w1_0
+Image Classification,Single-Stream,67.81,23.5770984,Hailo-8 (CPU),mobilenetv2_relu_w1_0
+Image Classification,Single-Stream,62.73,31.00855661,Hailo-8 (CPU),mobilenetv2_selu_w1_0
+Image Classification,Single-Stream,69.57,37.02110012,Hailo-8 (CPU),mobilenetv2_silu_w1_0
+Image Classification,Single-Stream,65.86,8.990841296,Mobilint-ARIES (CPU),mobilenetv2_elu_w1_0
+Image Classification,Single-Stream,70.42,8.384445295,Mobilint-ARIES (CPU),mobilenetv2_gelu_w1_0
+Image Classification,Single-Stream,69.05,9.174922634,Mobilint-ARIES (CPU),mobilenetv2_hardswish_w1_0
+Image Classification,Single-Stream,68.34,8.120887097,Mobilint-ARIES (CPU),mobilenetv2_leakyrelu_w1_0
+Image Classification,Single-Stream,69.86,13.8796831,Mobilint-ARIES (CPU),mobilenetv2_mish_w1_0
+Image Classification,Single-Stream,68.62,8.06772326,Mobilint-ARIES (CPU),mobilenetv2_prelu_w1_0
+Image Classification,Single-Stream,67.81,7.428918734,Mobilint-ARIES (CPU),mobilenetv2_relu_w1_0
+Image Classification,Single-Stream,67.65,7.527518474,Mobilint-ARIES (CPU),mobilenetv2_relu6_w1_0
+Image Classification,Single-Stream,62.73,9.520970076,Mobilint-ARIES (CPU),mobilenetv2_selu_w1_0
+Image Classification,Single-Stream,69.57,8.185544948,Mobilint-ARIES (CPU),mobilenetv2_silu_w1_0
+Image Classification,Single-Stream,69.57,40.62247958,DeepX M1 (CPU),mobilenetv2_silu_w1_0
+Image Classification,Single-Stream,62.73,47.91514935,DeepX M1 (CPU),mobilenetv2_selu_w1_0
+Image Classification,Single-Stream,67.81,33.36485604,DeepX M1 (CPU),mobilenetv2_relu_w1_0
+Image Classification,Single-Stream,67.65,30.92688169,DeepX M1 (CPU),mobilenetv2_relu6_w1_0
+Image Classification,Single-Stream,68.62,32.71527294,DeepX M1 (CPU),mobilenetv2_prelu_w1_0
+Image Classification,Single-Stream,69.86,92.56920536,DeepX M1 (CPU),mobilenetv2_mish_w1_0
+Image Classification,Single-Stream,68.34,32.18237978,DeepX M1 (CPU),mobilenetv2_leakyrelu_w1_0
+Image Classification,Single-Stream,69.05,36.61860678,DeepX M1 (CPU),mobilenetv2_hardswish_w1_0
+Image Classification,Single-Stream,70.42,47.22208883,DeepX M1 (CPU),mobilenetv2_gelu_w1_0
+Image Classification,Single-Stream,65.86,44.69872612,DeepX M1 (CPU),mobilenetv2_elu_w1_0
+Image Classification,Single-Stream,53.85,0.381954627,Apple M4 ANE (INT8),mobilenetv2_silu_w1_0
+Image Classification,Single-Stream,51.4,0.380924913,Apple M4 ANE (INT8),mobilenetv2_selu_w1_0
+Image Classification,Single-Stream,66.39,0.384234682,Apple M4 ANE (INT8),mobilenetv2_relu6_w1_0
+Image Classification,Single-Stream,67.1,0.234441491,Apple M4 ANE (INT8),mobilenetv2_relu_w1_0
+Image Classification,Single-Stream,67.97,0.247079332,Apple M4 ANE (INT8),mobilenetv2_prelu_w1_0
+Image Classification,Single-Stream,59.43,0.810484704,Apple M4 ANE (INT8),mobilenetv2_mish_w1_0
+Image Classification,Single-Stream,65.93,0.246892947,Apple M4 ANE (INT8),mobilenetv2_leakyrelu_w1_0
+Image Classification,Single-Stream,40.96,0.382232379,Apple M4 ANE (INT8),mobilenetv2_hardswish_w1_0
+Image Classification,Single-Stream,57.26,0.37950202,Apple M4 ANE (INT8),mobilenetv2_gelu_w1_0
+Image Classification,Single-Stream,59.48,0.383119404,Apple M4 ANE (INT8),mobilenetv2_elu_w1_0

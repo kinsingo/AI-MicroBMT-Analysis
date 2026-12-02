@@ -1,4 +1,4 @@
-# Release environment used for the JPDC artifact validation.
+# Locked environment for the JSA reproducibility package.
 contourpy==1.3.3
 cycler==0.12.1
 fonttools==4.63.0

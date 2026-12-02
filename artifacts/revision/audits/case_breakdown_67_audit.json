@@ -1,0 +1,54 @@
+{
+  "candidate_order": [
+    "Mobilint-ARIES",
+    "DeepX M1",
+    "Hailo-8",
+    "Qualcomm QCS6490",
+    "NVIDIA Jetson Orin Nano",
+    "Apple M4 ANE (INT8)"
+  ],
+  "expected_and_observed_counts": {
+    "Apple M4 ANE (INT8)": [
+      52,
+      0,
+      14,
+      1
+    ],
+    "DeepX M1": [
+      48,
+      5,
+      3,
+      11
+    ],
+    "Hailo-8": [
+      48,
+      1,
+      6,
+      12
+    ],
+    "Mobilint-ARIES": [
+      63,
+      0,
+      4,
+      0
+    ],
+    "NVIDIA Jetson Orin Nano": [
+      51,
+      1,
+      14,
+      1
+    ],
+    "Qualcomm QCS6490": [
+      44,
+      9,
+      12,
+      2
+    ]
+  },
+  "gate": {
+    "minimum_absolute_accuracy_pct": 15,
+    "tau_accuracy_drop_pct": 4,
+    "theta_speedup": 1.0
+  },
+  "intended_model_count": 67
+}

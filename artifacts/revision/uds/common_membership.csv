@@ -1,0 +1,403 @@
+Task,WorkloadID,Model,Resolution,Device,GatePassed,InCommon,InOfflineSupport,InFixedNSupport,Reason
+Image Classification,Image Classification|convnext_base|224,convnext_base,224,Mobilint-ARIES,1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|convnext_small|224,convnext_small,224,Mobilint-ARIES,1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|convnext_tiny|224,convnext_tiny,224,Mobilint-ARIES,1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|densenet121|224,densenet121,224,Mobilint-ARIES,1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|densenet169|224,densenet169,224,Mobilint-ARIES,1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|densenet201|224,densenet201,224,Mobilint-ARIES,1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|hf_vit_base_patch16_224|224,hf_vit_base_patch16_224,224,Mobilint-ARIES,1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|hf_vit_small_patch16_224|224,hf_vit_small_patch16_224,224,Mobilint-ARIES,1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|hf_vit_tiny_patch16_224|224,hf_vit_tiny_patch16_224,224,Mobilint-ARIES,1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|mobilenetv2_elu_w1_0|224,mobilenetv2_elu_w1_0,224,Mobilint-ARIES,1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|mobilenetv2_gelu_w1_0|224,mobilenetv2_gelu_w1_0,224,Mobilint-ARIES,0,0,0,0,relative_quality_loss
+Image Classification,Image Classification|mobilenetv2_hardswish_w1_0|224,mobilenetv2_hardswish_w1_0,224,Mobilint-ARIES,0,0,0,0,relative_quality_loss
+Image Classification,Image Classification|mobilenetv2_leakyrelu_w1_0|224,mobilenetv2_leakyrelu_w1_0,224,Mobilint-ARIES,1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|mobilenetv2_mish_w1_0|224,mobilenetv2_mish_w1_0,224,Mobilint-ARIES,1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|mobilenetv2_prelu_w1_0|224,mobilenetv2_prelu_w1_0,224,Mobilint-ARIES,1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|mobilenetv2_relu6_w1_0|224,mobilenetv2_relu6_w1_0,224,Mobilint-ARIES,1,1,1,0,included
+Image Classification,Image Classification|mobilenetv2_relu_w1_0|224,mobilenetv2_relu_w1_0,224,Mobilint-ARIES,1,1,1,0,included
+Image Classification,Image Classification|mobilenetv2_selu_w1_0|224,mobilenetv2_selu_w1_0,224,Mobilint-ARIES,0,0,0,0,relative_quality_loss
+Image Classification,Image Classification|mobilenetv2_silu_w1_0|224,mobilenetv2_silu_w1_0,224,Mobilint-ARIES,0,0,0,0,relative_quality_loss
+Image Classification,Image Classification|mobilenetv2_w0_25|224,mobilenetv2_w0_25,224,Mobilint-ARIES,1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|mobilenetv2_w0_5|224,mobilenetv2_w0_5,224,Mobilint-ARIES,1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|mobilenetv2_w0_75|224,mobilenetv2_w0_75,224,Mobilint-ARIES,1,1,1,0,included
+Image Classification,Image Classification|mobilenetv2_w1_0|224,mobilenetv2_w1_0,224,Mobilint-ARIES,1,1,1,1,included
+Image Classification,Image Classification|mobilenetv2_w1_5|224,mobilenetv2_w1_5,224,Mobilint-ARIES,1,1,1,0,included
+Image Classification,Image Classification|mobilenetv2_w2_0|224,mobilenetv2_w2_0,224,Mobilint-ARIES,1,1,1,0,included
+Image Classification,Image Classification|regnet_x_1_6gf|224,regnet_x_1_6gf,224,Mobilint-ARIES,1,1,1,0,included
+Image Classification,Image Classification|regnet_x_3_2gf|224,regnet_x_3_2gf,224,Mobilint-ARIES,1,1,1,0,included
+Image Classification,Image Classification|regnet_x_400mf|224,regnet_x_400mf,224,Mobilint-ARIES,1,1,1,0,included
+Image Classification,Image Classification|regnet_x_800mf|224,regnet_x_800mf,224,Mobilint-ARIES,1,1,1,0,included
+Image Classification,Image Classification|regnet_x_8gf|224,regnet_x_8gf,224,Mobilint-ARIES,1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|regnet_y_1_6gf|224,regnet_y_1_6gf,224,Mobilint-ARIES,1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|regnet_y_3_2gf|224,regnet_y_3_2gf,224,Mobilint-ARIES,1,1,1,0,included
+Image Classification,Image Classification|regnet_y_400mf|224,regnet_y_400mf,224,Mobilint-ARIES,1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|regnet_y_800mf|224,regnet_y_800mf,224,Mobilint-ARIES,1,1,1,0,included
+Image Classification,Image Classification|regnet_y_8gf|224,regnet_y_8gf,224,Mobilint-ARIES,1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|resnet101_w1_0|224,resnet101_w1_0,224,Mobilint-ARIES,1,1,1,1,included
+Image Classification,Image Classification|resnet10_w1_0|224,resnet10_w1_0,224,Mobilint-ARIES,1,1,1,0,included
+Image Classification,Image Classification|resnet18_elu_w1_0|224,resnet18_elu_w1_0,224,Mobilint-ARIES,1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|resnet18_gelu_w1_0|224,resnet18_gelu_w1_0,224,Mobilint-ARIES,1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|resnet18_hardswish_w1_0|224,resnet18_hardswish_w1_0,224,Mobilint-ARIES,1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|resnet18_leakyrelu_w1_0|224,resnet18_leakyrelu_w1_0,224,Mobilint-ARIES,1,1,1,0,included
+Image Classification,Image Classification|resnet18_mish_w1_0|224,resnet18_mish_w1_0,224,Mobilint-ARIES,1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|resnet18_prelu_w1_0|224,resnet18_prelu_w1_0,224,Mobilint-ARIES,1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|resnet18_relu6_w1_0|224,resnet18_relu6_w1_0,224,Mobilint-ARIES,1,1,1,0,included
+Image Classification,Image Classification|resnet18_relu_w1_0|224,resnet18_relu_w1_0,224,Mobilint-ARIES,1,1,1,0,included
+Image Classification,Image Classification|resnet18_selu_w1_0|224,resnet18_selu_w1_0,224,Mobilint-ARIES,1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|resnet18_silu_w1_0|224,resnet18_silu_w1_0,224,Mobilint-ARIES,1,1,1,0,included
+Image Classification,Image Classification|resnet18_w0_25|224,resnet18_w0_25,224,Mobilint-ARIES,1,1,1,0,included
+Image Classification,Image Classification|resnet18_w0_5|224,resnet18_w0_5,224,Mobilint-ARIES,1,1,1,0,included
+Image Classification,Image Classification|resnet18_w0_75|224,resnet18_w0_75,224,Mobilint-ARIES,1,1,1,0,included
+Image Classification,Image Classification|resnet18_w1_0|224,resnet18_w1_0,224,Mobilint-ARIES,1,1,1,0,included
+Image Classification,Image Classification|resnet18_w1_5|224,resnet18_w1_5,224,Mobilint-ARIES,1,1,1,0,included
+Image Classification,Image Classification|resnet18_w2_0|224,resnet18_w2_0,224,Mobilint-ARIES,1,1,1,0,included
+Image Classification,Image Classification|resnet34_w1_0|224,resnet34_w1_0,224,Mobilint-ARIES,1,1,1,0,included
+Image Classification,Image Classification|resnet50_w0_25|224,resnet50_w0_25,224,Mobilint-ARIES,1,1,1,0,included
+Image Classification,Image Classification|resnet50_w0_5|224,resnet50_w0_5,224,Mobilint-ARIES,1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|resnet50_w0_75|224,resnet50_w0_75,224,Mobilint-ARIES,1,1,1,0,included
+Image Classification,Image Classification|resnet50_w1_0|224,resnet50_w1_0,224,Mobilint-ARIES,1,1,1,1,included
+Image Classification,Image Classification|resnet50_w1_5|224,resnet50_w1_5,224,Mobilint-ARIES,1,1,1,0,included
+Image Classification,Image Classification|resnet50_w2_0|224,resnet50_w2_0,224,Mobilint-ARIES,1,1,1,0,included
+Image Classification,Image Classification|resnext50_c16_w1_0|224,resnext50_c16_w1_0,224,Mobilint-ARIES,1,1,1,0,included
+Image Classification,Image Classification|resnext50_c32_w1_0|224,resnext50_c32_w1_0,224,Mobilint-ARIES,1,1,1,0,included
+Image Classification,Image Classification|resnext50_c64_w1_0|224,resnext50_c64_w1_0,224,Mobilint-ARIES,1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|resnext50_c8_w1_0|224,resnext50_c8_w1_0,224,Mobilint-ARIES,1,1,1,0,included
+Image Classification,Image Classification|shufflenet_v2_x1_0|224,shufflenet_v2_x1_0,224,Mobilint-ARIES,1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|shufflenet_v2_x1_5|224,shufflenet_v2_x1_5,224,Mobilint-ARIES,1,1,1,0,included
+Image Classification,Image Classification|shufflenet_v2_x2_0|224,shufflenet_v2_x2_0,224,Mobilint-ARIES,1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|convnext_base|224,convnext_base,224,DeepX M1,0,0,0,0,single_stream_latency
+Image Classification,Image Classification|convnext_small|224,convnext_small,224,DeepX M1,0,0,0,0,single_stream_latency
+Image Classification,Image Classification|convnext_tiny|224,convnext_tiny,224,DeepX M1,0,0,0,0,single_stream_latency
+Image Classification,Image Classification|densenet121|224,densenet121,224,DeepX M1,0,0,0,0,absent_result
+Image Classification,Image Classification|densenet169|224,densenet169,224,DeepX M1,0,0,0,0,absent_result
+Image Classification,Image Classification|densenet201|224,densenet201,224,DeepX M1,0,0,0,0,absent_result
+Image Classification,Image Classification|hf_vit_base_patch16_224|224,hf_vit_base_patch16_224,224,DeepX M1,0,0,0,0,absolute_quality_or_invalid_measurement
+Image Classification,Image Classification|hf_vit_small_patch16_224|224,hf_vit_small_patch16_224,224,DeepX M1,0,0,0,0,absolute_quality_or_invalid_measurement
+Image Classification,Image Classification|hf_vit_tiny_patch16_224|224,hf_vit_tiny_patch16_224,224,DeepX M1,0,0,0,0,absolute_quality_or_invalid_measurement
+Image Classification,Image Classification|mobilenetv2_elu_w1_0|224,mobilenetv2_elu_w1_0,224,DeepX M1,0,0,0,0,absent_result
+Image Classification,Image Classification|mobilenetv2_gelu_w1_0|224,mobilenetv2_gelu_w1_0,224,DeepX M1,1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|mobilenetv2_hardswish_w1_0|224,mobilenetv2_hardswish_w1_0,224,DeepX M1,0,0,0,0,relative_quality_loss
+Image Classification,Image Classification|mobilenetv2_leakyrelu_w1_0|224,mobilenetv2_leakyrelu_w1_0,224,DeepX M1,0,0,0,0,relative_quality_loss
+Image Classification,Image Classification|mobilenetv2_mish_w1_0|224,mobilenetv2_mish_w1_0,224,DeepX M1,0,0,0,0,relative_quality_loss
+Image Classification,Image Classification|mobilenetv2_prelu_w1_0|224,mobilenetv2_prelu_w1_0,224,DeepX M1,0,0,0,0,absolute_quality_or_invalid_measurement
+Image Classification,Image Classification|mobilenetv2_relu6_w1_0|224,mobilenetv2_relu6_w1_0,224,DeepX M1,1,1,1,0,included
+Image Classification,Image Classification|mobilenetv2_relu_w1_0|224,mobilenetv2_relu_w1_0,224,DeepX M1,1,1,1,0,included
+Image Classification,Image Classification|mobilenetv2_selu_w1_0|224,mobilenetv2_selu_w1_0,224,DeepX M1,0,0,0,0,single_stream_latency
+Image Classification,Image Classification|mobilenetv2_silu_w1_0|224,mobilenetv2_silu_w1_0,224,DeepX M1,1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|mobilenetv2_w0_25|224,mobilenetv2_w0_25,224,DeepX M1,1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|mobilenetv2_w0_5|224,mobilenetv2_w0_5,224,DeepX M1,1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|mobilenetv2_w0_75|224,mobilenetv2_w0_75,224,DeepX M1,1,1,1,0,included
+Image Classification,Image Classification|mobilenetv2_w1_0|224,mobilenetv2_w1_0,224,DeepX M1,1,1,1,1,included
+Image Classification,Image Classification|mobilenetv2_w1_5|224,mobilenetv2_w1_5,224,DeepX M1,1,1,1,0,included
+Image Classification,Image Classification|mobilenetv2_w2_0|224,mobilenetv2_w2_0,224,DeepX M1,1,1,1,0,included
+Image Classification,Image Classification|regnet_x_1_6gf|224,regnet_x_1_6gf,224,DeepX M1,1,1,1,0,included
+Image Classification,Image Classification|regnet_x_3_2gf|224,regnet_x_3_2gf,224,DeepX M1,1,1,1,0,included
+Image Classification,Image Classification|regnet_x_400mf|224,regnet_x_400mf,224,DeepX M1,1,1,1,0,included
+Image Classification,Image Classification|regnet_x_800mf|224,regnet_x_800mf,224,DeepX M1,1,1,1,0,included
+Image Classification,Image Classification|regnet_x_8gf|224,regnet_x_8gf,224,DeepX M1,1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|regnet_y_1_6gf|224,regnet_y_1_6gf,224,DeepX M1,1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|regnet_y_3_2gf|224,regnet_y_3_2gf,224,DeepX M1,1,1,1,0,included
+Image Classification,Image Classification|regnet_y_400mf|224,regnet_y_400mf,224,DeepX M1,1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|regnet_y_800mf|224,regnet_y_800mf,224,DeepX M1,1,1,1,0,included
+Image Classification,Image Classification|regnet_y_8gf|224,regnet_y_8gf,224,DeepX M1,1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|resnet101_w1_0|224,resnet101_w1_0,224,DeepX M1,1,1,1,1,included
+Image Classification,Image Classification|resnet10_w1_0|224,resnet10_w1_0,224,DeepX M1,1,1,1,0,included
+Image Classification,Image Classification|resnet18_elu_w1_0|224,resnet18_elu_w1_0,224,DeepX M1,0,0,0,0,absent_result
+Image Classification,Image Classification|resnet18_gelu_w1_0|224,resnet18_gelu_w1_0,224,DeepX M1,1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|resnet18_hardswish_w1_0|224,resnet18_hardswish_w1_0,224,DeepX M1,1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|resnet18_leakyrelu_w1_0|224,resnet18_leakyrelu_w1_0,224,DeepX M1,1,1,1,0,included
+Image Classification,Image Classification|resnet18_mish_w1_0|224,resnet18_mish_w1_0,224,DeepX M1,1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|resnet18_prelu_w1_0|224,resnet18_prelu_w1_0,224,DeepX M1,0,0,0,0,absolute_quality_or_invalid_measurement
+Image Classification,Image Classification|resnet18_relu6_w1_0|224,resnet18_relu6_w1_0,224,DeepX M1,1,1,1,0,included
+Image Classification,Image Classification|resnet18_relu_w1_0|224,resnet18_relu_w1_0,224,DeepX M1,1,1,1,0,included
+Image Classification,Image Classification|resnet18_selu_w1_0|224,resnet18_selu_w1_0,224,DeepX M1,0,0,0,0,single_stream_latency
+Image Classification,Image Classification|resnet18_silu_w1_0|224,resnet18_silu_w1_0,224,DeepX M1,1,1,1,0,included
+Image Classification,Image Classification|resnet18_w0_25|224,resnet18_w0_25,224,DeepX M1,1,1,1,0,included
+Image Classification,Image Classification|resnet18_w0_5|224,resnet18_w0_5,224,DeepX M1,1,1,1,0,included
+Image Classification,Image Classification|resnet18_w0_75|224,resnet18_w0_75,224,DeepX M1,1,1,1,0,included
+Image Classification,Image Classification|resnet18_w1_0|224,resnet18_w1_0,224,DeepX M1,1,1,1,0,included
+Image Classification,Image Classification|resnet18_w1_5|224,resnet18_w1_5,224,DeepX M1,1,1,1,0,included
+Image Classification,Image Classification|resnet18_w2_0|224,resnet18_w2_0,224,DeepX M1,1,1,1,0,included
+Image Classification,Image Classification|resnet34_w1_0|224,resnet34_w1_0,224,DeepX M1,1,1,1,0,included
+Image Classification,Image Classification|resnet50_w0_25|224,resnet50_w0_25,224,DeepX M1,1,1,1,0,included
+Image Classification,Image Classification|resnet50_w0_5|224,resnet50_w0_5,224,DeepX M1,1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|resnet50_w0_75|224,resnet50_w0_75,224,DeepX M1,1,1,1,0,included
+Image Classification,Image Classification|resnet50_w1_0|224,resnet50_w1_0,224,DeepX M1,1,1,1,1,included
+Image Classification,Image Classification|resnet50_w1_5|224,resnet50_w1_5,224,DeepX M1,1,1,1,0,included
+Image Classification,Image Classification|resnet50_w2_0|224,resnet50_w2_0,224,DeepX M1,1,1,1,0,included
+Image Classification,Image Classification|resnext50_c16_w1_0|224,resnext50_c16_w1_0,224,DeepX M1,1,1,1,0,included
+Image Classification,Image Classification|resnext50_c32_w1_0|224,resnext50_c32_w1_0,224,DeepX M1,1,1,1,0,included
+Image Classification,Image Classification|resnext50_c64_w1_0|224,resnext50_c64_w1_0,224,DeepX M1,0,0,0,0,absent_result
+Image Classification,Image Classification|resnext50_c8_w1_0|224,resnext50_c8_w1_0,224,DeepX M1,1,1,1,0,included
+Image Classification,Image Classification|shufflenet_v2_x1_0|224,shufflenet_v2_x1_0,224,DeepX M1,1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|shufflenet_v2_x1_5|224,shufflenet_v2_x1_5,224,DeepX M1,1,1,1,0,included
+Image Classification,Image Classification|shufflenet_v2_x2_0|224,shufflenet_v2_x2_0,224,DeepX M1,1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|convnext_base|224,convnext_base,224,Hailo-8,0,0,0,0,relative_quality_loss
+Image Classification,Image Classification|convnext_small|224,convnext_small,224,Hailo-8,0,0,0,0,absolute_quality_or_invalid_measurement
+Image Classification,Image Classification|convnext_tiny|224,convnext_tiny,224,Hailo-8,0,0,0,0,relative_quality_loss
+Image Classification,Image Classification|densenet121|224,densenet121,224,Hailo-8,0,0,0,0,absent_result
+Image Classification,Image Classification|densenet169|224,densenet169,224,Hailo-8,0,0,0,0,absent_result
+Image Classification,Image Classification|densenet201|224,densenet201,224,Hailo-8,0,0,0,0,absent_result
+Image Classification,Image Classification|hf_vit_base_patch16_224|224,hf_vit_base_patch16_224,224,Hailo-8,0,0,0,0,absolute_quality_or_invalid_measurement
+Image Classification,Image Classification|hf_vit_small_patch16_224|224,hf_vit_small_patch16_224,224,Hailo-8,0,0,0,0,absolute_quality_or_invalid_measurement
+Image Classification,Image Classification|hf_vit_tiny_patch16_224|224,hf_vit_tiny_patch16_224,224,Hailo-8,0,0,0,0,absolute_quality_or_invalid_measurement
+Image Classification,Image Classification|mobilenetv2_elu_w1_0|224,mobilenetv2_elu_w1_0,224,Hailo-8,1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|mobilenetv2_gelu_w1_0|224,mobilenetv2_gelu_w1_0,224,Hailo-8,0,0,0,0,relative_quality_loss
+Image Classification,Image Classification|mobilenetv2_hardswish_w1_0|224,mobilenetv2_hardswish_w1_0,224,Hailo-8,0,0,0,0,relative_quality_loss
+Image Classification,Image Classification|mobilenetv2_leakyrelu_w1_0|224,mobilenetv2_leakyrelu_w1_0,224,Hailo-8,1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|mobilenetv2_mish_w1_0|224,mobilenetv2_mish_w1_0,224,Hailo-8,0,0,0,0,relative_quality_loss
+Image Classification,Image Classification|mobilenetv2_prelu_w1_0|224,mobilenetv2_prelu_w1_0,224,Hailo-8,1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|mobilenetv2_relu6_w1_0|224,mobilenetv2_relu6_w1_0,224,Hailo-8,1,1,1,0,included
+Image Classification,Image Classification|mobilenetv2_relu_w1_0|224,mobilenetv2_relu_w1_0,224,Hailo-8,1,1,1,0,included
+Image Classification,Image Classification|mobilenetv2_selu_w1_0|224,mobilenetv2_selu_w1_0,224,Hailo-8,0,0,0,0,absent_result
+Image Classification,Image Classification|mobilenetv2_silu_w1_0|224,mobilenetv2_silu_w1_0,224,Hailo-8,0,0,0,0,relative_quality_loss
+Image Classification,Image Classification|mobilenetv2_w0_25|224,mobilenetv2_w0_25,224,Hailo-8,1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|mobilenetv2_w0_5|224,mobilenetv2_w0_5,224,Hailo-8,1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|mobilenetv2_w0_75|224,mobilenetv2_w0_75,224,Hailo-8,1,1,1,0,included
+Image Classification,Image Classification|mobilenetv2_w1_0|224,mobilenetv2_w1_0,224,Hailo-8,1,1,1,1,included
+Image Classification,Image Classification|mobilenetv2_w1_5|224,mobilenetv2_w1_5,224,Hailo-8,1,1,1,0,included
+Image Classification,Image Classification|mobilenetv2_w2_0|224,mobilenetv2_w2_0,224,Hailo-8,1,1,1,0,included
+Image Classification,Image Classification|regnet_x_1_6gf|224,regnet_x_1_6gf,224,Hailo-8,1,1,1,0,included
+Image Classification,Image Classification|regnet_x_3_2gf|224,regnet_x_3_2gf,224,Hailo-8,1,1,1,0,included
+Image Classification,Image Classification|regnet_x_400mf|224,regnet_x_400mf,224,Hailo-8,1,1,1,0,included
+Image Classification,Image Classification|regnet_x_800mf|224,regnet_x_800mf,224,Hailo-8,1,1,1,0,included
+Image Classification,Image Classification|regnet_x_8gf|224,regnet_x_8gf,224,Hailo-8,1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|regnet_y_1_6gf|224,regnet_y_1_6gf,224,Hailo-8,0,0,0,0,absent_result
+Image Classification,Image Classification|regnet_y_3_2gf|224,regnet_y_3_2gf,224,Hailo-8,1,1,1,0,included
+Image Classification,Image Classification|regnet_y_400mf|224,regnet_y_400mf,224,Hailo-8,0,0,0,0,absent_result
+Image Classification,Image Classification|regnet_y_800mf|224,regnet_y_800mf,224,Hailo-8,1,1,1,0,included
+Image Classification,Image Classification|regnet_y_8gf|224,regnet_y_8gf,224,Hailo-8,0,0,0,0,absent_result
+Image Classification,Image Classification|resnet101_w1_0|224,resnet101_w1_0,224,Hailo-8,1,1,1,1,included
+Image Classification,Image Classification|resnet10_w1_0|224,resnet10_w1_0,224,Hailo-8,1,1,1,0,included
+Image Classification,Image Classification|resnet18_elu_w1_0|224,resnet18_elu_w1_0,224,Hailo-8,1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|resnet18_gelu_w1_0|224,resnet18_gelu_w1_0,224,Hailo-8,1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|resnet18_hardswish_w1_0|224,resnet18_hardswish_w1_0,224,Hailo-8,1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|resnet18_leakyrelu_w1_0|224,resnet18_leakyrelu_w1_0,224,Hailo-8,1,1,1,0,included
+Image Classification,Image Classification|resnet18_mish_w1_0|224,resnet18_mish_w1_0,224,Hailo-8,1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|resnet18_prelu_w1_0|224,resnet18_prelu_w1_0,224,Hailo-8,1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|resnet18_relu6_w1_0|224,resnet18_relu6_w1_0,224,Hailo-8,1,1,1,0,included
+Image Classification,Image Classification|resnet18_relu_w1_0|224,resnet18_relu_w1_0,224,Hailo-8,1,1,1,0,included
+Image Classification,Image Classification|resnet18_selu_w1_0|224,resnet18_selu_w1_0,224,Hailo-8,0,0,0,0,absent_result
+Image Classification,Image Classification|resnet18_silu_w1_0|224,resnet18_silu_w1_0,224,Hailo-8,1,1,1,0,included
+Image Classification,Image Classification|resnet18_w0_25|224,resnet18_w0_25,224,Hailo-8,1,1,1,0,included
+Image Classification,Image Classification|resnet18_w0_5|224,resnet18_w0_5,224,Hailo-8,1,1,1,0,included
+Image Classification,Image Classification|resnet18_w0_75|224,resnet18_w0_75,224,Hailo-8,1,1,1,0,included
+Image Classification,Image Classification|resnet18_w1_0|224,resnet18_w1_0,224,Hailo-8,1,1,1,0,included
+Image Classification,Image Classification|resnet18_w1_5|224,resnet18_w1_5,224,Hailo-8,1,1,1,0,included
+Image Classification,Image Classification|resnet18_w2_0|224,resnet18_w2_0,224,Hailo-8,1,1,1,0,included
+Image Classification,Image Classification|resnet34_w1_0|224,resnet34_w1_0,224,Hailo-8,1,1,1,0,included
+Image Classification,Image Classification|resnet50_w0_25|224,resnet50_w0_25,224,Hailo-8,1,1,1,0,included
+Image Classification,Image Classification|resnet50_w0_5|224,resnet50_w0_5,224,Hailo-8,1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|resnet50_w0_75|224,resnet50_w0_75,224,Hailo-8,1,1,1,0,included
+Image Classification,Image Classification|resnet50_w1_0|224,resnet50_w1_0,224,Hailo-8,1,1,1,1,included
+Image Classification,Image Classification|resnet50_w1_5|224,resnet50_w1_5,224,Hailo-8,1,1,1,0,included
+Image Classification,Image Classification|resnet50_w2_0|224,resnet50_w2_0,224,Hailo-8,1,1,1,0,included
+Image Classification,Image Classification|resnext50_c16_w1_0|224,resnext50_c16_w1_0,224,Hailo-8,1,1,1,0,included
+Image Classification,Image Classification|resnext50_c32_w1_0|224,resnext50_c32_w1_0,224,Hailo-8,1,1,1,0,included
+Image Classification,Image Classification|resnext50_c64_w1_0|224,resnext50_c64_w1_0,224,Hailo-8,1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|resnext50_c8_w1_0|224,resnext50_c8_w1_0,224,Hailo-8,1,1,1,0,included
+Image Classification,Image Classification|shufflenet_v2_x1_0|224,shufflenet_v2_x1_0,224,Hailo-8,0,0,0,0,single_stream_latency
+Image Classification,Image Classification|shufflenet_v2_x1_5|224,shufflenet_v2_x1_5,224,Hailo-8,1,1,1,0,included
+Image Classification,Image Classification|shufflenet_v2_x2_0|224,shufflenet_v2_x2_0,224,Hailo-8,1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|convnext_base|224,convnext_base,224,Qualcomm QCS6490,0,0,0,0,single_stream_latency
+Image Classification,Image Classification|convnext_small|224,convnext_small,224,Qualcomm QCS6490,0,0,0,0,relative_quality_loss
+Image Classification,Image Classification|convnext_tiny|224,convnext_tiny,224,Qualcomm QCS6490,0,0,0,0,single_stream_latency
+Image Classification,Image Classification|densenet121|224,densenet121,224,Qualcomm QCS6490,0,0,0,0,relative_quality_loss
+Image Classification,Image Classification|densenet169|224,densenet169,224,Qualcomm QCS6490,0,0,0,0,single_stream_latency
+Image Classification,Image Classification|densenet201|224,densenet201,224,Qualcomm QCS6490,0,0,0,0,single_stream_latency
+Image Classification,Image Classification|hf_vit_base_patch16_224|224,hf_vit_base_patch16_224,224,Qualcomm QCS6490,0,0,0,0,relative_quality_loss
+Image Classification,Image Classification|hf_vit_small_patch16_224|224,hf_vit_small_patch16_224,224,Qualcomm QCS6490,0,0,0,0,absolute_quality_or_invalid_measurement
+Image Classification,Image Classification|hf_vit_tiny_patch16_224|224,hf_vit_tiny_patch16_224,224,Qualcomm QCS6490,0,0,0,0,absolute_quality_or_invalid_measurement
+Image Classification,Image Classification|mobilenetv2_elu_w1_0|224,mobilenetv2_elu_w1_0,224,Qualcomm QCS6490,0,0,0,0,relative_quality_loss
+Image Classification,Image Classification|mobilenetv2_gelu_w1_0|224,mobilenetv2_gelu_w1_0,224,Qualcomm QCS6490,0,0,0,0,relative_quality_loss
+Image Classification,Image Classification|mobilenetv2_hardswish_w1_0|224,mobilenetv2_hardswish_w1_0,224,Qualcomm QCS6490,0,0,0,0,relative_quality_loss
+Image Classification,Image Classification|mobilenetv2_leakyrelu_w1_0|224,mobilenetv2_leakyrelu_w1_0,224,Qualcomm QCS6490,0,0,0,0,relative_quality_loss
+Image Classification,Image Classification|mobilenetv2_mish_w1_0|224,mobilenetv2_mish_w1_0,224,Qualcomm QCS6490,0,0,0,0,relative_quality_loss
+Image Classification,Image Classification|mobilenetv2_prelu_w1_0|224,mobilenetv2_prelu_w1_0,224,Qualcomm QCS6490,0,0,0,0,relative_quality_loss
+Image Classification,Image Classification|mobilenetv2_relu6_w1_0|224,mobilenetv2_relu6_w1_0,224,Qualcomm QCS6490,1,1,1,0,included
+Image Classification,Image Classification|mobilenetv2_relu_w1_0|224,mobilenetv2_relu_w1_0,224,Qualcomm QCS6490,1,1,1,0,included
+Image Classification,Image Classification|mobilenetv2_selu_w1_0|224,mobilenetv2_selu_w1_0,224,Qualcomm QCS6490,0,0,0,0,relative_quality_loss
+Image Classification,Image Classification|mobilenetv2_silu_w1_0|224,mobilenetv2_silu_w1_0,224,Qualcomm QCS6490,0,0,0,0,relative_quality_loss
+Image Classification,Image Classification|mobilenetv2_w0_25|224,mobilenetv2_w0_25,224,Qualcomm QCS6490,1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|mobilenetv2_w0_5|224,mobilenetv2_w0_5,224,Qualcomm QCS6490,1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|mobilenetv2_w0_75|224,mobilenetv2_w0_75,224,Qualcomm QCS6490,1,1,1,0,included
+Image Classification,Image Classification|mobilenetv2_w1_0|224,mobilenetv2_w1_0,224,Qualcomm QCS6490,1,1,1,1,included
+Image Classification,Image Classification|mobilenetv2_w1_5|224,mobilenetv2_w1_5,224,Qualcomm QCS6490,1,1,1,0,included
+Image Classification,Image Classification|mobilenetv2_w2_0|224,mobilenetv2_w2_0,224,Qualcomm QCS6490,1,1,1,0,included
+Image Classification,Image Classification|regnet_x_1_6gf|224,regnet_x_1_6gf,224,Qualcomm QCS6490,1,1,1,0,included
+Image Classification,Image Classification|regnet_x_3_2gf|224,regnet_x_3_2gf,224,Qualcomm QCS6490,1,1,1,0,included
+Image Classification,Image Classification|regnet_x_400mf|224,regnet_x_400mf,224,Qualcomm QCS6490,1,1,1,0,included
+Image Classification,Image Classification|regnet_x_800mf|224,regnet_x_800mf,224,Qualcomm QCS6490,1,1,1,0,included
+Image Classification,Image Classification|regnet_x_8gf|224,regnet_x_8gf,224,Qualcomm QCS6490,1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|regnet_y_1_6gf|224,regnet_y_1_6gf,224,Qualcomm QCS6490,1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|regnet_y_3_2gf|224,regnet_y_3_2gf,224,Qualcomm QCS6490,1,1,1,0,included
+Image Classification,Image Classification|regnet_y_400mf|224,regnet_y_400mf,224,Qualcomm QCS6490,1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|regnet_y_800mf|224,regnet_y_800mf,224,Qualcomm QCS6490,1,1,1,0,included
+Image Classification,Image Classification|regnet_y_8gf|224,regnet_y_8gf,224,Qualcomm QCS6490,1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|resnet101_w1_0|224,resnet101_w1_0,224,Qualcomm QCS6490,1,1,1,1,included
+Image Classification,Image Classification|resnet10_w1_0|224,resnet10_w1_0,224,Qualcomm QCS6490,1,1,1,0,included
+Image Classification,Image Classification|resnet18_elu_w1_0|224,resnet18_elu_w1_0,224,Qualcomm QCS6490,1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|resnet18_gelu_w1_0|224,resnet18_gelu_w1_0,224,Qualcomm QCS6490,0,0,0,0,single_stream_latency
+Image Classification,Image Classification|resnet18_hardswish_w1_0|224,resnet18_hardswish_w1_0,224,Qualcomm QCS6490,0,0,0,0,single_stream_latency
+Image Classification,Image Classification|resnet18_leakyrelu_w1_0|224,resnet18_leakyrelu_w1_0,224,Qualcomm QCS6490,1,1,1,0,included
+Image Classification,Image Classification|resnet18_mish_w1_0|224,resnet18_mish_w1_0,224,Qualcomm QCS6490,0,0,0,0,single_stream_latency
+Image Classification,Image Classification|resnet18_prelu_w1_0|224,resnet18_prelu_w1_0,224,Qualcomm QCS6490,0,0,0,0,single_stream_latency
+Image Classification,Image Classification|resnet18_relu6_w1_0|224,resnet18_relu6_w1_0,224,Qualcomm QCS6490,1,1,1,0,included
+Image Classification,Image Classification|resnet18_relu_w1_0|224,resnet18_relu_w1_0,224,Qualcomm QCS6490,1,1,1,0,included
+Image Classification,Image Classification|resnet18_selu_w1_0|224,resnet18_selu_w1_0,224,Qualcomm QCS6490,0,0,0,0,single_stream_latency
+Image Classification,Image Classification|resnet18_silu_w1_0|224,resnet18_silu_w1_0,224,Qualcomm QCS6490,1,1,1,0,included
+Image Classification,Image Classification|resnet18_w0_25|224,resnet18_w0_25,224,Qualcomm QCS6490,1,1,1,0,included
+Image Classification,Image Classification|resnet18_w0_5|224,resnet18_w0_5,224,Qualcomm QCS6490,1,1,1,0,included
+Image Classification,Image Classification|resnet18_w0_75|224,resnet18_w0_75,224,Qualcomm QCS6490,1,1,1,0,included
+Image Classification,Image Classification|resnet18_w1_0|224,resnet18_w1_0,224,Qualcomm QCS6490,1,1,1,0,included
+Image Classification,Image Classification|resnet18_w1_5|224,resnet18_w1_5,224,Qualcomm QCS6490,1,1,1,0,included
+Image Classification,Image Classification|resnet18_w2_0|224,resnet18_w2_0,224,Qualcomm QCS6490,1,1,1,0,included
+Image Classification,Image Classification|resnet34_w1_0|224,resnet34_w1_0,224,Qualcomm QCS6490,1,1,1,0,included
+Image Classification,Image Classification|resnet50_w0_25|224,resnet50_w0_25,224,Qualcomm QCS6490,1,1,1,0,included
+Image Classification,Image Classification|resnet50_w0_5|224,resnet50_w0_5,224,Qualcomm QCS6490,1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|resnet50_w0_75|224,resnet50_w0_75,224,Qualcomm QCS6490,1,1,1,0,included
+Image Classification,Image Classification|resnet50_w1_0|224,resnet50_w1_0,224,Qualcomm QCS6490,1,1,1,1,included
+Image Classification,Image Classification|resnet50_w1_5|224,resnet50_w1_5,224,Qualcomm QCS6490,1,1,1,0,included
+Image Classification,Image Classification|resnet50_w2_0|224,resnet50_w2_0,224,Qualcomm QCS6490,1,1,1,0,included
+Image Classification,Image Classification|resnext50_c16_w1_0|224,resnext50_c16_w1_0,224,Qualcomm QCS6490,1,1,1,0,included
+Image Classification,Image Classification|resnext50_c32_w1_0|224,resnext50_c32_w1_0,224,Qualcomm QCS6490,1,1,1,0,included
+Image Classification,Image Classification|resnext50_c64_w1_0|224,resnext50_c64_w1_0,224,Qualcomm QCS6490,1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|resnext50_c8_w1_0|224,resnext50_c8_w1_0,224,Qualcomm QCS6490,1,1,1,0,included
+Image Classification,Image Classification|shufflenet_v2_x1_0|224,shufflenet_v2_x1_0,224,Qualcomm QCS6490,1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|shufflenet_v2_x1_5|224,shufflenet_v2_x1_5,224,Qualcomm QCS6490,1,1,1,0,included
+Image Classification,Image Classification|shufflenet_v2_x2_0|224,shufflenet_v2_x2_0,224,Qualcomm QCS6490,0,0,0,0,relative_quality_loss
+Image Classification,Image Classification|convnext_base|224,convnext_base,224,NVIDIA Jetson Orin Nano,0,0,0,0,relative_quality_loss
+Image Classification,Image Classification|convnext_small|224,convnext_small,224,NVIDIA Jetson Orin Nano,0,0,0,0,relative_quality_loss
+Image Classification,Image Classification|convnext_tiny|224,convnext_tiny,224,NVIDIA Jetson Orin Nano,1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|densenet121|224,densenet121,224,NVIDIA Jetson Orin Nano,1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|densenet169|224,densenet169,224,NVIDIA Jetson Orin Nano,1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|densenet201|224,densenet201,224,NVIDIA Jetson Orin Nano,1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|hf_vit_base_patch16_224|224,hf_vit_base_patch16_224,224,NVIDIA Jetson Orin Nano,1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|hf_vit_small_patch16_224|224,hf_vit_small_patch16_224,224,NVIDIA Jetson Orin Nano,0,0,0,0,relative_quality_loss
+Image Classification,Image Classification|hf_vit_tiny_patch16_224|224,hf_vit_tiny_patch16_224,224,NVIDIA Jetson Orin Nano,0,0,0,0,relative_quality_loss
+Image Classification,Image Classification|mobilenetv2_elu_w1_0|224,mobilenetv2_elu_w1_0,224,NVIDIA Jetson Orin Nano,0,0,0,0,relative_quality_loss
+Image Classification,Image Classification|mobilenetv2_gelu_w1_0|224,mobilenetv2_gelu_w1_0,224,NVIDIA Jetson Orin Nano,0,0,0,0,relative_quality_loss
+Image Classification,Image Classification|mobilenetv2_hardswish_w1_0|224,mobilenetv2_hardswish_w1_0,224,NVIDIA Jetson Orin Nano,0,0,0,0,absolute_quality_or_invalid_measurement
+Image Classification,Image Classification|mobilenetv2_leakyrelu_w1_0|224,mobilenetv2_leakyrelu_w1_0,224,NVIDIA Jetson Orin Nano,0,0,0,0,relative_quality_loss
+Image Classification,Image Classification|mobilenetv2_mish_w1_0|224,mobilenetv2_mish_w1_0,224,NVIDIA Jetson Orin Nano,0,0,0,0,relative_quality_loss
+Image Classification,Image Classification|mobilenetv2_prelu_w1_0|224,mobilenetv2_prelu_w1_0,224,NVIDIA Jetson Orin Nano,1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|mobilenetv2_relu6_w1_0|224,mobilenetv2_relu6_w1_0,224,NVIDIA Jetson Orin Nano,1,1,1,0,included
+Image Classification,Image Classification|mobilenetv2_relu_w1_0|224,mobilenetv2_relu_w1_0,224,NVIDIA Jetson Orin Nano,1,1,1,0,included
+Image Classification,Image Classification|mobilenetv2_selu_w1_0|224,mobilenetv2_selu_w1_0,224,NVIDIA Jetson Orin Nano,0,0,0,0,relative_quality_loss
+Image Classification,Image Classification|mobilenetv2_silu_w1_0|224,mobilenetv2_silu_w1_0,224,NVIDIA Jetson Orin Nano,0,0,0,0,relative_quality_loss
+Image Classification,Image Classification|mobilenetv2_w0_25|224,mobilenetv2_w0_25,224,NVIDIA Jetson Orin Nano,0,0,0,0,relative_quality_loss
+Image Classification,Image Classification|mobilenetv2_w0_5|224,mobilenetv2_w0_5,224,NVIDIA Jetson Orin Nano,0,0,0,0,relative_quality_loss
+Image Classification,Image Classification|mobilenetv2_w0_75|224,mobilenetv2_w0_75,224,NVIDIA Jetson Orin Nano,1,1,1,0,included
+Image Classification,Image Classification|mobilenetv2_w1_0|224,mobilenetv2_w1_0,224,NVIDIA Jetson Orin Nano,1,1,1,1,included
+Image Classification,Image Classification|mobilenetv2_w1_5|224,mobilenetv2_w1_5,224,NVIDIA Jetson Orin Nano,1,1,1,0,included
+Image Classification,Image Classification|mobilenetv2_w2_0|224,mobilenetv2_w2_0,224,NVIDIA Jetson Orin Nano,1,1,1,0,included
+Image Classification,Image Classification|regnet_x_1_6gf|224,regnet_x_1_6gf,224,NVIDIA Jetson Orin Nano,1,1,1,0,included
+Image Classification,Image Classification|regnet_x_3_2gf|224,regnet_x_3_2gf,224,NVIDIA Jetson Orin Nano,1,1,1,0,included
+Image Classification,Image Classification|regnet_x_400mf|224,regnet_x_400mf,224,NVIDIA Jetson Orin Nano,1,1,1,0,included
+Image Classification,Image Classification|regnet_x_800mf|224,regnet_x_800mf,224,NVIDIA Jetson Orin Nano,1,1,1,0,included
+Image Classification,Image Classification|regnet_x_8gf|224,regnet_x_8gf,224,NVIDIA Jetson Orin Nano,0,0,0,0,relative_quality_loss
+Image Classification,Image Classification|regnet_y_1_6gf|224,regnet_y_1_6gf,224,NVIDIA Jetson Orin Nano,1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|regnet_y_3_2gf|224,regnet_y_3_2gf,224,NVIDIA Jetson Orin Nano,1,1,1,0,included
+Image Classification,Image Classification|regnet_y_400mf|224,regnet_y_400mf,224,NVIDIA Jetson Orin Nano,0,0,0,0,single_stream_latency
+Image Classification,Image Classification|regnet_y_800mf|224,regnet_y_800mf,224,NVIDIA Jetson Orin Nano,1,1,1,0,included
+Image Classification,Image Classification|regnet_y_8gf|224,regnet_y_8gf,224,NVIDIA Jetson Orin Nano,1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|resnet101_w1_0|224,resnet101_w1_0,224,NVIDIA Jetson Orin Nano,1,1,1,1,included
+Image Classification,Image Classification|resnet10_w1_0|224,resnet10_w1_0,224,NVIDIA Jetson Orin Nano,1,1,1,0,included
+Image Classification,Image Classification|resnet18_elu_w1_0|224,resnet18_elu_w1_0,224,NVIDIA Jetson Orin Nano,1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|resnet18_gelu_w1_0|224,resnet18_gelu_w1_0,224,NVIDIA Jetson Orin Nano,1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|resnet18_hardswish_w1_0|224,resnet18_hardswish_w1_0,224,NVIDIA Jetson Orin Nano,1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|resnet18_leakyrelu_w1_0|224,resnet18_leakyrelu_w1_0,224,NVIDIA Jetson Orin Nano,1,1,1,0,included
+Image Classification,Image Classification|resnet18_mish_w1_0|224,resnet18_mish_w1_0,224,NVIDIA Jetson Orin Nano,1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|resnet18_prelu_w1_0|224,resnet18_prelu_w1_0,224,NVIDIA Jetson Orin Nano,1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|resnet18_relu6_w1_0|224,resnet18_relu6_w1_0,224,NVIDIA Jetson Orin Nano,1,1,1,0,included
+Image Classification,Image Classification|resnet18_relu_w1_0|224,resnet18_relu_w1_0,224,NVIDIA Jetson Orin Nano,1,1,1,0,included
+Image Classification,Image Classification|resnet18_selu_w1_0|224,resnet18_selu_w1_0,224,NVIDIA Jetson Orin Nano,1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|resnet18_silu_w1_0|224,resnet18_silu_w1_0,224,NVIDIA Jetson Orin Nano,1,1,1,0,included
+Image Classification,Image Classification|resnet18_w0_25|224,resnet18_w0_25,224,NVIDIA Jetson Orin Nano,1,1,1,0,included
+Image Classification,Image Classification|resnet18_w0_5|224,resnet18_w0_5,224,NVIDIA Jetson Orin Nano,1,1,1,0,included
+Image Classification,Image Classification|resnet18_w0_75|224,resnet18_w0_75,224,NVIDIA Jetson Orin Nano,1,1,1,0,included
+Image Classification,Image Classification|resnet18_w1_0|224,resnet18_w1_0,224,NVIDIA Jetson Orin Nano,1,1,1,0,included
+Image Classification,Image Classification|resnet18_w1_5|224,resnet18_w1_5,224,NVIDIA Jetson Orin Nano,1,1,1,0,included
+Image Classification,Image Classification|resnet18_w2_0|224,resnet18_w2_0,224,NVIDIA Jetson Orin Nano,1,1,1,0,included
+Image Classification,Image Classification|resnet34_w1_0|224,resnet34_w1_0,224,NVIDIA Jetson Orin Nano,1,1,1,0,included
+Image Classification,Image Classification|resnet50_w0_25|224,resnet50_w0_25,224,NVIDIA Jetson Orin Nano,1,1,1,0,included
+Image Classification,Image Classification|resnet50_w0_5|224,resnet50_w0_5,224,NVIDIA Jetson Orin Nano,1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|resnet50_w0_75|224,resnet50_w0_75,224,NVIDIA Jetson Orin Nano,1,1,1,0,included
+Image Classification,Image Classification|resnet50_w1_0|224,resnet50_w1_0,224,NVIDIA Jetson Orin Nano,1,1,1,1,included
+Image Classification,Image Classification|resnet50_w1_5|224,resnet50_w1_5,224,NVIDIA Jetson Orin Nano,1,1,1,0,included
+Image Classification,Image Classification|resnet50_w2_0|224,resnet50_w2_0,224,NVIDIA Jetson Orin Nano,1,1,1,0,included
+Image Classification,Image Classification|resnext50_c16_w1_0|224,resnext50_c16_w1_0,224,NVIDIA Jetson Orin Nano,1,1,1,0,included
+Image Classification,Image Classification|resnext50_c32_w1_0|224,resnext50_c32_w1_0,224,NVIDIA Jetson Orin Nano,1,1,1,0,included
+Image Classification,Image Classification|resnext50_c64_w1_0|224,resnext50_c64_w1_0,224,NVIDIA Jetson Orin Nano,1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|resnext50_c8_w1_0|224,resnext50_c8_w1_0,224,NVIDIA Jetson Orin Nano,1,1,1,0,included
+Image Classification,Image Classification|shufflenet_v2_x1_0|224,shufflenet_v2_x1_0,224,NVIDIA Jetson Orin Nano,1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|shufflenet_v2_x1_5|224,shufflenet_v2_x1_5,224,NVIDIA Jetson Orin Nano,1,1,1,0,included
+Image Classification,Image Classification|shufflenet_v2_x2_0|224,shufflenet_v2_x2_0,224,NVIDIA Jetson Orin Nano,0,0,0,0,relative_quality_loss
+Image Classification,Image Classification|convnext_base|224,convnext_base,224,Apple M4 ANE (INT8),1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|convnext_small|224,convnext_small,224,Apple M4 ANE (INT8),1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|convnext_tiny|224,convnext_tiny,224,Apple M4 ANE (INT8),1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|densenet121|224,densenet121,224,Apple M4 ANE (INT8),0,0,0,0,relative_quality_loss
+Image Classification,Image Classification|densenet169|224,densenet169,224,Apple M4 ANE (INT8),0,0,0,0,relative_quality_loss
+Image Classification,Image Classification|densenet201|224,densenet201,224,Apple M4 ANE (INT8),0,0,0,0,relative_quality_loss
+Image Classification,Image Classification|hf_vit_base_patch16_224|224,hf_vit_base_patch16_224,224,Apple M4 ANE (INT8),0,0,0,0,relative_quality_loss
+Image Classification,Image Classification|hf_vit_small_patch16_224|224,hf_vit_small_patch16_224,224,Apple M4 ANE (INT8),0,0,0,0,relative_quality_loss
+Image Classification,Image Classification|hf_vit_tiny_patch16_224|224,hf_vit_tiny_patch16_224,224,Apple M4 ANE (INT8),0,0,0,0,absolute_quality_or_invalid_measurement
+Image Classification,Image Classification|mobilenetv2_elu_w1_0|224,mobilenetv2_elu_w1_0,224,Apple M4 ANE (INT8),0,0,0,0,relative_quality_loss
+Image Classification,Image Classification|mobilenetv2_gelu_w1_0|224,mobilenetv2_gelu_w1_0,224,Apple M4 ANE (INT8),0,0,0,0,relative_quality_loss
+Image Classification,Image Classification|mobilenetv2_hardswish_w1_0|224,mobilenetv2_hardswish_w1_0,224,Apple M4 ANE (INT8),0,0,0,0,relative_quality_loss
+Image Classification,Image Classification|mobilenetv2_leakyrelu_w1_0|224,mobilenetv2_leakyrelu_w1_0,224,Apple M4 ANE (INT8),1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|mobilenetv2_mish_w1_0|224,mobilenetv2_mish_w1_0,224,Apple M4 ANE (INT8),0,0,0,0,relative_quality_loss
+Image Classification,Image Classification|mobilenetv2_prelu_w1_0|224,mobilenetv2_prelu_w1_0,224,Apple M4 ANE (INT8),1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|mobilenetv2_relu6_w1_0|224,mobilenetv2_relu6_w1_0,224,Apple M4 ANE (INT8),1,1,1,0,included
+Image Classification,Image Classification|mobilenetv2_relu_w1_0|224,mobilenetv2_relu_w1_0,224,Apple M4 ANE (INT8),1,1,1,0,included
+Image Classification,Image Classification|mobilenetv2_selu_w1_0|224,mobilenetv2_selu_w1_0,224,Apple M4 ANE (INT8),0,0,0,0,relative_quality_loss
+Image Classification,Image Classification|mobilenetv2_silu_w1_0|224,mobilenetv2_silu_w1_0,224,Apple M4 ANE (INT8),0,0,0,0,relative_quality_loss
+Image Classification,Image Classification|mobilenetv2_w0_25|224,mobilenetv2_w0_25,224,Apple M4 ANE (INT8),0,0,0,0,relative_quality_loss
+Image Classification,Image Classification|mobilenetv2_w0_5|224,mobilenetv2_w0_5,224,Apple M4 ANE (INT8),0,0,0,0,relative_quality_loss
+Image Classification,Image Classification|mobilenetv2_w0_75|224,mobilenetv2_w0_75,224,Apple M4 ANE (INT8),1,1,1,0,included
+Image Classification,Image Classification|mobilenetv2_w1_0|224,mobilenetv2_w1_0,224,Apple M4 ANE (INT8),1,1,1,1,included
+Image Classification,Image Classification|mobilenetv2_w1_5|224,mobilenetv2_w1_5,224,Apple M4 ANE (INT8),1,1,1,0,included
+Image Classification,Image Classification|mobilenetv2_w2_0|224,mobilenetv2_w2_0,224,Apple M4 ANE (INT8),1,1,1,0,included
+Image Classification,Image Classification|regnet_x_1_6gf|224,regnet_x_1_6gf,224,Apple M4 ANE (INT8),1,1,1,0,included
+Image Classification,Image Classification|regnet_x_3_2gf|224,regnet_x_3_2gf,224,Apple M4 ANE (INT8),1,1,1,0,included
+Image Classification,Image Classification|regnet_x_400mf|224,regnet_x_400mf,224,Apple M4 ANE (INT8),1,1,1,0,included
+Image Classification,Image Classification|regnet_x_800mf|224,regnet_x_800mf,224,Apple M4 ANE (INT8),1,1,1,0,included
+Image Classification,Image Classification|regnet_x_8gf|224,regnet_x_8gf,224,Apple M4 ANE (INT8),1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|regnet_y_1_6gf|224,regnet_y_1_6gf,224,Apple M4 ANE (INT8),1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|regnet_y_3_2gf|224,regnet_y_3_2gf,224,Apple M4 ANE (INT8),1,1,1,0,included
+Image Classification,Image Classification|regnet_y_400mf|224,regnet_y_400mf,224,Apple M4 ANE (INT8),1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|regnet_y_800mf|224,regnet_y_800mf,224,Apple M4 ANE (INT8),1,1,1,0,included
+Image Classification,Image Classification|regnet_y_8gf|224,regnet_y_8gf,224,Apple M4 ANE (INT8),1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|resnet101_w1_0|224,resnet101_w1_0,224,Apple M4 ANE (INT8),1,1,1,1,included
+Image Classification,Image Classification|resnet10_w1_0|224,resnet10_w1_0,224,Apple M4 ANE (INT8),1,1,1,0,included
+Image Classification,Image Classification|resnet18_elu_w1_0|224,resnet18_elu_w1_0,224,Apple M4 ANE (INT8),1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|resnet18_gelu_w1_0|224,resnet18_gelu_w1_0,224,Apple M4 ANE (INT8),1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|resnet18_hardswish_w1_0|224,resnet18_hardswish_w1_0,224,Apple M4 ANE (INT8),1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|resnet18_leakyrelu_w1_0|224,resnet18_leakyrelu_w1_0,224,Apple M4 ANE (INT8),1,1,1,0,included
+Image Classification,Image Classification|resnet18_mish_w1_0|224,resnet18_mish_w1_0,224,Apple M4 ANE (INT8),1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|resnet18_prelu_w1_0|224,resnet18_prelu_w1_0,224,Apple M4 ANE (INT8),1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|resnet18_relu6_w1_0|224,resnet18_relu6_w1_0,224,Apple M4 ANE (INT8),1,1,1,0,included
+Image Classification,Image Classification|resnet18_relu_w1_0|224,resnet18_relu_w1_0,224,Apple M4 ANE (INT8),1,1,1,0,included
+Image Classification,Image Classification|resnet18_selu_w1_0|224,resnet18_selu_w1_0,224,Apple M4 ANE (INT8),1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|resnet18_silu_w1_0|224,resnet18_silu_w1_0,224,Apple M4 ANE (INT8),1,1,1,0,included
+Image Classification,Image Classification|resnet18_w0_25|224,resnet18_w0_25,224,Apple M4 ANE (INT8),1,1,1,0,included
+Image Classification,Image Classification|resnet18_w0_5|224,resnet18_w0_5,224,Apple M4 ANE (INT8),1,1,1,0,included
+Image Classification,Image Classification|resnet18_w0_75|224,resnet18_w0_75,224,Apple M4 ANE (INT8),1,1,1,0,included
+Image Classification,Image Classification|resnet18_w1_0|224,resnet18_w1_0,224,Apple M4 ANE (INT8),1,1,1,0,included
+Image Classification,Image Classification|resnet18_w1_5|224,resnet18_w1_5,224,Apple M4 ANE (INT8),1,1,1,0,included
+Image Classification,Image Classification|resnet18_w2_0|224,resnet18_w2_0,224,Apple M4 ANE (INT8),1,1,1,0,included
+Image Classification,Image Classification|resnet34_w1_0|224,resnet34_w1_0,224,Apple M4 ANE (INT8),1,1,1,0,included
+Image Classification,Image Classification|resnet50_w0_25|224,resnet50_w0_25,224,Apple M4 ANE (INT8),1,1,1,0,included
+Image Classification,Image Classification|resnet50_w0_5|224,resnet50_w0_5,224,Apple M4 ANE (INT8),0,0,0,0,relative_quality_loss
+Image Classification,Image Classification|resnet50_w0_75|224,resnet50_w0_75,224,Apple M4 ANE (INT8),1,1,1,0,included
+Image Classification,Image Classification|resnet50_w1_0|224,resnet50_w1_0,224,Apple M4 ANE (INT8),1,1,1,1,included
+Image Classification,Image Classification|resnet50_w1_5|224,resnet50_w1_5,224,Apple M4 ANE (INT8),1,1,1,0,included
+Image Classification,Image Classification|resnet50_w2_0|224,resnet50_w2_0,224,Apple M4 ANE (INT8),1,1,1,0,included
+Image Classification,Image Classification|resnext50_c16_w1_0|224,resnext50_c16_w1_0,224,Apple M4 ANE (INT8),1,1,1,0,included
+Image Classification,Image Classification|resnext50_c32_w1_0|224,resnext50_c32_w1_0,224,Apple M4 ANE (INT8),1,1,1,0,included
+Image Classification,Image Classification|resnext50_c64_w1_0|224,resnext50_c64_w1_0,224,Apple M4 ANE (INT8),1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|resnext50_c8_w1_0|224,resnext50_c8_w1_0,224,Apple M4 ANE (INT8),1,1,1,0,included
+Image Classification,Image Classification|shufflenet_v2_x1_0|224,shufflenet_v2_x1_0,224,Apple M4 ANE (INT8),1,0,0,0,not_gate_feasible_in_all_stacks
+Image Classification,Image Classification|shufflenet_v2_x1_5|224,shufflenet_v2_x1_5,224,Apple M4 ANE (INT8),1,1,1,0,included
+Image Classification,Image Classification|shufflenet_v2_x2_0|224,shufflenet_v2_x2_0,224,Apple M4 ANE (INT8),1,0,0,0,not_gate_feasible_in_all_stacks

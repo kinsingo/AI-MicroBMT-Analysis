@@ -1,0 +1,61 @@
+scenario,accelerator,model,status,throughput_original,throughput_scaled,plot_radius
+Offline,Mobilint-ARIES,yolov5nu,measured,796.1184439,100,100
+Offline,Mobilint-ARIES,yolov5su,measured,597.3018393,95.7056164576,95.7056164576
+Offline,Mobilint-ARIES,yolov5mu,measured,305.8207684,85.7096385213,85.7096385213
+Offline,Mobilint-ARIES,yolov7,measured,171.8713977,77.1223682475,77.1223682475
+Offline,Mobilint-ARIES,yolov7x,measured,103.5016064,69.5883873835,69.5883873835
+Offline,Mobilint-ARIES,yolov8n,measured,744.726527,99.0024801677,99.0024801677
+Offline,Mobilint-ARIES,yolov8s,measured,521.81315,93.6868891124,93.6868891124
+Offline,Mobilint-ARIES,yolov8m,measured,255.7452801,83.0426843535,83.0426843535
+Offline,Mobilint-ARIES,yolov9t,measured,666.2897377,97.3390382923,97.3390382923
+Offline,Mobilint-ARIES,yolov9s,measured,489.6421745,92.7362977339,92.7362977339
+Offline,Mobilint-ARIES,yolov9m,measured,243.3752482,82.3035810043,82.3035810043
+Offline,Mobilint-ARIES,yolov10n,measured,770.5353261,99.5117376995,99.5117376995
+Offline,Mobilint-ARIES,yolov10s,measured,549.6647683,94.4637497332,94.4637497332
+Offline,Mobilint-ARIES,yolov10m,measured,266.555759,83.6600096616,83.6600096616
+Offline,Mobilint-ARIES,yolo11n,measured,705.5366637,98.1944600346,98.1944600346
+Offline,Mobilint-ARIES,yolo11s,measured,477.7615692,92.3694009279,92.3694009279
+Offline,Mobilint-ARIES,yolo11m,measured,227.5829362,81.3036437223,81.3036437223
+Offline,Mobilint-ARIES,yolo12n,measured,448.1791323,91.4147398324,91.4147398324
+Offline,Mobilint-ARIES,yolo12s,measured,268.4211375,83.7640020192,83.7640020192
+Offline,Mobilint-ARIES,yolo12m,measured,149.1137473,75.0095923035,75.0095923035
+Offline,DeepX M1,yolov5nu,measured,99.88387235,69.0610359449,69.0610359449
+Offline,DeepX M1,yolov5su,measured,101.0554335,69.2338551195,69.2338551195
+Offline,DeepX M1,yolov5mu,measured,99.72064923,69.03679945,69.03679945
+Offline,DeepX M1,yolov7,measured,45.72820215,57.5414757598,57.5414757598
+Offline,DeepX M1,yolov7x,measured,44.04505541,56.9923866323,56.9923866323
+Offline,DeepX M1,yolov8n,measured,101.4213354,69.2874236169,69.2874236169
+Offline,DeepX M1,yolov8s,measured,101.7258276,69.3318559672,69.3318559672
+Offline,DeepX M1,yolov8m,measured,96.06229648,68.4830228697,68.4830228697
+Offline,DeepX M1,yolov9t,measured,100.0404756,69.0842526444,69.0842526444
+Offline,DeepX M1,yolov9s,measured,102.8572239,69.4958064571,69.4958064571
+Offline,DeepX M1,yolov9m,measured,97.04182125,68.6333166288,68.6333166288
+Offline,DeepX M1,yolov10n,measured,88.19794771,67.2183180194,67.2183180194
+Offline,DeepX M1,yolov10s,measured,85.60149611,66.7761547869,66.7761547869
+Offline,DeepX M1,yolov10m,measured,84.23324765,66.537784852,66.537784852
+Offline,DeepX M1,yolo11n,measured,103.777867,69.6279041026,69.6279041026
+Offline,DeepX M1,yolo11s,measured,101.3778595,69.2810687179,69.2810687179
+Offline,DeepX M1,yolo11m,measured,81.32369016,66.0179127706,66.0179127706
+Offline,DeepX M1,yolo12n,measured,46.03691992,57.6400379136,57.6400379136
+Offline,DeepX M1,yolo12s,measured,23.22404259,47.7075897419,47.7075897419
+Offline,DeepX M1,yolo12m,measured,13.32090399,39.840128433,39.840128433
+Offline,Hailo-8,yolov5nu,measured,70.25605158,63.8568725572,63.8568725572
+Offline,Hailo-8,yolov5su,measured,72.6034691,64.3420153984,64.3420153984
+Offline,Hailo-8,yolov5mu,measured,58.8302451,61.2409713418,61.2409713418
+Offline,Hailo-8,yolov7,measured,59.2486063,61.3452690926,61.3452690926
+Offline,Hailo-8,yolov7x,measured,32.27597324,52.4597199761,52.4597199761
+Offline,Hailo-8,yolov8n,measured,71.27964164,64.0703548318,64.0703548318
+Offline,Hailo-8,yolov8s,measured,71.88597027,64.195390858,64.195390858
+Offline,Hailo-8,yolov8m,measured,60.48996956,61.6505319988,61.6505319988
+Offline,Hailo-8,yolov9t,measured,68.25489103,63.4304997859,63.4304997859
+Offline,Hailo-8,yolov9s,measured,64.81833017,62.6687070508,62.6687070508
+Offline,Hailo-8,yolov9m,measured,57.85830217,60.99582243,60.99582243
+Offline,Hailo-8,yolov10n,measured,88.57008904,67.2806350819,67.2806350819
+Offline,Hailo-8,yolov10s,measured,83.82573558,66.4660500275,66.4660500275
+Offline,Hailo-8,yolov10m,measured,52.14695245,59.4680259538,59.4680259538
+Offline,Hailo-8,yolo11n,measured,68.87910801,63.5648052045,63.5648052045
+Offline,Hailo-8,yolo11s,measured,65.09473488,62.7314329036,62.7314329036
+Offline,Hailo-8,yolo11m,measured,36.28444654,54.1621685432,54.1621685432
+Offline,Hailo-8,yolo12n,missing_deployment,,,
+Offline,Hailo-8,yolo12s,missing_deployment,,,
+Offline,Hailo-8,yolo12m,missing_deployment,,,

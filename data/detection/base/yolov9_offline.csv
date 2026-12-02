@@ -8,12 +8,6 @@ Object Detection,Offline,50.34733963,68.25489103,Hailo-8,yolov9t
 Object Detection,Offline,51.73718262,100.0404756,DeepX M1,yolov9t
 Object Detection,Offline,60.86295319,102.8572239,DeepX M1,yolov9s
 Object Detection,Offline,66.09468079,97.04182125,DeepX M1,yolov9m
-Object Detection,Offline,51.96505356,213.7749514,Apple M4 ANE,yolov9t
-Object Detection,Offline,61.23960495,146.989935,Apple M4 ANE,yolov9s
-Object Detection,Offline,66.20127106,81.77958919,Apple M4 ANE,yolov9m
-Object Detection,Offline,51.99168396,48.35619353,Apple M4 CPU,yolov9t
-Object Detection,Offline,61.23288727,17.77184055,Apple M4 CPU,yolov9s
-Object Detection,Offline,66.19837952,5.926545483,Apple M4 CPU,yolov9m
-Object Detection,Offline,51.99174118,246.7551001,RTX PRO 6000 Max-Q,yolov9t
-Object Detection,Offline,61.23288727,166.4119228,RTX PRO 6000 Max-Q,yolov9s
-Object Detection,Offline,66.19841766,150.5083745,RTX PRO 6000 Max-Q,yolov9m
+Object Detection,Offline,51.99168396,48.35619353,Apple M4 ANE (CPU),yolov9t
+Object Detection,Offline,61.23288727,17.77184055,Apple M4 ANE (CPU),yolov9s
+Object Detection,Offline,66.19837952,5.926545483,Apple M4 ANE (CPU),yolov9m

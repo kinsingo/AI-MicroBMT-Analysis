@@ -1,0 +1,155 @@
+{
+  "schema_version": 4,
+  "s6_definition": "throughput_per_vendor_peak_relative_to_task_max",
+  "s6_common": {
+    "classification": {"Mobilint-ARIES": 0.654, "DeepX M1": 0.961, "Hailo-8": 0.950, "Qualcomm QCS6490": 0.635, "NVIDIA Jetson Orin Nano": 0.203, "Apple M4 ANE (INT8)": 1.000},
+    "detection": {"Mobilint-ARIES": 1.000, "DeepX M1": 0.666, "Hailo-8": 0.432}
+  },
+  "classification_decisions": {
+    "Accuracy-first": ["Mobilint-ARIES", 0.755832, 0.011631, 12, 0.001638],
+    "Latency-first": ["Apple M4 ANE (INT8)", 0.745520, 0.032096, 12, 0.017383],
+    "Throughput-first": ["Mobilint-ARIES", 0.744379, 0.007428, 9, 0.000244],
+    "Concurrency-first": ["Mobilint-ARIES", 0.744112, 0.051203, 12, 0.038161]
+  },
+  "measurement_files": 36,
+  "measurement_rows": 1591,
+  "classification": {
+    "suite": 67,
+    "candidates": 6,
+    "cells": 402,
+    "measured_common": 56,
+    "common": 34,
+    "offline_common": 34,
+    "common_fixed_models": 3,
+    "fixed_cells": 72,
+    "host_common": 38
+  },
+  "detection": {
+    "suite": 20,
+    "candidates": 3,
+    "cells": 60,
+    "measured_common": 17,
+    "common": 11,
+    "offline_common": 11,
+    "common_fixed_models": 4,
+    "fixed_cells": 60,
+    "host_common": 11
+  },
+  "profile_count": 4,
+  "classification_cases": {
+    "Mobilint-ARIES": [
+      63,
+      0,
+      4,
+      0
+    ],
+    "DeepX M1": [
+      48,
+      5,
+      3,
+      11
+    ],
+    "Hailo-8": [
+      48,
+      1,
+      6,
+      12
+    ],
+    "Qualcomm QCS6490": [
+      44,
+      9,
+      12,
+      2
+    ],
+    "NVIDIA Jetson Orin Nano": [
+      51,
+      1,
+      14,
+      1
+    ],
+    "Apple M4 ANE (INT8)": [
+      52,
+      0,
+      14,
+      1
+    ]
+  },
+  "detection_cases": {
+    "Mobilint-ARIES": [
+      17,
+      0,
+      3,
+      0
+    ],
+    "DeepX M1": [
+      19,
+      1,
+      0,
+      0
+    ],
+    "Hailo-8": [
+      14,
+      0,
+      2,
+      4
+    ]
+  },
+  "classification_host_cases": {
+    "Mobilint-ARIES": [
+      62,
+      1,
+      4,
+      0
+    ],
+    "DeepX M1": [
+      48,
+      5,
+      3,
+      11
+    ],
+    "Hailo-8": [
+      49,
+      0,
+      6,
+      12
+    ],
+    "Qualcomm QCS6490": [
+      53,
+      0,
+      12,
+      2
+    ],
+    "NVIDIA Jetson Orin Nano": [
+      52,
+      0,
+      14,
+      1
+    ],
+    "Apple M4 ANE (INT8)": [
+      52,
+      0,
+      14,
+      1
+    ]
+  },
+  "detection_host_cases": {
+    "Mobilint-ARIES": [
+      17,
+      0,
+      3,
+      0
+    ],
+    "DeepX M1": [
+      20,
+      0,
+      0,
+      0
+    ],
+    "Hailo-8": [
+      14,
+      0,
+      2,
+      4
+    ]
+  }
+}

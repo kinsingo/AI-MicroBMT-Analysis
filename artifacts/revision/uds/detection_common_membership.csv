@@ -1,0 +1,61 @@
+Task,WorkloadID,Model,Resolution,Device,GatePassed,InCommon,InOfflineSupport,InFixedNSupport,Reason
+Object Detection,Object Detection|yolo11m|640,yolo11m,640,Mobilint-ARIES,1,1,1,0,included
+Object Detection,Object Detection|yolo11n|640,yolo11n,640,Mobilint-ARIES,1,1,1,0,included
+Object Detection,Object Detection|yolo11s|640,yolo11s,640,Mobilint-ARIES,1,1,1,1,included
+Object Detection,Object Detection|yolo12m|640,yolo12m,640,Mobilint-ARIES,1,0,0,0,not_gate_feasible_in_all_stacks
+Object Detection,Object Detection|yolo12n|640,yolo12n,640,Mobilint-ARIES,1,0,0,0,not_gate_feasible_in_all_stacks
+Object Detection,Object Detection|yolo12s|640,yolo12s,640,Mobilint-ARIES,1,0,0,0,not_gate_feasible_in_all_stacks
+Object Detection,Object Detection|yolov10m|640,yolov10m,640,Mobilint-ARIES,1,0,0,0,not_gate_feasible_in_all_stacks
+Object Detection,Object Detection|yolov10n|640,yolov10n,640,Mobilint-ARIES,1,0,0,0,not_gate_feasible_in_all_stacks
+Object Detection,Object Detection|yolov10s|640,yolov10s,640,Mobilint-ARIES,1,0,0,0,not_gate_feasible_in_all_stacks
+Object Detection,Object Detection|yolov5mu|640,yolov5mu,640,Mobilint-ARIES,0,0,0,0,relative_quality_loss
+Object Detection,Object Detection|yolov5nu|640,yolov5nu,640,Mobilint-ARIES,0,0,0,0,relative_quality_loss
+Object Detection,Object Detection|yolov5su|640,yolov5su,640,Mobilint-ARIES,1,1,1,1,included
+Object Detection,Object Detection|yolov7|640,yolov7,640,Mobilint-ARIES,1,1,1,0,included
+Object Detection,Object Detection|yolov7x|640,yolov7x,640,Mobilint-ARIES,1,1,1,0,included
+Object Detection,Object Detection|yolov8m|640,yolov8m,640,Mobilint-ARIES,1,1,1,1,included
+Object Detection,Object Detection|yolov8n|640,yolov8n,640,Mobilint-ARIES,1,1,1,1,included
+Object Detection,Object Detection|yolov8s|640,yolov8s,640,Mobilint-ARIES,0,0,0,0,relative_quality_loss
+Object Detection,Object Detection|yolov9m|640,yolov9m,640,Mobilint-ARIES,1,1,1,0,included
+Object Detection,Object Detection|yolov9s|640,yolov9s,640,Mobilint-ARIES,1,1,1,0,included
+Object Detection,Object Detection|yolov9t|640,yolov9t,640,Mobilint-ARIES,1,1,1,0,included
+Object Detection,Object Detection|yolo11m|640,yolo11m,640,DeepX M1,1,1,1,0,included
+Object Detection,Object Detection|yolo11n|640,yolo11n,640,DeepX M1,1,1,1,0,included
+Object Detection,Object Detection|yolo11s|640,yolo11s,640,DeepX M1,1,1,1,1,included
+Object Detection,Object Detection|yolo12m|640,yolo12m,640,DeepX M1,1,0,0,0,not_gate_feasible_in_all_stacks
+Object Detection,Object Detection|yolo12n|640,yolo12n,640,DeepX M1,0,0,0,0,single_stream_latency
+Object Detection,Object Detection|yolo12s|640,yolo12s,640,DeepX M1,1,0,0,0,not_gate_feasible_in_all_stacks
+Object Detection,Object Detection|yolov10m|640,yolov10m,640,DeepX M1,1,0,0,0,not_gate_feasible_in_all_stacks
+Object Detection,Object Detection|yolov10n|640,yolov10n,640,DeepX M1,1,0,0,0,not_gate_feasible_in_all_stacks
+Object Detection,Object Detection|yolov10s|640,yolov10s,640,DeepX M1,1,0,0,0,not_gate_feasible_in_all_stacks
+Object Detection,Object Detection|yolov5mu|640,yolov5mu,640,DeepX M1,1,0,0,0,not_gate_feasible_in_all_stacks
+Object Detection,Object Detection|yolov5nu|640,yolov5nu,640,DeepX M1,1,0,0,0,not_gate_feasible_in_all_stacks
+Object Detection,Object Detection|yolov5su|640,yolov5su,640,DeepX M1,1,1,1,1,included
+Object Detection,Object Detection|yolov7|640,yolov7,640,DeepX M1,1,1,1,0,included
+Object Detection,Object Detection|yolov7x|640,yolov7x,640,DeepX M1,1,1,1,0,included
+Object Detection,Object Detection|yolov8m|640,yolov8m,640,DeepX M1,1,1,1,1,included
+Object Detection,Object Detection|yolov8n|640,yolov8n,640,DeepX M1,1,1,1,1,included
+Object Detection,Object Detection|yolov8s|640,yolov8s,640,DeepX M1,1,0,0,0,not_gate_feasible_in_all_stacks
+Object Detection,Object Detection|yolov9m|640,yolov9m,640,DeepX M1,1,1,1,0,included
+Object Detection,Object Detection|yolov9s|640,yolov9s,640,DeepX M1,1,1,1,0,included
+Object Detection,Object Detection|yolov9t|640,yolov9t,640,DeepX M1,1,1,1,0,included
+Object Detection,Object Detection|yolo11m|640,yolo11m,640,Hailo-8,1,1,1,0,included
+Object Detection,Object Detection|yolo11n|640,yolo11n,640,Hailo-8,1,1,1,0,included
+Object Detection,Object Detection|yolo11s|640,yolo11s,640,Hailo-8,1,1,1,1,included
+Object Detection,Object Detection|yolo12m|640,yolo12m,640,Hailo-8,0,0,0,0,absent_result
+Object Detection,Object Detection|yolo12n|640,yolo12n,640,Hailo-8,0,0,0,0,absent_result
+Object Detection,Object Detection|yolo12s|640,yolo12s,640,Hailo-8,0,0,0,0,absent_result
+Object Detection,Object Detection|yolov10m|640,yolov10m,640,Hailo-8,0,0,0,0,absolute_quality_or_invalid_measurement
+Object Detection,Object Detection|yolov10n|640,yolov10n,640,Hailo-8,0,0,0,0,relative_quality_loss
+Object Detection,Object Detection|yolov10s|640,yolov10s,640,Hailo-8,0,0,0,0,relative_quality_loss
+Object Detection,Object Detection|yolov5mu|640,yolov5mu,640,Hailo-8,1,0,0,0,not_gate_feasible_in_all_stacks
+Object Detection,Object Detection|yolov5nu|640,yolov5nu,640,Hailo-8,1,0,0,0,not_gate_feasible_in_all_stacks
+Object Detection,Object Detection|yolov5su|640,yolov5su,640,Hailo-8,1,1,1,1,included
+Object Detection,Object Detection|yolov7|640,yolov7,640,Hailo-8,1,1,1,0,included
+Object Detection,Object Detection|yolov7x|640,yolov7x,640,Hailo-8,1,1,1,0,included
+Object Detection,Object Detection|yolov8m|640,yolov8m,640,Hailo-8,1,1,1,1,included
+Object Detection,Object Detection|yolov8n|640,yolov8n,640,Hailo-8,1,1,1,1,included
+Object Detection,Object Detection|yolov8s|640,yolov8s,640,Hailo-8,1,0,0,0,not_gate_feasible_in_all_stacks
+Object Detection,Object Detection|yolov9m|640,yolov9m,640,Hailo-8,1,1,1,0,included
+Object Detection,Object Detection|yolov9s|640,yolov9s,640,Hailo-8,1,1,1,0,included
+Object Detection,Object Detection|yolov9t|640,yolov9t,640,Hailo-8,1,1,1,0,included

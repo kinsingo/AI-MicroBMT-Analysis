@@ -1,0 +1,38 @@
+# DeepX M1 · Classification
+
+RK3588, Ubuntu 24.04. Use DX-COM 2.2.0 on a supported compilation host and DX-RT 3.2.0 on the RK3588 host. The compiler produces DXNN. These are the reported experimental versions. [Vendor documentation](https://github.com/DEEPX-AI/dx-compiler)
+
+## Download the inputs
+
+Install the AI-BMT GUI application, matching C++ SDK and user manual for the target OS and architecture. In **Data Download**, choose **Classification**, download the original ONNX models and dataset, and locate the accompanying `Calibration_Images`. Keep the evaluation split separate. Set `GUIDE` to the absolute path of this guide's directory and `AI_BMT_SDK` to an extracted working copy of the SDK. Compile in a separate work directory. Set `ONNX` and `CAL` to the chosen source model and calibration directory where the commands use them. [Application](https://www.ai-bmt.com/) · [User manual](https://github.com/kinsingo/SNU_BMT_DOCX)
+
+![AI-BMT Data Download tab](../../../docs/assets/download_model_dataset.png)
+
+[Download instructions](https://github.com/kinsingo/AI-MicroBMT/blob/910d653a3b03fb6ec2ba12108dc371d28c84b7ea/README.md#L55-L70) · [Original screenshot](https://github.com/kinsingo/AI-MicroBMT/blob/910d653a3b03fb6ec2ba12108dc371d28c84b7ea/download_model_dataset.png)
+
+## Convert the models
+
+Place or link the downloaded calibration directory at `Calibration_Images_Classification/` under a new work directory. Inspect the ONNX input name and the input specification in [the DX-COM configuration](compiler/classification.json). The recipe uses 1,024 images and exponential-moving-average calibration. Match the model input name before compilation. Record any change to the JSON beside the produced DXNN.
+
+~~~sh
+dxcom -m "$ONNX" -c "$GUIDE/compiler/classification.json" -o "$PWD/dx-output"
+~~~
+
+The binary distribution of this compiler can also expose the executable as `dx_com`. Use the name supplied by the installed 2.2.0 distribution.
+
+## Build the adapter
+
+The [release entry point](runtime/main.cpp) selects the asynchronous adapter. Each input has a separate output buffer and request ID. The host submits a group of requests before waiting by ID. The inspected classification code caps this group at 30. The HAL returns one classification result per image. A single-core archive is available in `runtime/archived/`. The current board project entry point selected a CPU comparison.
+
+~~~sh
+cmake -S "$GUIDE/runtime" -B "$PWD/hal-build" -DAI_BMT_SDK="$AI_BMT_SDK"
+cmake --build "$PWD/hal-build" --target AI_BMT_GUI_Submitter
+~~~
+
+Run the resulting native target with the matching GUI libraries, plugins, datasets and model tree as described in the [measurement procedure](../../README.md#run-and-compare). Install the executable under a separate working copy of the SDK’s `build/` directory for versions of the GUI that resolve resources relative to the executable.
+
+## Measure and compare
+
+Begin with MobileNetV2 at 224 × 224. Run Single-Stream first, then fixed-N at 2, 3, 4 and 8, then Offline. Save the model digest, selected adapter and submission settings with each result. Expand to the 67-model classification suite, and compare Top-1, latency in ms and throughput in samples/s with the [base measurements](../../../data/classification/base/) and [fixed-N results](../../../data/classification/fixed_n/multi_stream.csv). The shared procedure gives the evaluation and timing sample counts and both CPU reference paths.
+
+The older published multi-request example uses a different upper limit. The historical fixed-N rows have no matching binary hash, device scheduler trace or exact DXNN digest. These materials were checked at source level. A new on-device compilation and performance run was not performed for this revision.

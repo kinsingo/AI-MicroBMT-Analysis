@@ -1,0 +1,7 @@
+BoundsPolicy,Component,Lower,Upper,SupportCount,MetadataStatus
+common,S2,1,16.458098473625707,33,not_applicable
+common,S4,1.0,117.99250351109175,33,not_applicable
+common,S6,0.0,5.321971568181818,3,complete
+conditional,S2,1,16.458098473625707,50,not_applicable
+conditional,S4,1.0,117.99250351109175,50,not_applicable
+conditional,S6,0.0,5.246915331249999,3,complete

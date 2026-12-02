@@ -1,0 +1,5 @@
+# Preserve the exact bytes covered by the input, artifact and HAL manifests.
+data/** -text
+config/paper.json -text
+artifacts/** -text
+deployment/** -text

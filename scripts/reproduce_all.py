@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Run the complete logged-result analysis from public inputs."""
+"""Reproduce all manuscript analyses from the packaged INT8 campaign."""
 
 from __future__ import annotations
 
@@ -28,17 +28,19 @@ def sha256(path: Path) -> str:
     return digest.hexdigest()
 
 
+def artifact_root() -> Path:
+    return REPO_ROOT / "artifacts" / "revision"
+
+
 def clean_artifacts() -> None:
-    target = (REPO_ROOT / "artifacts").resolve()
-    if target.parent != REPO_ROOT.resolve() or target.name != "artifacts":
+    """Clean only disposable revision outputs; historical results are retained."""
+    target = artifact_root().resolve()
+    expected = REPO_ROOT.resolve() / "artifacts" / "revision"
+    if target != expected:
         raise RuntimeError(f"Refusing to clean unexpected path: {target}")
-    target.mkdir(parents=True, exist_ok=True)
-    allowed = {"figures", "tables", "audits", "derived"}
-    for name in allowed:
-        child = target / name
-        if child.exists():
-            shutil.rmtree(child)
-        child.mkdir(parents=True)
+    if target.exists():
+        shutil.rmtree(target)
+    target.mkdir(parents=True)
 
 
 def invalidate_run_reports() -> None:
@@ -50,26 +52,26 @@ def invalidate_run_reports() -> None:
         "verification_results.json",
         "verification_report.md",
     ):
-        (REPO_ROOT / "artifacts" / "audits" / name).unlink(missing_ok=True)
+        (artifact_root() / "audits" / name).unlink(missing_ok=True)
 
 
 def copy_audit_sources() -> list[Path]:
     """Expose key plot-data sources under the stable audit filenames."""
 
     aliases = {
-        "artifacts/derived/concurrency/classification_fixed_n_224_plot_data.csv":
-            "artifacts/audits/classification_fixed_n_224_plot_data.csv",
-        "artifacts/derived/concurrency/classification_s6_workload.csv":
-            "artifacts/audits/classification_s6_workload.csv",
-        "artifacts/derived/detection_radar/single_stream_throughput_data.csv":
-            "artifacts/audits/detection_single_stream_throughput_data.csv",
-        "artifacts/derived/detection_radar/offline_throughput_data.csv":
-            "artifacts/audits/detection_offline_throughput_data.csv",
+        "concurrency/classification_fixed_n_224_plot_data.csv":
+            "audits/classification_fixed_n_224_plot_data.csv",
+        "concurrency/classification_s5_workload.csv":
+            "audits/classification_s5_workload.csv",
+        "detection_radar/single_stream_throughput_data.csv":
+            "audits/detection_single_stream_throughput_data.csv",
+        "detection_radar/offline_throughput_data.csv":
+            "audits/detection_offline_throughput_data.csv",
     }
     outputs: list[Path] = []
     for source_name, destination_name in aliases.items():
-        source = REPO_ROOT / source_name
-        destination = REPO_ROOT / destination_name
+        source = artifact_root() / source_name
+        destination = artifact_root() / destination_name
         if not source.is_file():
             raise RuntimeError(f"Missing audit source: {source}")
         destination.parent.mkdir(parents=True, exist_ok=True)
@@ -78,25 +80,30 @@ def copy_audit_sources() -> list[Path]:
     return outputs
 
 
-def write_run_manifest(started: float) -> Path:
+def write_run_manifest(started: float, *, retained_publication_figures: bool = False) -> Path:
     import matplotlib
     import numpy
     import pandas
     import seaborn
 
     artifacts = []
-    for path in sorted((REPO_ROOT / "artifacts").rglob("*")):
+    for path in sorted(artifact_root().rglob("*")):
         if not path.is_file() or path.name == "run_manifest.json":
             continue
         artifacts.append(
             {
-                "path": str(path.relative_to(REPO_ROOT)),
+                "path": path.relative_to(REPO_ROOT).as_posix(),
                 "bytes": path.stat().st_size,
                 "sha256": sha256(path),
             }
         )
     payload = {
-        "status": "generated; run verify_artifacts.py for manuscript validation",
+        "status": "generated_int8_campaign",
+        "component_ids": ["S1", "S2", "S3", "S4", "S5", "S6"],
+        "inputs": {
+            relative: sha256(REPO_ROOT / relative)
+            for relative in ("data/manifest.csv", "data/metadata/hardware.csv", "config/paper.json")
+        },
         "elapsed_seconds": round(time.monotonic() - started, 3),
         "environment": {
             "python": platform.python_version(),
@@ -108,25 +115,26 @@ def write_run_manifest(started: float) -> Path:
         },
         "artifact_count": len(artifacts),
         "artifacts": artifacts,
+        "figure_provenance": "retained_publication_files" if retained_publication_figures else "rendered_in_this_run",
     }
-    output = REPO_ROOT / "artifacts" / "audits" / "run_manifest.json"
+    output = artifact_root() / "audits" / "run_manifest.json"
     output.write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
     return output
 
 
 def main() -> int:
     parser = argparse.ArgumentParser(
-        description="Reproduce all data-derived Figure/Table artifacts in the AI-MicroBMT JPDC manuscript."
+        description="Reproduce all data-derived Figure/Table artifacts in the AI-MicroBMT JSA manuscript."
     )
-    parser.add_argument("--clean", action="store_true", help="Remove and regenerate only this repository's artifacts/ tree.")
+    parser.add_argument("--clean", action="store_true", help="Regenerate artifacts/revision only; historical results remain untouched.")
     args = parser.parse_args()
     started = time.monotonic()
     os.chdir(REPO_ROOT)
     if args.clean:
         clean_artifacts()
     else:
-        for name in ("figures", "tables", "audits", "derived"):
-            (REPO_ROOT / "artifacts" / name).mkdir(parents=True, exist_ok=True)
+        for name in ("figures", "tables", "audits"):
+            (artifact_root() / name).mkdir(parents=True, exist_ok=True)
     invalidate_run_reports()
 
     with tempfile.TemporaryDirectory(prefix="microbmt-matplotlib-") as mpl_config:
@@ -137,15 +145,15 @@ def main() -> int:
 
         print("[1/9] Validating public inputs and release boundary")
         validate_inputs(REPO_ROOT)
-        print("[2/9] Reproducing activation, resolution, feasibility, and scenario analyses")
+        print("[2/9] Reproducing activation, feasibility, and scenario analyses")
         classification.run(REPO_ROOT)
-        print("[3/9] Computing base-suite and resolution component intermediates")
+        print("[3/9] Computing base-suite component intermediates")
         base_scores.main()
-        print("[4/9] Computing classification/detection fixed-N S6 and detection components")
+        print("[4/9] Computing fixed-N diagnostics and detection components")
         concurrency.main()
         print("[5/9] Rendering the classification fixed-N publication Figure")
         fixed_n_figure.main()
-        print("[6/9] Computing final S1--S8 matrices and profile-specific UDSs")
+        print("[6/9] Computing common/conditional S1--S6 revision matrices")
         uds.main()
         print("[7/9] Rendering the object-detection throughput radar")
         detection_radar.run(REPO_ROOT)

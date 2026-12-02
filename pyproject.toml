@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "microbmt-analysis"
 version = "1.0.0"
-description = "Reproducible logged-result analysis for the AI-MicroBMT JPDC manuscript"
+description = "Reproducible logged-result analysis for the AI-MicroBMT JSA manuscript"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [

@@ -1,8 +1,0 @@
-Device,Models,Resolution,N_levels,Intended_cells,S6_ConcurrencyEfficiency
-Apple M4 ANE,MobileNetV2|ResNet-50|ResNet-101,224,2|3|4|8,12,0.3025784889
-Apple M4 CPU,MobileNetV2|ResNet-50|ResNet-101,224,2|3|4|8,12,0.6886141872
-DeepX M1,MobileNetV2|ResNet-50|ResNet-101,224,2|3|4|8,12,0.6213049121
-Hailo-8,MobileNetV2|ResNet-50|ResNet-101,224,2|3|4|8,12,0.5156224331
-Mobilint-ARIES,MobileNetV2|ResNet-50|ResNet-101,224,2|3|4|8,12,0.6013738634
-Qualcomm QCS6490,MobileNetV2|ResNet-50|ResNet-101,224,2|3|4|8,12,0.2096670391
-RTX PRO 6000 Max-Q,MobileNetV2|ResNet-50|ResNet-101,224,2|3|4|8,12,0.7581955686

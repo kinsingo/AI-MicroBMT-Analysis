@@ -1,0 +1,73 @@
+Population,BoundsPolicy,Profile,Device,UDS,Rank,Status
+common,common,Accuracy-first,Mobilint-ARIES,0.755832228989641,1,scored
+common,common,Accuracy-first,DeepX M1,0.7140386007680833,3,scored
+common,common,Accuracy-first,Hailo-8,0.6968823142231595,4,scored
+common,common,Accuracy-first,Qualcomm QCS6490,0.5706772719979535,6,scored
+common,common,Accuracy-first,NVIDIA Jetson Orin Nano,0.5814347621760766,5,scored
+common,common,Accuracy-first,Apple M4 ANE (INT8),0.7442009259748422,2,scored
+common,common,Latency-first,Mobilint-ARIES,0.7134241745355553,2,scored
+common,common,Latency-first,DeepX M1,0.6553898409310273,3,scored
+common,common,Latency-first,Hailo-8,0.6248181546307043,4,scored
+common,common,Latency-first,Qualcomm QCS6490,0.5115604047147867,6,scored
+common,common,Latency-first,NVIDIA Jetson Orin Nano,0.5330354383954474,5,scored
+common,common,Latency-first,Apple M4 ANE (INT8),0.7455203015480223,1,scored
+common,common,Throughput-first,Mobilint-ARIES,0.7443790820628735,1,scored
+common,common,Throughput-first,DeepX M1,0.676554774532601,3,scored
+common,common,Throughput-first,Hailo-8,0.6562749000102439,4,scored
+common,common,Throughput-first,Qualcomm QCS6490,0.49807902982205127,6,scored
+common,common,Throughput-first,NVIDIA Jetson Orin Nano,0.539186215273221,5,scored
+common,common,Throughput-first,Apple M4 ANE (INT8),0.736950875839494,2,scored
+common,common,Concurrency-first,Mobilint-ARIES,0.7441124889824113,1,scored
+common,common,Concurrency-first,DeepX M1,0.6775803881677956,3,scored
+common,common,Concurrency-first,Hailo-8,0.6473324641726886,4,scored
+common,common,Concurrency-first,Qualcomm QCS6490,0.4840349597954413,6,scored
+common,common,Concurrency-first,NVIDIA Jetson Orin Nano,0.5372710747819488,5,scored
+common,common,Concurrency-first,Apple M4 ANE (INT8),0.6929098870039517,2,scored
+conditional,common,Accuracy-first,Mobilint-ARIES,0.7410194024993635,1,scored
+conditional,common,Accuracy-first,DeepX M1,0.7043000249747312,3,scored
+conditional,common,Accuracy-first,Hailo-8,0.6897241846740481,4,scored
+conditional,common,Accuracy-first,Qualcomm QCS6490,0.5585282456926323,6,scored
+conditional,common,Accuracy-first,NVIDIA Jetson Orin Nano,0.5751794631542295,5,scored
+conditional,common,Accuracy-first,Apple M4 ANE (INT8),0.7133747866777889,2,scored
+conditional,common,Latency-first,Mobilint-ARIES,0.7001708253856795,2,scored
+conditional,common,Latency-first,DeepX M1,0.6476983584504608,3,scored
+conditional,common,Latency-first,Hailo-8,0.6206374916120722,4,scored
+conditional,common,Latency-first,Qualcomm QCS6490,0.5012188447832088,6,scored
+conditional,common,Latency-first,NVIDIA Jetson Orin Nano,0.5234849141354305,5,scored
+conditional,common,Latency-first,Apple M4 ANE (INT8),0.7201199186101669,1,scored
+conditional,common,Throughput-first,Mobilint-ARIES,0.7320480190353215,1,scored
+conditional,common,Throughput-first,DeepX M1,0.6688031308636023,3,scored
+conditional,common,Throughput-first,Hailo-8,0.6511303072529565,4,scored
+conditional,common,Throughput-first,Qualcomm QCS6490,0.4871051790794636,6,scored
+conditional,common,Throughput-first,NVIDIA Jetson Orin Nano,0.5300819400561827,5,scored
+conditional,common,Throughput-first,Apple M4 ANE (INT8),0.7122662583777724,2,scored
+conditional,common,Concurrency-first,Mobilint-ARIES,0.7353677162129643,1,scored
+conditional,common,Concurrency-first,DeepX M1,0.6730199424211378,3,scored
+conditional,common,Concurrency-first,Hailo-8,0.6444414135650548,4,scored
+conditional,common,Concurrency-first,Qualcomm QCS6490,0.47548124877045267,6,scored
+conditional,common,Concurrency-first,NVIDIA Jetson Orin Nano,0.529519418751584,5,scored
+conditional,common,Concurrency-first,Apple M4 ANE (INT8),0.6736483648209807,2,scored
+conditional,conditional,Accuracy-first,Mobilint-ARIES,0.7207750008820663,1,scored
+conditional,conditional,Accuracy-first,DeepX M1,0.6904894038405867,3,scored
+conditional,conditional,Accuracy-first,Hailo-8,0.6718296705511441,4,scored
+conditional,conditional,Accuracy-first,Qualcomm QCS6490,0.5484790648118627,6,scored
+conditional,conditional,Accuracy-first,NVIDIA Jetson Orin Nano,0.5629352528805703,5,scored
+conditional,conditional,Accuracy-first,Apple M4 ANE (INT8),0.6912136953138717,2,scored
+conditional,conditional,Latency-first,Mobilint-ARIES,0.6785963671934986,2,scored
+conditional,conditional,Latency-first,DeepX M1,0.6328145610014572,3,scored
+conditional,conditional,Latency-first,Hailo-8,0.6017968797895382,4,scored
+conditional,conditional,Latency-first,Qualcomm QCS6490,0.4901283804732341,6,scored
+conditional,conditional,Latency-first,NVIDIA Jetson Orin Nano,0.5101510460107295,5,scored
+conditional,conditional,Latency-first,Apple M4 ANE (INT8),0.6959356372436782,1,scored
+conditional,conditional,Throughput-first,Mobilint-ARIES,0.695420525396577,1,scored
+conditional,conditional,Throughput-first,DeepX M1,0.6422550649101721,3,scored
+conditional,conditional,Throughput-first,Hailo-8,0.6200385015351153,4,scored
+conditional,conditional,Throughput-first,Qualcomm QCS6490,0.47042430124271856,6,scored
+conditional,conditional,Throughput-first,NVIDIA Jetson Orin Nano,0.5073603542730732,5,scored
+conditional,conditional,Throughput-first,Apple M4 ANE (INT8),0.673607051250044,2,scored
+conditional,conditional,Concurrency-first,Mobilint-ARIES,0.7046446054396635,1,scored
+conditional,conditional,Concurrency-first,DeepX M1,0.6510754168457558,2,scored
+conditional,conditional,Concurrency-first,Hailo-8,0.6180640709454026,4,scored
+conditional,conditional,Concurrency-first,Qualcomm QCS6490,0.4613580310621011,6,scored
+conditional,conditional,Concurrency-first,NVIDIA Jetson Orin Nano,0.5106535107553054,5,scored
+conditional,conditional,Concurrency-first,Apple M4 ANE (INT8),0.6411629262820466,3,scored

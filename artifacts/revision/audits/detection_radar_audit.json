@@ -1,0 +1,142 @@
+{
+  "figure": "artifacts\\revision\\figures\\combined_radar_chart_log10_single_column.png",
+  "figure_sha256": "6ac9b22b932b7277b5cf7ba681100b43df27045240f3dbfcdf3661dd8eb0ba21",
+  "dimensions_px": [
+    1520,
+    2360
+  ],
+  "models": [
+    "yolov5nu",
+    "yolov5su",
+    "yolov5mu",
+    "yolov7",
+    "yolov7x",
+    "yolov8n",
+    "yolov8s",
+    "yolov8m",
+    "yolov9t",
+    "yolov9s",
+    "yolov9m",
+    "yolov10n",
+    "yolov10s",
+    "yolov10m",
+    "yolo11n",
+    "yolo11s",
+    "yolo11m",
+    "yolo12n",
+    "yolo12s",
+    "yolo12m"
+  ],
+  "devices": [
+    "Mobilint-ARIES",
+    "DeepX M1",
+    "Hailo-8"
+  ],
+  "scaling": "100 * log10(throughput + 1) / global_max_log10",
+  "missing_measurements": [
+    {
+      "scenario": "Single-Stream",
+      "accelerator": "Hailo-8",
+      "model": "yolo12n"
+    },
+    {
+      "scenario": "Single-Stream",
+      "accelerator": "Hailo-8",
+      "model": "yolo12s"
+    },
+    {
+      "scenario": "Single-Stream",
+      "accelerator": "Hailo-8",
+      "model": "yolo12m"
+    },
+    {
+      "scenario": "Offline",
+      "accelerator": "Hailo-8",
+      "model": "yolo12n"
+    },
+    {
+      "scenario": "Offline",
+      "accelerator": "Hailo-8",
+      "model": "yolo12s"
+    },
+    {
+      "scenario": "Offline",
+      "accelerator": "Hailo-8",
+      "model": "yolo12m"
+    }
+  ],
+  "missing_policy": "NA in numeric data; gap in the plotted curve",
+  "offline_fallback_used": false,
+  "input_sources": [
+    {
+      "path": "data\\detection\\base\\yolov5_single_stream.csv",
+      "rows": 21,
+      "sha256": "a64b7898083cdeae00649eae44070bde92b74bc6949bee92c5436105a382fee9"
+    },
+    {
+      "path": "data\\detection\\base\\yolov7_single_stream.csv",
+      "rows": 14,
+      "sha256": "95aecde25cb697b2fc69928fa6e35f951647040062a5e6fabcbd85ec8a9edd9f"
+    },
+    {
+      "path": "data\\detection\\base\\yolov8_single_stream.csv",
+      "rows": 21,
+      "sha256": "4d1e7f798af6e2026059ea0ca1140f3ada0747994d96a2878194e12da0682681"
+    },
+    {
+      "path": "data\\detection\\base\\yolov9_single_stream.csv",
+      "rows": 21,
+      "sha256": "82da7a613cd8f5f0860f273353baa5b8d2a7c4e7b73c28f903e377846c4ee1bb"
+    },
+    {
+      "path": "data\\detection\\base\\yolov10_single_stream.csv",
+      "rows": 21,
+      "sha256": "2c04645fd60081256249dc6173f00cdab72080620c43ad7df61a8dd99682a7f4"
+    },
+    {
+      "path": "data\\detection\\base\\yolo11_single_stream.csv",
+      "rows": 21,
+      "sha256": "ec6c8849a2ff2da1cd7301fedcb4f4793057ecf7114bc181aa63b2ecdc23c4c8"
+    },
+    {
+      "path": "data\\detection\\base\\yolo12_single_stream.csv",
+      "rows": 18,
+      "sha256": "8abcd8cbf43d1ddc68bf10217ff7950e272d8dcaa723ad60e2832f8627c893c7"
+    },
+    {
+      "path": "data\\detection\\base\\yolov5_offline.csv",
+      "rows": 12,
+      "sha256": "94f7ecc1ff568ef24c073a1beade3ee86426a15338516b4ca019c6f9d14b987b"
+    },
+    {
+      "path": "data\\detection\\base\\yolov7_offline.csv",
+      "rows": 8,
+      "sha256": "57db594b2d546d7338cec0c42770d8983ef5ffec0490dd61fafa9009206ab3df"
+    },
+    {
+      "path": "data\\detection\\base\\yolov8_offline.csv",
+      "rows": 12,
+      "sha256": "231244ddbd8a45694e0d2e2dee75a4da1e0f00e51b36b9db16d0cc17b20f5903"
+    },
+    {
+      "path": "data\\detection\\base\\yolov9_offline.csv",
+      "rows": 12,
+      "sha256": "bb4066fa9abfe786516536e5c4e7673095d5cec68460a3a2a9374e30fffd39d9"
+    },
+    {
+      "path": "data\\detection\\base\\yolov10_offline.csv",
+      "rows": 12,
+      "sha256": "6ec68978016db35891be34602616225cca47da9259845810bc9d80db609e0e69"
+    },
+    {
+      "path": "data\\detection\\base\\yolo11_offline.csv",
+      "rows": 12,
+      "sha256": "99e5a9f223f2127d12400cab9441bd520c0de2760246b98ff3e04b51b361b54a"
+    },
+    {
+      "path": "data\\detection\\base\\yolo12_offline.csv",
+      "rows": 9,
+      "sha256": "b8129458f33ec103d441f560f9d7b9f95753d199955599aede7fb6d9ed961e23"
+    }
+  ]
+}

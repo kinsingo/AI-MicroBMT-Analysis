@@ -11,12 +11,27 @@ Image Classification,Single-Stream,83.18,461.0793283,DeepX M1,convnext_tiny
 Image Classification,Single-Stream,81.7,533.9507232,Qualcomm QCS6490,convnext_base
 Image Classification,Single-Stream,80.29,451.7396366,Qualcomm QCS6490,convnext_small
 Image Classification,Single-Stream,81.63,241.1747688,Qualcomm QCS6490,convnext_tiny
-Image Classification,Single-Stream,83.27,101.3892713,Apple M4 ANE,convnext_tiny
-Image Classification,Single-Stream,84.31,169.06473400000004,Apple M4 ANE,convnext_small
-Image Classification,Single-Stream,84.53,254.0753909,Apple M4 ANE,convnext_base
-Image Classification,Single-Stream,83.26,66.88334452,Apple M4 CPU,convnext_tiny
-Image Classification,Single-Stream,84.32,127.3870138,Apple M4 CPU,convnext_small
-Image Classification,Single-Stream,84.52,200.0268021,Apple M4 CPU,convnext_base
-Image Classification,Single-Stream,83.26,2.452316338,RTX PRO 6000 Max-Q,convnext_tiny
-Image Classification,Single-Stream,84.32,4.400136241,RTX PRO 6000 Max-Q,convnext_small
-Image Classification,Single-Stream,84.52,5.435085375,RTX PRO 6000 Max-Q,convnext_base
+Image Classification,Single-Stream,83.26,66.88334452,Apple M4 ANE (CPU),convnext_tiny
+Image Classification,Single-Stream,84.32,127.3870138,Apple M4 ANE (CPU),convnext_small
+Image Classification,Single-Stream,84.52,200.0268021,Apple M4 ANE (CPU),convnext_base
+Image Classification,Single-Stream,84.52,99.77610613,Mobilint-ARIES (CPU),convnext_base
+Image Classification,Single-Stream,84.32,66.91604842,Mobilint-ARIES (CPU),convnext_small
+Image Classification,Single-Stream,83.26,36.6816874,Mobilint-ARIES (CPU),convnext_tiny
+Image Classification,Single-Stream,83.26,202.7537769,DeepX M1 (CPU),convnext_tiny
+Image Classification,Single-Stream,84.32,400.8908243,DeepX M1 (CPU),convnext_small
+Image Classification,Single-Stream,84.52,573.4065138,DeepX M1 (CPU),convnext_base
+Image Classification,Single-Stream,82.12,29.30283924,Apple M4 ANE (INT8),convnext_tiny
+Image Classification,Single-Stream,81.11,42.26045112,Apple M4 ANE (INT8),convnext_small
+Image Classification,Single-Stream,82.08,56.4539031,Apple M4 ANE (INT8),convnext_base
+Image Classification,Single-Stream,83.26,188.020927,NVIDIA Jetson Orin Nano (CPU),convnext_tiny
+Image Classification,Single-Stream,84.32,343.6006267,NVIDIA Jetson Orin Nano (CPU),convnext_small
+Image Classification,Single-Stream,84.52,542.0703851,NVIDIA Jetson Orin Nano (CPU),convnext_base
+Image Classification,Single-Stream,80.97,5.83499551,NVIDIA Jetson Orin Nano,convnext_tiny
+Image Classification,Single-Stream,77.5,9.948197733,NVIDIA Jetson Orin Nano,convnext_small
+Image Classification,Single-Stream,79.19,12.51499456,NVIDIA Jetson Orin Nano,convnext_base
+Image Classification,Single-Stream,84.52,1222.52709,Qualcomm QCS6490 (CPU),convnext_base
+Image Classification,Single-Stream,84.32,847.3243562,Qualcomm QCS6490 (CPU),convnext_small
+Image Classification,Single-Stream,83.26,436.2697671,Qualcomm QCS6490 (CPU),convnext_tiny
+Image Classification,Single-Stream,84.52,501.4811983,Hailo-8 (CPU),convnext_base
+Image Classification,Single-Stream,84.32,302.5961495,Hailo-8 (CPU),convnext_small
+Image Classification,Single-Stream,83.26,180.2932787,Hailo-8 (CPU),convnext_tiny

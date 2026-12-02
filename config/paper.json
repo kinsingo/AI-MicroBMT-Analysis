@@ -1,23 +1,13 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "2.0",
   "feasibility_gate": {
-    "theta_speedup": 1.0,
-    "tau_accuracy_drop_pct": 4.0,
-    "minimum_absolute_quality_pct": 15.0
+    "theta_speedup": 1,
+    "tau_accuracy_drop_pct": 4,
+    "minimum_absolute_quality_pct": 15
   },
   "classification": {
     "base_resolution": 224,
     "intended_base_models": 67,
-    "resolution_subset_models": [
-      "mobilenetv2_w1_0",
-      "resnet50_w1_0",
-      "resnet101_w1_0"
-    ],
-    "resolution_levels": {
-      "start": 48,
-      "stop": 448,
-      "step": 16
-    },
     "fixed_n": {
       "resolution": 224,
       "models": [
@@ -25,7 +15,12 @@
         "resnet50_w1_0",
         "resnet101_w1_0"
       ],
-      "levels": [2, 3, 4, 8]
+      "levels": [
+        2,
+        3,
+        4,
+        8
+      ]
     },
     "scenario_common_set": {
       "policy": "strict intersection across the CPU reference and all six reported accelerator stacks in both Single-Stream and Offline",
@@ -38,32 +33,131 @@
     "intended_base_models": 20,
     "fixed_n": {
       "resolution": 640,
-      "models": ["yolov5su", "yolov8n", "yolov8s", "yolov8m", "yolo11s"],
-      "levels": [2, 3, 4, 8]
+      "models": [
+        "yolov5su",
+        "yolov8n",
+        "yolov8s",
+        "yolov8m",
+        "yolo11s"
+      ],
+      "levels": [
+        2,
+        3,
+        4,
+        8
+      ]
     },
-    "resolution_component_status": "NE"
+    "cohort_devices": [
+      "Mobilint-ARIES",
+      "DeepX M1",
+      "Hailo-8"
+    ],
+    "not_evaluated_devices": []
   },
-  "paired_uds_candidate_devices": [
-    "DeepX M1",
-    "Hailo-8",
-    "Mobilint-ARIES",
-    "Qualcomm QCS6490",
-    "RTX PRO 6000 Max-Q"
-  ],
-  "component_report_additional_devices": ["Apple M4 ANE"],
-  "profile_pairs": [
-    {"priority": "Accuracy-first", "input": "Variable", "base_weights_s1_s6": [0.20, 0.10, 0.30, 0.30, 0.05, 0.05]},
-    {"priority": "Accuracy-first", "input": "Fixed", "base_weights_s1_s6": [0.20, 0.15, 0.00, 0.30, 0.15, 0.20]},
-    {"priority": "Latency-first", "input": "Variable", "base_weights_s1_s6": [0.10, 0.30, 0.25, 0.10, 0.15, 0.10]},
-    {"priority": "Latency-first", "input": "Fixed", "base_weights_s1_s6": [0.20, 0.30, 0.00, 0.15, 0.15, 0.20]},
-    {"priority": "Throughput-first", "input": "Variable", "base_weights_s1_s6": [0.10, 0.15, 0.25, 0.10, 0.30, 0.10]},
-    {"priority": "Throughput-first", "input": "Fixed", "base_weights_s1_s6": [0.20, 0.15, 0.00, 0.15, 0.30, 0.20]},
-    {"priority": "Concurrency-first", "input": "Variable", "base_weights_s1_s6": [0.10, 0.10, 0.20, 0.10, 0.20, 0.30]},
-    {"priority": "Concurrency-first", "input": "Fixed", "base_weights_s1_s6": [0.25, 0.10, 0.00, 0.10, 0.25, 0.30]}
-  ],
-  "extended_profile_mapping": {
-    "base_component_scale": 0.8,
-    "s7_weight": 0.1,
-    "s8_weight": 0.1
+  "uds": {
+    "components": {
+      "S1": "feasibility_coverage",
+      "S2": "single_stream_latency_efficiency",
+      "S3": "task_quality_retention",
+      "S4": "offline_throughput_gain",
+      "S5": "fixed_n_parallel_efficiency",
+      "S6": "throughput_per_vendor_peak_relative_to_task_max"
+    },
+    "cohort_devices": [
+      "Mobilint-ARIES",
+      "DeepX M1",
+      "Hailo-8",
+      "Qualcomm QCS6490",
+      "NVIDIA Jetson Orin Nano",
+      "Apple M4 ANE (INT8)"
+    ],
+    "population_mode": "common_feasible",
+    "final_cohort_confirmed": true,
+    "metadata_unit": "TOPS",
+    "profiles": [
+      {
+        "priority": "Accuracy-first",
+        "weight_numerators": [
+          16,
+          12,
+          24,
+          12,
+          16,
+          10
+        ],
+        "weight_denominator": 90
+      },
+      {
+        "priority": "Latency-first",
+        "weight_numerators": [
+          16,
+          24,
+          12,
+          12,
+          16,
+          10
+        ],
+        "weight_denominator": 90
+      },
+      {
+        "priority": "Throughput-first",
+        "weight_numerators": [
+          16,
+          12,
+          12,
+          24,
+          16,
+          10
+        ],
+        "weight_denominator": 90
+      },
+      {
+        "priority": "Concurrency-first",
+        "weight_numerators": [
+          20,
+          8,
+          8,
+          20,
+          24,
+          10
+        ],
+        "weight_denominator": 90
+      }
+    ]
+  },
+  "cpu_reference": "Apple M4 ANE (CPU)",
+  "host_cpus": {
+    "Mobilint-ARIES": "Mobilint-ARIES (CPU)",
+    "DeepX M1": "DeepX M1 (CPU)",
+    "Hailo-8": "Hailo-8 (CPU)",
+    "Qualcomm QCS6490": "Qualcomm QCS6490 (CPU)",
+    "NVIDIA Jetson Orin Nano": "NVIDIA Jetson Orin Nano (CPU)",
+    "Apple M4 ANE (INT8)": "Apple M4 ANE (CPU)"
+  },
+  "sensitivity": {
+    "classification_posthoc_profile": {
+      "priority": "Finite-request and throughput-per-TOPS example (post hoc)",
+      "weight_numerators": [10, 10, 20, 10, 25, 25],
+      "weight_denominator": 100
+    },
+    "accuracy_drop_pct": [
+      2,
+      4,
+      6
+    ],
+    "theta_speedup": [
+      0.8,
+      1,
+      1.2
+    ],
+    "minimum_absolute_quality_pct": [
+      10,
+      15,
+      20
+    ],
+    "weight_multipliers": [
+      0.8,
+      1.2
+    ]
   }
 }

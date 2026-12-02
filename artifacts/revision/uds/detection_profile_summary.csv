@@ -1,0 +1,13 @@
+Population,BoundsPolicy,Profile,Weights,Winner,Score,Status
+common,common,Accuracy-first,16/90|12/90|24/90|12/90|16/90|10/90,Mobilint-ARIES,0.7672220625867003,scored
+common,common,Latency-first,16/90|24/90|12/90|12/90|16/90|10/90,Mobilint-ARIES,0.7823082089940908,scored
+common,common,Throughput-first,16/90|12/90|12/90|24/90|16/90|10/90,Mobilint-ARIES,0.7727711693885185,scored
+common,common,Concurrency-first,20/90|8/90|8/90|20/90|24/90|10/90,Mobilint-ARIES,0.7791447723420822,scored
+conditional,common,Accuracy-first,16/90|12/90|24/90|12/90|16/90|10/90,Mobilint-ARIES,0.7358558226453407,scored
+conditional,common,Latency-first,16/90|24/90|12/90|12/90|16/90|10/90,Mobilint-ARIES,0.7492517399421129,scored
+conditional,common,Throughput-first,16/90|12/90|12/90|24/90|16/90|10/90,Mobilint-ARIES,0.7438976454889521,scored
+conditional,common,Concurrency-first,20/90|8/90|8/90|20/90|24/90|10/90,Mobilint-ARIES,0.7576782417607825,scored
+conditional,conditional,Accuracy-first,16/90|12/90|24/90|12/90|16/90|10/90,Mobilint-ARIES,0.7374228324976992,scored
+conditional,conditional,Latency-first,16/90|24/90|12/90|12/90|16/90|10/90,Mobilint-ARIES,0.7508187497944715,scored
+conditional,conditional,Throughput-first,16/90|12/90|12/90|24/90|16/90|10/90,Mobilint-ARIES,0.7454646553413107,scored
+conditional,conditional,Concurrency-first,20/90|8/90|8/90|20/90|24/90|10/90,Mobilint-ARIES,0.759245251613141,scored
