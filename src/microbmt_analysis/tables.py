@@ -35,7 +35,7 @@ def render_components(source: Path, output: Path) -> list[Path]:
         raise TableError(f"Expected final six-component definitions: {source}")
     write_rows(output, rows)
     columns = ["Population", "BoundsPolicy", "Device", *COMPONENTS, "Status"]
-    display = [[row[c] for c in columns[:3]] + [_display_score(row[c]) for c in COMPONENTS] + [row["Status"]] for row in rows]
+    display = [[row[c] for c in columns[:3]] + [f"{float(row[c]):.3f}" if row[c] else "--" for c in COMPONENTS] + [row["Status"]] for row in rows]
     _write_simple_tex(output.with_suffix(".tex"), columns, display)
     return [output, output.with_suffix(".tex")]
 
@@ -58,9 +58,9 @@ def render_profile_decisions(source: Path, table_dir: Path) -> list[Path]:
                           "Perturbations": len(perturb), "MinimumGap": min(gaps) if complete else None})
     csv_path = table_dir / "classification_profile_decisions.csv"
     write_rows(csv_path, decisions)
-    numeric = {"Score", "RunnerUpScore", "Margin", "MinimumGap"}
+    numeric = {"Score": 3, "RunnerUpScore": 3, "Margin": 4, "MinimumGap": 6}
     columns = list(decisions[0])
-    display = [[f"{float(row[c]):.6f}" if c in numeric and row[c] not in ("", None)
+    display = [[f"{float(row[c]):.{numeric[c]}f}" if c in numeric and row[c] not in ("", None)
                 else "--" if row[c] in ("", None) else row[c] for c in columns] for row in decisions]
     _write_simple_tex(csv_path.with_suffix(".tex"), columns, display)
     return [csv_path, csv_path.with_suffix(".tex")]

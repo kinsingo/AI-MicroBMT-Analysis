@@ -97,7 +97,7 @@ def _read_inputs(data_dir: Path, scenario: str) -> tuple[pd.DataFrame, list[dict
         frames.append(frame)
         sources.append(
             {
-                "path": str(path.relative_to(data_dir.parents[2])),
+                "path": path.relative_to(data_dir.parents[2]).as_posix(),
                 "rows": len(frame),
                 "sha256": sha256(path),
             }
@@ -238,7 +238,7 @@ def run(repo_root: Path, artifact_root: Path | None = None) -> list[Path]:
     width, height = png_dimensions(figure_path)
     missing = long[long["status"].eq("missing_deployment")]
     audit = {
-        "figure": str(figure_path.relative_to(repo_root)),
+        "figure": figure_path.relative_to(repo_root).as_posix(),
         "figure_sha256": sha256(figure_path),
         "dimensions_px": [width, height],
         "models": models,

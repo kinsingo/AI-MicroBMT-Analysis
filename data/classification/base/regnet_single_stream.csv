@@ -26,16 +26,16 @@ Image Classification,Single-Stream,82.23,7.946354625,DeepX M1,regnet_y_3_2gf
 Image Classification,Single-Stream,83.72,13.75508003,DeepX M1,regnet_y_8gf
 Image Classification,Single-Stream,77.22,2.380334039,DeepX M1,regnet_y_400mf
 Image Classification,Single-Stream,79.13,3.150133224,DeepX M1,regnet_y_800mf
-Image Classification,Single-Stream,83.02,6.46033397,Qualcomm QCS6490,regnet_y_8gf
-Image Classification,Single-Stream,79.83,4.482526208,Qualcomm QCS6490,regnet_x_8gf
-Image Classification,Single-Stream,81.64,4.101941569,Qualcomm QCS6490,regnet_y_3_2gf
-Image Classification,Single-Stream,81.62,2.861909416,Qualcomm QCS6490,regnet_x_3_2gf
-Image Classification,Single-Stream,81.54,2.948639938,Qualcomm QCS6490,regnet_y_1_6gf
-Image Classification,Single-Stream,78.6,2.074029698,Qualcomm QCS6490,regnet_x_1_6gf
-Image Classification,Single-Stream,77.78,1.400555144,Qualcomm QCS6490,regnet_x_800mf
-Image Classification,Single-Stream,79.45,1.702030215,Qualcomm QCS6490,regnet_y_800mf
-Image Classification,Single-Stream,75.77,1.406132527,Qualcomm QCS6490,regnet_x_400mf
-Image Classification,Single-Stream,77.56,1.941520516,Qualcomm QCS6490,regnet_y_400mf
+Image Classification,Single-Stream,83.02,8.890186844,Qualcomm QCS6490,regnet_y_8gf
+Image Classification,Single-Stream,79.83,7.876336269,Qualcomm QCS6490,regnet_x_8gf
+Image Classification,Single-Stream,81.64,8.040768087,Qualcomm QCS6490,regnet_y_3_2gf
+Image Classification,Single-Stream,81.62,7.215181286,Qualcomm QCS6490,regnet_x_3_2gf
+Image Classification,Single-Stream,81.54,7.250897459,Qualcomm QCS6490,regnet_y_1_6gf
+Image Classification,Single-Stream,78.6,6.421069223,Qualcomm QCS6490,regnet_x_1_6gf
+Image Classification,Single-Stream,79.45,6.377387968,Qualcomm QCS6490,regnet_y_800mf
+Image Classification,Single-Stream,77.78,6.26699031,Qualcomm QCS6490,regnet_x_800mf
+Image Classification,Single-Stream,77.56,6.714398962,Qualcomm QCS6490,regnet_y_400mf
+Image Classification,Single-Stream,75.77,6.464795126,Qualcomm QCS6490,regnet_x_400mf
 Image Classification,Single-Stream,80.32,13.8139209,Apple M4 ANE (CPU),regnet_y_800mf
 Image Classification,Single-Stream,77.7,7.274474042,Apple M4 ANE (CPU),regnet_y_400mf
 Image Classification,Single-Stream,83.8,87.76306612,Apple M4 ANE (CPU),regnet_y_8gf

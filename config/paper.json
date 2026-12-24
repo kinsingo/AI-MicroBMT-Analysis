@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.0",
+  "schema_version": "2.1",
   "feasibility_gate": {
     "theta_speedup": 1,
     "tau_accuracy_drop_pct": 4,
@@ -135,11 +135,23 @@
     "Apple M4 ANE (INT8)": "Apple M4 ANE (CPU)"
   },
   "sensitivity": {
-    "classification_posthoc_profile": {
-      "priority": "Finite-request and throughput-per-TOPS example (post hoc)",
-      "weight_numerators": [10, 10, 20, 10, 25, 25],
-      "weight_denominator": 100
-    },
+    "classification_posthoc_profiles": [
+      {
+        "priority": "Post hoc S5/S6 25/25",
+        "weight_numerators": [10, 10, 20, 10, 25, 25],
+        "weight_denominator": 100
+      },
+      {
+        "priority": "Post hoc S5/S6 30/20",
+        "weight_numerators": [10, 10, 20, 10, 30, 20],
+        "weight_denominator": 100
+      },
+      {
+        "priority": "Post hoc S5/S6 35/15",
+        "weight_numerators": [10, 10, 20, 10, 35, 15],
+        "weight_denominator": 100
+      }
+    ],
     "accuracy_drop_pct": [
       2,
       4,

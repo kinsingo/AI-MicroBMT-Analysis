@@ -23,12 +23,12 @@ Image Classification,Single-Stream,65.76,1.590168932,DeepX M1,mobilenetv2_w0_75
 Image Classification,Single-Stream,68.28,1.632163347,DeepX M1,mobilenetv2_w1_0
 Image Classification,Single-Stream,71.27,2.081458677,DeepX M1,mobilenetv2_w1_5
 Image Classification,Single-Stream,72.93,2.315242007,DeepX M1,mobilenetv2_w2_0
-Image Classification,Single-Stream,72.93,3.252136344,Qualcomm QCS6490,mobilenetv2_w2_0
-Image Classification,Single-Stream,71.44,2.774440136,Qualcomm QCS6490,mobilenetv2_w1_5
-Image Classification,Single-Stream,67.94,2.238686049,Qualcomm QCS6490,mobilenetv2_w1_0
-Image Classification,Single-Stream,65.62,2.170663727,Qualcomm QCS6490,mobilenetv2_w0_75
-Image Classification,Single-Stream,59.86,1.938101116,Qualcomm QCS6490,mobilenetv2_w0_5
-Image Classification,Single-Stream,47.63,1.843676456,Qualcomm QCS6490,mobilenetv2_w0_25
+Image Classification,Single-Stream,72.87,6.316672755,Qualcomm QCS6490,mobilenetv2_w2_0
+Image Classification,Single-Stream,71.5,6.336511266,Qualcomm QCS6490,mobilenetv2_w1_5
+Image Classification,Single-Stream,68.14,6.09820175,Qualcomm QCS6490,mobilenetv2_w1_0
+Image Classification,Single-Stream,65.58,6.06268892,Qualcomm QCS6490,mobilenetv2_w0_75
+Image Classification,Single-Stream,59.91,6.030044848,Qualcomm QCS6490,mobilenetv2_w0_5
+Image Classification,Single-Stream,47.36,5.636323845,Qualcomm QCS6490,mobilenetv2_w0_25
 Image Classification,Single-Stream,72.33,2.107203685,NVIDIA Jetson Orin Nano,mobilenetv2_w2_0
 Image Classification,Single-Stream,70.7,1.970718061,NVIDIA Jetson Orin Nano,mobilenetv2_w1_5
 Image Classification,Single-Stream,67.46,1.973635637,NVIDIA Jetson Orin Nano,mobilenetv2_w1_0

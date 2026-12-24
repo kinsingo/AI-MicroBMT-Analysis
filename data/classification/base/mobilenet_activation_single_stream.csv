@@ -37,16 +37,16 @@ Image Classification,Single-Stream,68.38,6.033577647,Hailo-8,mobilenetv2_prelu_w
 Image Classification,Single-Stream,67.44,2.075760929,Hailo-8,mobilenetv2_relu6_w1_0
 Image Classification,Single-Stream,67.7,2.078007402,Hailo-8,mobilenetv2_relu_w1_0
 Image Classification,Single-Stream,65.78,2.104261286,Hailo-8,mobilenetv2_silu_w1_0
-Image Classification,Single-Stream,36.86,45.39115182,Qualcomm QCS6490,mobilenetv2_hardswish_w1_0
-Image Classification,Single-Stream,53.02,48.09085003,Qualcomm QCS6490,mobilenetv2_selu_w1_0
-Image Classification,Single-Stream,55.19,110.5390031,Qualcomm QCS6490,mobilenetv2_gelu_w1_0
-Image Classification,Single-Stream,65.7,45.4704906,Qualcomm QCS6490,mobilenetv2_prelu_w1_0
-Image Classification,Single-Stream,61.16,154.073054,Qualcomm QCS6490,mobilenetv2_mish_w1_0
-Image Classification,Single-Stream,47.86,2.879035089,Qualcomm QCS6490,mobilenetv2_silu_w1_0
-Image Classification,Single-Stream,67.01,2.517316995,Qualcomm QCS6490,mobilenetv2_relu_w1_0
-Image Classification,Single-Stream,66.96,2.476821135,Qualcomm QCS6490,mobilenetv2_relu6_w1_0
-Image Classification,Single-Stream,65.29,2.810117098,Qualcomm QCS6490,mobilenetv2_leakyrelu_w1_0
-Image Classification,Single-Stream,60.3,4.354893789,Qualcomm QCS6490,mobilenetv2_elu_w1_0
+Image Classification,Single-Stream,36.86,49.97557696,Qualcomm QCS6490,mobilenetv2_hardswish_w1_0
+Image Classification,Single-Stream,53.02,54.96241203,Qualcomm QCS6490,mobilenetv2_selu_w1_0
+Image Classification,Single-Stream,55.19,130.8795957,Qualcomm QCS6490,mobilenetv2_gelu_w1_0
+Image Classification,Single-Stream,65.7,49.11017453,Qualcomm QCS6490,mobilenetv2_prelu_w1_0
+Image Classification,Single-Stream,61.16,167.7630213,Qualcomm QCS6490,mobilenetv2_mish_w1_0
+Image Classification,Single-Stream,47.99,6.568681988,Qualcomm QCS6490,mobilenetv2_silu_w1_0
+Image Classification,Single-Stream,67.15,6.116524618,Qualcomm QCS6490,mobilenetv2_relu_w1_0
+Image Classification,Single-Stream,66.97,6.262152097,Qualcomm QCS6490,mobilenetv2_relu6_w1_0
+Image Classification,Single-Stream,64.87,6.378857303,Qualcomm QCS6490,mobilenetv2_leakyrelu_w1_0
+Image Classification,Single-Stream,60.05,7.50415864,Qualcomm QCS6490,mobilenetv2_elu_w1_0
 Image Classification,Single-Stream,69.57,35.44763588,NVIDIA Jetson Orin Nano (CPU),mobilenetv2_silu_w1_0
 Image Classification,Single-Stream,62.73,46.15215449,NVIDIA Jetson Orin Nano (CPU),mobilenetv2_selu_w1_0
 Image Classification,Single-Stream,67.65,30.6168625,NVIDIA Jetson Orin Nano (CPU),mobilenetv2_relu6_w1_0

@@ -8,9 +8,9 @@ Image Classification,Single-Stream,76.59,0.990596327,Mobilint-ARIES,shufflenet_v
 Image Classification,Single-Stream,70.59,1.581100573,DeepX M1,shufflenet_v2_x1_0
 Image Classification,Single-Stream,73.02,2.04105948,DeepX M1,shufflenet_v2_x1_5
 Image Classification,Single-Stream,76.51,2.329019016,DeepX M1,shufflenet_v2_x2_0
-Image Classification,Single-Stream,70.13,2.959616753,Qualcomm QCS6490,shufflenet_v2_x2_0
-Image Classification,Single-Stream,73.55,1.774794318,Qualcomm QCS6490,shufflenet_v2_x1_5
-Image Classification,Single-Stream,70.43,1.750223127,Qualcomm QCS6490,shufflenet_v2_x1_0
+Image Classification,Single-Stream,70.13,7.364237136,Qualcomm QCS6490,shufflenet_v2_x2_0
+Image Classification,Single-Stream,73.55,6.622250518,Qualcomm QCS6490,shufflenet_v2_x1_5
+Image Classification,Single-Stream,70.43,6.479429332,Qualcomm QCS6490,shufflenet_v2_x1_0
 Image Classification,Single-Stream,77.43,9.429556034,Apple M4 ANE (CPU),shufflenet_v2_x2_0
 Image Classification,Single-Stream,74.44,5.491278264,Apple M4 ANE (CPU),shufflenet_v2_x1_5
 Image Classification,Single-Stream,70.92,3.258141607,Apple M4 ANE (CPU),shufflenet_v2_x1_0

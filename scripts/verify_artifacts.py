@@ -12,7 +12,7 @@ import sys
 from collections import Counter, defaultdict
 from fractions import Fraction
 from pathlib import Path
-from statistics import mean
+from statistics import mean, median
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(REPO_ROOT / "src"))
@@ -276,6 +276,16 @@ def validate_final_numbers(data: dict) -> list[str]:
         experiments = Counter(r["Experiment"] for r in decision_rows)
         require(experiments == {"canonical":4,"weight":48,"gate":104,"omit_stack":8*c["candidates"]}, "Incomplete sensitivity grid")
         if task == "classification":
+            common_measured = set.intersection(*measured.values())
+            scenario_table = read_csv(artifact_root() / "tables/scenario_dependence.csv")
+            require(len(scenario_table) == len(members) and {r["Accelerator"] for r in scenario_table} == set(members),
+                    "Scenario table cohort differs")
+            for result in scenario_table:
+                sample = [r for r in details if r["device"] == result["Accelerator"] and r["benchmark_model"] in common_measured]
+                latency = median(float(r["latency_cpu"]) / float(r["latency_singlestream"]) for r in sample)
+                throughput = median(float(r["throughput_offline"]) / float(r["throughput_cpu"]) for r in sample)
+                require(len(sample) == c["measured_common"] and result["SingleStreamSpeedup"] == f"{latency:.2f}"
+                        and result["OfflineSpeedup"] == f"{throughput:.2f}", "Scenario medians or display precision differ")
             decision_table = {r["Profile"]:r for r in read_csv(artifact_root() / "tables/classification_profile_decisions.csv")}
             for profile, (winner,score,margin,hits,smallest) in contract["classification_decisions"].items():
                 declared = next(r for r in decision_rows if r["Profile"] == profile and r["Experiment"] == "canonical")
@@ -290,25 +300,56 @@ def validate_final_numbers(data: dict) -> list[str]:
                         and int(published["Retained"]) == hits and int(published["Perturbations"]) == len(perturb)
                         and round(float(published["MinimumGap"]),6) == smallest,
                         f"Classification decision table differs: {profile}")
-            changed = {r["Setting"]:(r["Profile"],r["Winner"],round(float(r["Margin"]),6))
+            apple, aries = "Apple M4 ANE (INT8)", "Mobilint-ARIES"
+            changed = {(r["Profile"], r["Setting"]): (r["Winner"], round(float(r["Margin"]), 6))
                        for r in decision_rows if r["Experiment"] == "weight" and r["RetainsOriginalWinner"] == "0"}
-            require(changed == {setting:("Throughput-first","Apple M4 ANE (INT8)",gap)
-                                for setting,gap in (("S2 x 1.2",.000382),("S5 x 0.8",.002720),("S6 x 1.2",.000244))},
-                    "Classification perturbations selected a different winner or margin")
-            require(all(r["RetainsOriginalWinner"] == "1" for r in decision_rows if r["Experiment"] == "gate"),
+            require(changed == {
+                ("Accuracy-first", "S1 x 0.8"): (apple, .004591),
+                ("Accuracy-first", "S2 x 1.2"): (apple, .006429),
+                ("Accuracy-first", "S3 x 0.8"): (apple, .000873),
+                ("Accuracy-first", "S5 x 0.8"): (apple, .008960),
+                ("Accuracy-first", "S6 x 1.2"): (apple, .007657),
+                ("Throughput-first", "S2 x 0.8"): (aries, .000877),
+                ("Throughput-first", "S5 x 1.2"): (aries, .002795),
+                ("Throughput-first", "S6 x 0.8"): (aries, .002128),
+            }, "Classification perturbations selected a different winner or margin")
+            gates = [r for r in decision_rows if r["Experiment"] == "gate"]
+            switches = {(r["Profile"], r["Setting"], r["Winner"]) for r in gates if r["RetainsOriginalWinner"] == "0"}
+            expected_switches = {(p, f"{setting},floor={floor}", winner)
+                                 for p, setting, winner in (("Accuracy-first", "loss=4,speedup=1.2", apple),
+                                                            ("Throughput-first", "loss=6,speedup=0.8", aries))
+                                 for floor in (10, 15, 20)}
+            require(switches == expected_switches and sum(int(r["RetainsOriginalWinner"]) for r in gates) == 98,
                     "Gate sensitivity result differs")
+            exclusions = [r for r in decision_rows if r["Experiment"] == "omit_stack" and r["SupportAndBounds"] == "recomputed"]
+            require({(r["Setting"], r["Profile"]) for r in exclusions} ==
+                    {(d, p) for d in members for p in weights}, "Incomplete single-stack exclusions")
+            eligible = [r for r in exclusions if r["Setting"] != decision_table[r["Profile"]]["Winner"]]
+            require(len(eligible) == 20 and sum(int(r["RetainsOriginalWinner"]) for r in eligible) == 17,
+                    "Single-stack exclusion retention differs")
             omitted = [r for r in decision_rows if r["Experiment"] == "omit_stack" and r["Setting"] == "NVIDIA Jetson Orin Nano"]
             require(len(omitted) == 8 and all(r["RetainsOriginalWinner"] == "1"
-                    and int(r["CommonModels"]) == {"fixed":34,"recomputed":35}[r["SupportAndBounds"]] for r in omitted),
+                    and int(r["CommonModels"]) == {"fixed":31,"recomputed":32}[r["SupportAndBounds"]] for r in omitted),
                     "Jetson-removal result or support differs")
             posthoc = read_csv(uds / "posthoc_profile_sensitivity.csv")
-            declared = next(r for r in posthoc if r["Experiment"] == "canonical")
-            require(len(posthoc)==13 and declared["Winner"]=="DeepX M1"
-                    and declared["RunnerUp"]=="Apple M4 ANE (INT8)"
-                    and round(float(declared["Score"]),6)==0.742772
-                    and round(float(declared["Margin"]),6)==0.004670
-                    and sum(int(r["RetainsOriginalWinner"]) for r in posthoc if r["Experiment"]=="weight")==10,
-                    "Exploratory classification profile result differs")
+            examples = config["sensitivity"]["classification_posthoc_profiles"]
+            expected = [(25, 25, apple, "DeepX M1", .744042, .016734, 12),
+                        (30, 20, "DeepX M1", apple, .714182, .003359, 7),
+                        (35, 15, aries, "DeepX M1", .706727, .005671, 11)]
+            require(len(examples) == 3 and len(posthoc) == 39, "Incomplete post hoc sweep")
+            for example, (s5, s6, first, second, score, gap, hits) in zip(examples, expected):
+                name = example["priority"]
+                group = [r for r in posthoc if r["Profile"] == name]
+                base = [r for r in group if r["Experiment"] == "canonical"]
+                changes = [r for r in group if r["Experiment"] == "weight"]
+                require(example["weight_numerators"] == [10, 10, 20, 10, s5, s6]
+                        and name == f"Post hoc S5/S6 {s5}/{s6}"
+                        and len(base) == 1 and len(changes) == 12
+                        and (base[0]["Winner"], base[0]["RunnerUp"]) == (first, second)
+                        and round(float(base[0]["Score"]), 6) == score
+                        and round(float(base[0]["Margin"]), 6) == gap
+                        and sum(int(r["RetainsOriginalWinner"]) for r in changes) == hits,
+                        f"Exploratory classification profile result differs: {name}")
     return ["Independent cases, local CPU coverage, model-level S6 ratios and denominators, weighted scores, rankings, and declared and post-hoc sensitivity checks PASS"]
 
 

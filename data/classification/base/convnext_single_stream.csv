@@ -8,9 +8,9 @@ Image Classification,Single-Stream,83.15,8.490422054,Mobilint-ARIES,convnext_tin
 Image Classification,Single-Stream,84.6,1351.723471,DeepX M1,convnext_base
 Image Classification,Single-Stream,84.29,839.1928946,DeepX M1,convnext_small
 Image Classification,Single-Stream,83.18,461.0793283,DeepX M1,convnext_tiny
-Image Classification,Single-Stream,81.7,533.9507232,Qualcomm QCS6490,convnext_base
-Image Classification,Single-Stream,80.29,451.7396366,Qualcomm QCS6490,convnext_small
-Image Classification,Single-Stream,81.63,241.1747688,Qualcomm QCS6490,convnext_tiny
+Image Classification,Single-Stream,81.7,613.1592718,Qualcomm QCS6490,convnext_base
+Image Classification,Single-Stream,80.29,524.2727951,Qualcomm QCS6490,convnext_small
+Image Classification,Single-Stream,81.63,281.0932277,Qualcomm QCS6490,convnext_tiny
 Image Classification,Single-Stream,83.26,66.88334452,Apple M4 ANE (CPU),convnext_tiny
 Image Classification,Single-Stream,84.32,127.3870138,Apple M4 ANE (CPU),convnext_small
 Image Classification,Single-Stream,84.52,200.0268021,Apple M4 ANE (CPU),convnext_base

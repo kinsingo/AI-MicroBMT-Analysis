@@ -382,10 +382,9 @@ def compute_feasibility_cases(
         cpu["normalized_model"].nunique() == CASE_TOTAL_MODELS,
         "CPU model suite is not unique",
     )
-    cpu_index = cpu.set_index("normalized_model", verify_integrity=True)
-    indexed = single_stream.set_index(
-        ["accelerator_type", "normalized_model"], verify_integrity=True
-    )
+    cpu_index = cpu.set_index("normalized_model")
+    indexed = single_stream.set_index(["accelerator_type", "normalized_model"])
+    _require(cpu_index.index.is_unique and indexed.index.is_unique, "Duplicate Single-Stream measurement")
 
     detailed_rows: list[dict[str, Any]] = []
     summary_rows: list[dict[str, Any]] = []
@@ -440,12 +439,9 @@ def compute_scenario_dependence(
     """Median of matched per-model gains on the measured-common support."""
 
     reported_targets = (BASELINE_DEVICE, *SCENARIO_DEVICE_ORDER)
-    single_index = single_stream.set_index(
-        ["accelerator_type", "normalized_model"], verify_integrity=True
-    )
-    offline_index = offline.set_index(
-        ["accelerator_type", "normalized_model"], verify_integrity=True
-    )
+    single_index = single_stream.set_index(["accelerator_type", "normalized_model"])
+    offline_index = offline.set_index(["accelerator_type", "normalized_model"])
+    _require(single_index.index.is_unique and offline_index.index.is_unique, "Duplicate scenario measurement")
 
     per_target_sets = []
     for target in reported_targets:
@@ -479,12 +475,11 @@ def compute_scenario_dependence(
         ]
         single_median = float(np.median(np.asarray(single_speedups, dtype=float)))
         offline_median = float(np.median(np.asarray(offline_speedups, dtype=float)))
-        displayed = (round(single_median, 1), round(offline_median, 1))
         summary_rows.append(
             {
                 "Accelerator": target,
-                "SingleStreamSpeedup": displayed[0],
-                "OfflineSpeedup": displayed[1],
+                "SingleStreamSpeedup": single_median,
+                "OfflineSpeedup": offline_median,
             }
         )
         full_precision_rows.append(
@@ -559,7 +554,7 @@ def run(repo_root: Path, artifact_root: Path | None = None) -> list[Path]:
         _write_frame(
             scenario_summary,
             tables_dir / "scenario_dependence.csv",
-            float_format="%.1f",
+            float_format="%.2f",
         )
     )
 

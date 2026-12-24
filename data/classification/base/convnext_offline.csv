@@ -8,9 +8,9 @@ Image Classification,Offline,83.15,737.3280624,Mobilint-ARIES,convnext_tiny
 Image Classification,Offline,84.6,0.745847997,DeepX M1,convnext_base
 Image Classification,Offline,84.29,1.207654376,DeepX M1,convnext_small
 Image Classification,Offline,83.18,2.211726807,DeepX M1,convnext_tiny
-Image Classification,Offline,81.21,5.331936783,Qualcomm QCS6490,convnext_base
-Image Classification,Offline,79.95,6.498368333,Qualcomm QCS6490,convnext_small
-Image Classification,Offline,81.04,11.35123669,Qualcomm QCS6490,convnext_tiny
+Image Classification,Offline,81.7,5.331936783,Qualcomm QCS6490,convnext_base
+Image Classification,Offline,80.29,6.498368333,Qualcomm QCS6490,convnext_small
+Image Classification,Offline,81.63,11.35123669,Qualcomm QCS6490,convnext_tiny
 Image Classification,Offline,82.12,112.2767684,Apple M4 ANE (INT8),convnext_tiny
 Image Classification,Offline,81.11,70.94651349,Apple M4 ANE (INT8),convnext_small
 Image Classification,Offline,82.08,56.99189346,Apple M4 ANE (INT8),convnext_base

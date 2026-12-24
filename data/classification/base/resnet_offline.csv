@@ -39,10 +39,10 @@ Image Classification,Offline,75.19,1199.836621,DeepX M1,resnet34_w1_0
 Image Classification,Offline,72.65,2814.691684,DeepX M1,resnet50_w0_5
 Image Classification,Offline,64.6,4512.104819,DeepX M1,resnet50_w0_25
 Image Classification,Offline,75.71,1614.414676,DeepX M1,resnet50_w0_75
-Image Classification,Offline,76.97,975.914145,DeepX M1,resnet50_w1_0
+Image Classification,Offline,77.02,975.914145,DeepX M1,resnet50_w1_0
 Image Classification,Offline,78.73,469.7475881,DeepX M1,resnet50_w1_5
 Image Classification,Offline,79.32,289.5828597,DeepX M1,resnet50_w2_0
-Image Classification,Offline,78.95,586.4509427,DeepX M1,resnet101_w1_0
+Image Classification,Offline,79.11,586.4509427,DeepX M1,resnet101_w1_0
 Image Classification,Offline,64.48,3253.978597,DeepX M1,resnet10_w1_0
 Image Classification,Offline,78.96,89.25455517,Qualcomm QCS6490,resnet50_w2_0
 Image Classification,Offline,78.05,157.76284,Qualcomm QCS6490,resnet50_w1_5

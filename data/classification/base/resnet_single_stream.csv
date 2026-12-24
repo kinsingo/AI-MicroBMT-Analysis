@@ -39,10 +39,10 @@ Image Classification,Single-Stream,75.19,2.758296091,DeepX M1,resnet34_w1_0
 Image Classification,Single-Stream,72.65,1.679324005,DeepX M1,resnet50_w0_5
 Image Classification,Single-Stream,64.6,1.232942131,DeepX M1,resnet50_w0_25
 Image Classification,Single-Stream,75.71,2.338976595,DeepX M1,resnet50_w0_75
-Image Classification,Single-Stream,76.97,3.114551185,DeepX M1,resnet50_w1_0
+Image Classification,Single-Stream,77.02,3.114551185,DeepX M1,resnet50_w1_0
 Image Classification,Single-Stream,78.73,5.446885414,DeepX M1,resnet50_w1_5
 Image Classification,Single-Stream,79.32,7.975937622,DeepX M1,resnet50_w2_0
-Image Classification,Single-Stream,78.95,4.862682461,DeepX M1,resnet101_w1_0
+Image Classification,Single-Stream,79.11,4.862682461,DeepX M1,resnet101_w1_0
 Image Classification,Single-Stream,64.48,1.498347644,DeepX M1,resnet10_w1_0
 Image Classification,Single-Stream,79.11,36.71766845,Hailo-8,resnet101_w1_0
 Image Classification,Single-Stream,64.77,1.052341196,Hailo-8,resnet10_w1_0
@@ -59,21 +59,21 @@ Image Classification,Single-Stream,75.52,2.367631584,Hailo-8,resnet50_w0_75
 Image Classification,Single-Stream,77.08,4.036999383,Hailo-8,resnet50_w1_0
 Image Classification,Single-Stream,78.38,44.20789696,Hailo-8,resnet50_w1_5
 Image Classification,Single-Stream,79,75.4199848,Hailo-8,resnet50_w2_0
-Image Classification,Single-Stream,78.8,13.16632811,Qualcomm QCS6490,resnet50_w2_0
-Image Classification,Single-Stream,78.05,8.619271758,Qualcomm QCS6490,resnet50_w1_5
-Image Classification,Single-Stream,76.47,4.238527982,Qualcomm QCS6490,resnet50_w1_0
-Image Classification,Single-Stream,75.73,3.184296012,Qualcomm QCS6490,resnet50_w0_75
-Image Classification,Single-Stream,72.4,2.381230007,Qualcomm QCS6490,resnet50_w0_5
-Image Classification,Single-Stream,64.42,1.860398399,Qualcomm QCS6490,resnet50_w0_25
-Image Classification,Single-Stream,75.29,3.801886235,Qualcomm QCS6490,resnet34_w1_0
-Image Classification,Single-Stream,75.53,6.120752313,Qualcomm QCS6490,resnet18_w2_0
-Image Classification,Single-Stream,74.54,4.038510878,Qualcomm QCS6490,resnet18_w1_5
-Image Classification,Single-Stream,71.37,2.684377926,Qualcomm QCS6490,resnet18_w1_0
-Image Classification,Single-Stream,68.88,2.353077977,Qualcomm QCS6490,resnet18_w0_75
-Image Classification,Single-Stream,63.37,1.78534362,Qualcomm QCS6490,resnet18_w0_5
-Image Classification,Single-Stream,51.67,1.553813604,Qualcomm QCS6490,resnet18_w0_25
-Image Classification,Single-Stream,64.75,2.142495452,Qualcomm QCS6490,resnet10_w1_0
-Image Classification,Single-Stream,79.25,6.335469145,Qualcomm QCS6490,resnet101_w1_0
+Image Classification,Single-Stream,78.96,15.04912212,Qualcomm QCS6490,resnet50_w2_0
+Image Classification,Single-Stream,78.05,9.71608849,Qualcomm QCS6490,resnet50_w1_5
+Image Classification,Single-Stream,76.62,6.89358046,Qualcomm QCS6490,resnet50_w1_0
+Image Classification,Single-Stream,75.72,6.362951058,Qualcomm QCS6490,resnet50_w0_75
+Image Classification,Single-Stream,72.37,6.127711684,Qualcomm QCS6490,resnet50_w0_5
+Image Classification,Single-Stream,64.52,5.90765644,Qualcomm QCS6490,resnet50_w0_25
+Image Classification,Single-Stream,75.27,7.016630036,Qualcomm QCS6490,resnet34_w1_0
+Image Classification,Single-Stream,75.5,8.349584677,Qualcomm QCS6490,resnet18_w2_0
+Image Classification,Single-Stream,74.7,5.983687244,Qualcomm QCS6490,resnet18_w1_5
+Image Classification,Single-Stream,71.19,6.047251985,Qualcomm QCS6490,resnet18_w1_0
+Image Classification,Single-Stream,68.9,6.028189018,Qualcomm QCS6490,resnet18_w0_75
+Image Classification,Single-Stream,63.38,5.86760507,Qualcomm QCS6490,resnet18_w0_5
+Image Classification,Single-Stream,51.79,4.985347337,Qualcomm QCS6490,resnet18_w0_25
+Image Classification,Single-Stream,79.26,8.537215123,Qualcomm QCS6490,resnet101_w1_0
+Image Classification,Single-Stream,64.85,6.118944707,Qualcomm QCS6490,resnet10_w1_0
 Image Classification,Single-Stream,79.21,212.4559513,NVIDIA Jetson Orin Nano (CPU),resnet101_w1_0
 Image Classification,Single-Stream,79.22,391.7250502,NVIDIA Jetson Orin Nano (CPU),resnet50_w2_0
 Image Classification,Single-Stream,78.56,228.9813007,NVIDIA Jetson Orin Nano (CPU),resnet50_w1_5

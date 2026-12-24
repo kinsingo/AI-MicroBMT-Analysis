@@ -1,9 +1,20 @@
 # Reproduction review
 
-The scenario comparison has 56 jointly measured classification models, and 34 pass the base gate on all candidates. Detection has 17 jointly measured and 11 jointly feasible models. The gated fixed-N support contains three classification models and four detection models. The conditional comparison uses the full declared fixed-N suite.
+The common gate admits 300 of 402 classification deployments. Of the 56 classification models measured on all six stacks in both Single-Stream and Offline, 31 pass the gate on every stack. Detection has 17 jointly measured and 11 jointly feasible models. The common fixed-N scores use three classification models and four detection models. Conditional scores use the full fixed-N suite for each task. [Feasibility counts](../artifacts/revision/tables/case_breakdown_67.csv) · [Scenario comparison](../artifacts/revision/tables/scenario_dependence.csv)
 
-For each task, S6 divides a stack's mean Offline throughput on the matched models by its vendor-reported peak TOPS, then divides by the largest such value in the cohort. Detection uses 11 models and an ARIES reference of 5.321972 images/s/TOPS. Classification uses 34 models and an Apple reference of 71.055891 images/s/TOPS. The hardware metadata records vendor precision and sparsity conditions. S6 compares delivered throughput relative to published peaks within the task. For conditional analyses the component CSVs record the reference device, denominator, raw ratio and whether the ratio exceeded one before capping. [Classification components](../artifacts/revision/uds/component_scores.csv) · [Detection components](../artifacts/revision/uds/detection_component_scores.csv)
+For S6, divide the mean Offline throughput across the common models by each stack's vendor-reported peak TOPS. Normalize these ratios by the highest value in the task. Apple supplies the classification reference of 69.959808 images/s/TOPS and ARIES the detection reference of 5.321972 images/s/TOPS. The hardware metadata records vendor precision and sparsity conditions. The component files identify the reference device, denominator, raw ratio and any capping applied to conditional scores. [Classification](../artifacts/revision/uds/component_scores.csv) · [Detection](../artifacts/revision/uds/detection_component_scores.csv)
 
-The declared classification winner was retained in 45 of 48 single-weight changes and 104 of 104 alternative gate/profile settings. The three switches from ARIES to Apple occurred under Throughput-first. Raising S2 or S6 by 20%, or lowering S5 by 20%, caused the switch. In a separate post-hoc example, weights of 10/10/20/10/25/25 percent selected DeepX M1 and retained it in 10 of 12 changes. Each configuration was measured once. [Table 8](../artifacts/revision/tables/classification_profile_decisions.csv) · [Declared sensitivity](../artifacts/revision/uds/sensitivity.csv) · [Post-hoc example](../artifacts/revision/uds/posthoc_profile_sensitivity.csv)
+## Classification decisions
 
-The packaged figures are the files used in the manuscript. Clean runs check the underlying figure coordinates, scenario membership and missing deployments. Rendered file hashes can vary with the rendering environment. [Quantitative contracts](../expected/revision_contract.json)
+| Priority | Selected stack | Margin over runner-up | First after a single weight change |
+|---|---|---:|---:|
+| Accuracy | Mobilint-ARIES | 0.0014 | 7/12 |
+| Latency | Apple M4 ANE | 0.0442 | 12/12 |
+| Throughput | Apple M4 ANE | 0.0072 | 9/12 |
+| Concurrency | Mobilint-ARIES | 0.0377 | 12/12 |
+
+The baseline winner retained first place in 40 of 48 single-weight comparisons and 98 of 104 comparisons under alternative feasibility thresholds. Excluding each stack in turn and recomputing the shared models and normalization bounds gives 24 comparisons. In four cases, the excluded stack was the baseline winner. It remained first in 17 of the other 20 cases. [Decisions](../artifacts/revision/tables/classification_profile_decisions.csv) · [Sensitivity](../artifacts/revision/uds/sensitivity.csv)
+
+The [post hoc analysis](../artifacts/revision/uds/posthoc_profile_sensitivity.csv) holds S1–S4 at 10%, 10%, 20% and 10%. The three rows marked `canonical` give the results for the S5/S6 splits of 25/25, 30/20 and 35/15 percent. They select Apple M4 ANE, DeepX M1 and Mobilint-ARIES, respectively. Each split also has 12 single-weight perturbations, separate from the four declared profiles.
+
+The packaged figures use the manuscript renderings. A fresh run may render fonts and spacing differently. Compare the [plot data](../artifacts/revision/audits/) and [quantitative checks](../expected/revision_contract.json) when reproducing the analysis.

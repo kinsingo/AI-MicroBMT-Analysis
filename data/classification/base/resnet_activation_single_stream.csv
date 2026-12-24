@@ -37,16 +37,16 @@ Image Classification,Single-Stream,69.56,1.892119238,Hailo-8,resnet18_prelu_w1_0
 Image Classification,Single-Stream,71,1.542200224,Hailo-8,resnet18_relu6_w1_0
 Image Classification,Single-Stream,70.79,1.548299846,Hailo-8,resnet18_relu_w1_0
 Image Classification,Single-Stream,72.09,1.58938919,Hailo-8,resnet18_silu_w1_0
-Image Classification,Single-Stream,71.88,44.02284454,Qualcomm QCS6490,resnet18_gelu_w1_0
-Image Classification,Single-Stream,70.01,20.37163843,Qualcomm QCS6490,resnet18_hardswish_w1_0
-Image Classification,Single-Stream,66.46,22.01996652,Qualcomm QCS6490,resnet18_selu_w1_0
-Image Classification,Single-Stream,68.93,20.1851826,Qualcomm QCS6490,resnet18_prelu_w1_0
-Image Classification,Single-Stream,71.82,62.58197001,Qualcomm QCS6490,resnet18_mish_w1_0
-Image Classification,Single-Stream,71.92,3.076074094,Qualcomm QCS6490,resnet18_silu_w1_0
-Image Classification,Single-Stream,71.18,2.763471534,Qualcomm QCS6490,resnet18_relu_w1_0
-Image Classification,Single-Stream,71.13,2.719094335,Qualcomm QCS6490,resnet18_relu6_w1_0
-Image Classification,Single-Stream,70.42,3.018636657,Qualcomm QCS6490,resnet18_leakyrelu_w1_0
-Image Classification,Single-Stream,68.59,3.472513895,Qualcomm QCS6490,resnet18_elu_w1_0
+Image Classification,Single-Stream,71.92,6.312970171,Qualcomm QCS6490,resnet18_silu_w1_0
+Image Classification,Single-Stream,66.46,25.65686092,Qualcomm QCS6490,resnet18_selu_w1_0
+Image Classification,Single-Stream,71.03,6.044996973,Qualcomm QCS6490,resnet18_relu6_w1_0
+Image Classification,Single-Stream,71.02,6.034800946,Qualcomm QCS6490,resnet18_relu_w1_0
+Image Classification,Single-Stream,68.93,24.48750039,Qualcomm QCS6490,resnet18_prelu_w1_0
+Image Classification,Single-Stream,71.82,74.48090191,Qualcomm QCS6490,resnet18_mish_w1_0
+Image Classification,Single-Stream,70.51,6.362716483,Qualcomm QCS6490,resnet18_leakyrelu_w1_0
+Image Classification,Single-Stream,70.01,24.87504532,Qualcomm QCS6490,resnet18_hardswish_w1_0
+Image Classification,Single-Stream,71.88,58.74777753,Qualcomm QCS6490,resnet18_gelu_w1_0
+Image Classification,Single-Stream,68.33,6.885573597,Qualcomm QCS6490,resnet18_elu_w1_0
 Image Classification,Single-Stream,72.54,63.79571105,DeepX M1 (CPU),resnet18_silu_w1_0
 Image Classification,Single-Stream,66.79,66.30810859,DeepX M1 (CPU),resnet18_selu_w1_0
 Image Classification,Single-Stream,71.03,61.04502747,DeepX M1 (CPU),resnet18_relu_w1_0

@@ -32,7 +32,7 @@ Image Classification,Offline,36.86,43.86555437,Qualcomm QCS6490,mobilenetv2_hard
 Image Classification,Offline,61.16,9.862829742,Qualcomm QCS6490,mobilenetv2_mish_w1_0
 Image Classification,Offline,47.99,612.0941754,Qualcomm QCS6490,mobilenetv2_silu_w1_0
 Image Classification,Offline,64.87,615.4906339,Qualcomm QCS6490,mobilenetv2_leakyrelu_w1_0
-Image Classification,Offline,65.69,44.66147512,Qualcomm QCS6490,mobilenetv2_prelu_w1_0
+Image Classification,Offline,65.7,44.66147512,Qualcomm QCS6490,mobilenetv2_prelu_w1_0
 Image Classification,Offline,60.05,295.9858103,Qualcomm QCS6490,mobilenetv2_elu_w1_0
 Image Classification,Offline,53.02,43.13322073,Qualcomm QCS6490,mobilenetv2_selu_w1_0
 Image Classification,Offline,66.97,803.6876192,Qualcomm QCS6490,mobilenetv2_relu6_w1_0

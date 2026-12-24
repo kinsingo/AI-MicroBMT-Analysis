@@ -2,16 +2,16 @@
   "data": {
     "measurement_files": 36,
     "measurement_rows": 1591,
-    "measurement_bytes": 137609,
+    "measurement_bytes": 137600,
     "hardware_rows": 6,
-    "manifest_sha256": "055471c9f7e2e2602e05ee9d7bf1545867e9eb4c187e3a65fc8da91c7d0570ec",
+    "manifest_sha256": "d22ac011990e7812ded634b77afaf834d9e9f5b9e2be87fe0402973c9018f5c9",
     "fixed_n": {
       "classification": 72,
       "detection": 60
     }
   },
   "public_tree_scan": {
-    "files_checked": 226,
+    "files_checked": 158,
     "findings": []
   },
   "status": "PASS"

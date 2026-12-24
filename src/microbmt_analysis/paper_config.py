@@ -20,7 +20,7 @@ def load() -> dict:
     if not uds["cohort_devices"] or len(set(uds["cohort_devices"])) != len(uds["cohort_devices"]):
         raise ValueError("UDS cohort must contain unique device IDs")
     names = set()
-    for profile in [*uds["profiles"], config["sensitivity"]["classification_posthoc_profile"]]:
+    for profile in [*uds["profiles"], *config["sensitivity"]["classification_posthoc_profiles"]]:
         numerators = profile["weight_numerators"]
         denominator = profile["weight_denominator"]
         if (len(numerators) != 6 or denominator <= 0 or any(v < 0 for v in numerators)

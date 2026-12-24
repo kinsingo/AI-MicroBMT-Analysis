@@ -84,13 +84,13 @@ def sensitivity(task, config, rows, peaks, canonical, folder):
     write_rows(folder/f"{prefix}sensitivity.csv", comparisons)
     write_rows(folder/f"{prefix}top_two_contributions.csv", contributions)
     if task == "classification":
-        example = settings["classification_posthoc_profile"]
-        weights = example["weight_numerators"]
         explored = []
-        record("canonical", "post_hoc", "common", example, base, weights, explored)
-        for i, component in enumerate(COMPONENTS):
-            for multiplier in settings["weight_multipliers"]:
-                changed = weights.copy()
-                changed[i] *= multiplier
-                record("weight", f"{component} x {multiplier}", "fixed", example, base, changed, explored)
+        for example in settings["classification_posthoc_profiles"]:
+            weights = example["weight_numerators"]
+            record("canonical", "post_hoc", "common", example, base, weights, explored)
+            for i, component in enumerate(COMPONENTS):
+                for multiplier in settings["weight_multipliers"]:
+                    changed = weights.copy()
+                    changed[i] *= multiplier
+                    record("weight", f"{component} x {multiplier}", "fixed", example, base, changed, explored)
         write_rows(folder/"posthoc_profile_sensitivity.csv", explored)

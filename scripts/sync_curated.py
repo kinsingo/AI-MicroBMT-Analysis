@@ -37,7 +37,7 @@ def main():
     entries = []
     contents = {}
     for task, source_task in TASKS.items():
-        source = PREP / f"JPDC-Preparation-Analysis-{source_task}"
+        source = PREP / f"JSA-Preparation-Analysis-{source_task}"
         files = sorted(source.glob("* variant/* results.csv"))
         fixed = ("multistream variant/multi-stream.csv" if task == "classification"
                  else "yolov5_8_11_multistream/objectDetection_multistream.csv")

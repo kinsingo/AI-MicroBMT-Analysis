@@ -32,7 +32,7 @@ Image Classification,Offline,70.01,97.85642795,Qualcomm QCS6490,resnet18_hardswi
 Image Classification,Offline,71.82,24.27122023,Qualcomm QCS6490,resnet18_mish_w1_0
 Image Classification,Offline,71.92,480.0073603,Qualcomm QCS6490,resnet18_silu_w1_0
 Image Classification,Offline,70.51,481.0131281,Qualcomm QCS6490,resnet18_leakyrelu_w1_0
-Image Classification,Offline,68.92,98.69562139,Qualcomm QCS6490,resnet18_prelu_w1_0
+Image Classification,Offline,68.93,98.69562139,Qualcomm QCS6490,resnet18_prelu_w1_0
 Image Classification,Offline,68.33,389.222559,Qualcomm QCS6490,resnet18_elu_w1_0
 Image Classification,Offline,66.46,93.3809192,Qualcomm QCS6490,resnet18_selu_w1_0
 Image Classification,Offline,71.03,587.3528919,Qualcomm QCS6490,resnet18_relu6_w1_0

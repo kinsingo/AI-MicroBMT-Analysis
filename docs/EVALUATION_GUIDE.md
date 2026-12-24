@@ -4,7 +4,7 @@ The package contains the measurements and analysis configuration. To collect mea
 
 ## Measurements
 
-Classification evaluates Top-1 on 10,000 images with 9,960 timed, and detection evaluates mAP50 on 5,000 with 4,920 timed. Residual images complete the quality evaluation. When warm-up is enabled, the common implementation uses up to 500 classification and 200 detection images. Each device/model/scenario configuration, including each fixed-N request size, was run once.
+Classification evaluates Top-1 on 10,000 images with 9,960 timed, and detection evaluates mAP50 on 5,000 with 4,920 timed. Residual images complete the quality evaluation. When warm-up is enabled, the common implementation uses up to 500 classification and 200 detection images. The main evaluation uses one record for each device, model and scenario, with a separate record for each fixed-N request size.
 
 Single-Stream reports latency, Offline measures sustained throughput, and fixed-N submits 2, 3, 4 or 8 inputs per request. The C++ timer brackets inferVision. Intermediate copies, synchronization and output transformations completed by the adapter before returning contribute to the measured time. Class-wise IoU NMS and mAP in the shared detector evaluator run after this interval.
 

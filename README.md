@@ -1,6 +1,6 @@
 # AI-MicroBMT analysis
 
-This repository reproduces the measurement-based tables and figures in *Deployment-Aware Benchmarking of Commercial Edge AI Accelerator Stacks*. The 36 measurement CSVs cover six classification and three object-detection stacks. Each device/model/scenario configuration was run once, with each fixed-N request size forming a separate configuration.
+This repository reproduces the main evaluation in *Deployment-Aware Benchmarking of Commercial Edge AI Accelerator Stacks*. The 36 measurement CSVs contain 1,591 records covering six classification and three object-detection stacks, including CPU references. The analysis uses one record per device, model and scenario, with each fixed-N request size forming a separate configuration.
 
 ## Run
 
@@ -43,7 +43,7 @@ Figure 1 is the authors' schematic of the deployment paths and accelerator organ
 | [figures/](artifacts/revision/figures/) | Activation speedup and quality panels, classification fixed-N scaling, detection throughput radar |
 | [base_scores/](artifacts/revision/base_scores/) | Matched measurements, main and local-host gate decisions, Appendix case and coverage counts |
 | [tables/](artifacts/revision/tables/) | Classification cases, scenario medians, component and profile tables |
-| [uds/](artifacts/revision/uds/) | Shared and conditional scores, supports, bounds, vendor peak ratios, top-two decompositions and sensitivity grids |
+| [uds/](artifacts/revision/uds/) | Shared and conditional scores, supports, bounds, vendor peak ratios, top-two decompositions, sensitivity grids and the [post hoc S5/S6 sweep](artifacts/revision/uds/posthoc_profile_sensitivity.csv) |
 | [concurrency/](artifacts/revision/concurrency/), [detection_radar/](artifacts/revision/detection_radar/) | Plot coordinates, cell provenance and detection deployment failures |
 | [audits/](artifacts/revision/audits/) | Figure source data, environment, artifact hashes and verification reports |
 

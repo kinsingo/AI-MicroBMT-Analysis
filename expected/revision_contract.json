@@ -1,15 +1,15 @@
 {
-  "schema_version": 4,
+  "schema_version": 5,
   "s6_definition": "throughput_per_vendor_peak_relative_to_task_max",
   "s6_common": {
-    "classification": {"Mobilint-ARIES": 0.654, "DeepX M1": 0.961, "Hailo-8": 0.950, "Qualcomm QCS6490": 0.635, "NVIDIA Jetson Orin Nano": 0.203, "Apple M4 ANE (INT8)": 1.000},
+    "classification": {"Mobilint-ARIES": 0.584, "DeepX M1": 0.871, "Hailo-8": 0.921, "Qualcomm QCS6490": 0.602, "NVIDIA Jetson Orin Nano": 0.197, "Apple M4 ANE (INT8)": 1.000},
     "detection": {"Mobilint-ARIES": 1.000, "DeepX M1": 0.666, "Hailo-8": 0.432}
   },
   "classification_decisions": {
-    "Accuracy-first": ["Mobilint-ARIES", 0.755832, 0.011631, 12, 0.001638],
-    "Latency-first": ["Apple M4 ANE (INT8)", 0.745520, 0.032096, 12, 0.017383],
-    "Throughput-first": ["Mobilint-ARIES", 0.744379, 0.007428, 9, 0.000244],
-    "Concurrency-first": ["Mobilint-ARIES", 0.744112, 0.051203, 12, 0.038161]
+    "Accuracy-first": ["Mobilint-ARIES", 0.753531, 0.001410, 7, 0.000793],
+    "Latency-first": ["Apple M4 ANE (INT8)", 0.757525, 0.044233, 12, 0.029801],
+    "Throughput-first": ["Apple M4 ANE (INT8)", 0.750482, 0.007157, 9, 0.000877],
+    "Concurrency-first": ["Mobilint-ARIES", 0.741401, 0.037748, 12, 0.023948]
   },
   "measurement_files": 36,
   "measurement_rows": 1591,
@@ -18,8 +18,8 @@
     "candidates": 6,
     "cells": 402,
     "measured_common": 56,
-    "common": 34,
-    "offline_common": 34,
+    "common": 31,
+    "offline_common": 31,
     "common_fixed_models": 3,
     "fixed_cells": 72,
     "host_common": 38
@@ -56,8 +56,8 @@
       12
     ],
     "Qualcomm QCS6490": [
-      44,
-      9,
+      38,
+      15,
       12,
       2
     ],

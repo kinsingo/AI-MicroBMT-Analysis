@@ -125,7 +125,7 @@ DETECTION_SPEC = DatasetSpec(
 
 
 def relative_path(path: Path) -> str:
-    return str(path.resolve().relative_to(PROJECT_ROOT.resolve()))
+    return path.resolve().relative_to(PROJECT_ROOT.resolve()).as_posix()
 
 
 def sha256(path: Path) -> str:

@@ -39,8 +39,8 @@
       1
     ],
     "Qualcomm QCS6490": [
-      44,
-      9,
+      38,
+      15,
       12,
       2
     ]
@@ -48,7 +48,7 @@
   "gate": {
     "minimum_absolute_accuracy_pct": 15,
     "tau_accuracy_drop_pct": 4,
-    "theta_speedup": 1.0
+    "theta_speedup": 1
   },
   "intended_model_count": 67
 }

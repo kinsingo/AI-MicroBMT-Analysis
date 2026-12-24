@@ -11,28 +11,28 @@ Image Classification,Multi-Stream,3,68.28,1555.901122,DeepX M1,mobilenetv2_w1_0
 Image Classification,Multi-Stream,2,77.02,467.9005761,DeepX M1,resnet50_w1_0
 Image Classification,Multi-Stream,2,79.11,313.1096701,DeepX M1,resnet101_w1_0
 Image Classification,Multi-Stream,2,68.28,1050.374781,DeepX M1,mobilenetv2_w1_0
-Image Classification,Multi-Stream,8,67.78,1365.999826,Hailo-8,mobilenetv2_w1_0
-Image Classification,Multi-Stream,8,79.21,90.13866988,Hailo-8,resnet101_w1_0
-Image Classification,Multi-Stream,8,76.94,632.4199884,Hailo-8,resnet50_w1_0
-Image Classification,Multi-Stream,4,67.78,900.4313742,Hailo-8,mobilenetv2_w1_0
-Image Classification,Multi-Stream,4,79.21,49.03229826,Hailo-8,resnet101_w1_0
-Image Classification,Multi-Stream,4,76.94,453.61372,Hailo-8,resnet50_w1_0
-Image Classification,Multi-Stream,3,67.78,811.6255858,Hailo-8,mobilenetv2_w1_0
-Image Classification,Multi-Stream,3,79.21,36.89730906,Hailo-8,resnet101_w1_0
-Image Classification,Multi-Stream,3,76.94,406.7132401,Hailo-8,resnet50_w1_0
-Image Classification,Multi-Stream,2,67.78,708.8608331,Hailo-8,mobilenetv2_w1_0
-Image Classification,Multi-Stream,2,79.21,24.93746794,Hailo-8,resnet101_w1_0
-Image Classification,Multi-Stream,2,76.94,353.7578503,Hailo-8,resnet50_w1_0
+Image Classification,Multi-Stream,8,67.89,1365.999826,Hailo-8,mobilenetv2_w1_0
+Image Classification,Multi-Stream,8,79.11,90.13866988,Hailo-8,resnet101_w1_0
+Image Classification,Multi-Stream,8,77.08,632.4199884,Hailo-8,resnet50_w1_0
+Image Classification,Multi-Stream,4,67.89,900.4313742,Hailo-8,mobilenetv2_w1_0
+Image Classification,Multi-Stream,4,79.11,49.03229826,Hailo-8,resnet101_w1_0
+Image Classification,Multi-Stream,4,77.08,453.61372,Hailo-8,resnet50_w1_0
+Image Classification,Multi-Stream,3,67.89,811.6255858,Hailo-8,mobilenetv2_w1_0
+Image Classification,Multi-Stream,3,79.11,36.89730906,Hailo-8,resnet101_w1_0
+Image Classification,Multi-Stream,3,77.08,406.7132401,Hailo-8,resnet50_w1_0
+Image Classification,Multi-Stream,2,67.89,708.8608331,Hailo-8,mobilenetv2_w1_0
+Image Classification,Multi-Stream,2,79.11,24.93746794,Hailo-8,resnet101_w1_0
+Image Classification,Multi-Stream,2,77.08,353.7578503,Hailo-8,resnet50_w1_0
 Image Classification,Multi-Stream,8,79.24,1012.132699,Mobilint-ARIES,resnet101_w1_0
 Image Classification,Multi-Stream,8,76.83,1546.270293,Mobilint-ARIES,resnet50_w1_0
-Image Classification,Multi-Stream,8,67.57,4588.956539,Mobilint-ARIES,mobilenetv2_w1_0
-Image Classification,Multi-Stream,4,67.57,2671.864855,Mobilint-ARIES,mobilenetv2_w1_0
+Image Classification,Multi-Stream,8,67.24,4588.956539,Mobilint-ARIES,mobilenetv2_w1_0
+Image Classification,Multi-Stream,4,67.24,2671.864855,Mobilint-ARIES,mobilenetv2_w1_0
 Image Classification,Multi-Stream,4,76.83,1170.24969,Mobilint-ARIES,resnet50_w1_0
 Image Classification,Multi-Stream,4,79.24,837.2338,Mobilint-ARIES,resnet101_w1_0
-Image Classification,Multi-Stream,3,67.57,2147.988837,Mobilint-ARIES,mobilenetv2_w1_0
+Image Classification,Multi-Stream,3,67.24,2147.988837,Mobilint-ARIES,mobilenetv2_w1_0
 Image Classification,Multi-Stream,3,76.83,1027.591809,Mobilint-ARIES,resnet50_w1_0
 Image Classification,Multi-Stream,3,79.24,757.7992797,Mobilint-ARIES,resnet101_w1_0
-Image Classification,Multi-Stream,2,67.57,1651.211753,Mobilint-ARIES,mobilenetv2_w1_0
+Image Classification,Multi-Stream,2,67.24,1651.211753,Mobilint-ARIES,mobilenetv2_w1_0
 Image Classification,Multi-Stream,2,79.24,588.5778077,Mobilint-ARIES,resnet101_w1_0
 Image Classification,Multi-Stream,2,76.83,808.8569886,Mobilint-ARIES,resnet50_w1_0
 Image Classification,Multi-Stream,8,79.26,173.0064691,Qualcomm QCS6490,resnet101_w1_0

@@ -14,10 +14,10 @@ Image Classification,Single-Stream,78.84,6.040202845,Hailo-8,resnext50_c16_w1_0
 Image Classification,Single-Stream,79.36,38.47132315,Hailo-8,resnext50_c32_w1_0
 Image Classification,Single-Stream,78.56,76.56991992,Hailo-8,resnext50_c64_w1_0
 Image Classification,Single-Stream,77.1,3.022733209,Hailo-8,resnext50_c8_w1_0
-Image Classification,Single-Stream,76.98,3.393874498,Qualcomm QCS6490,resnext50_c8_w1_0
-Image Classification,Single-Stream,78.83,13.35809964,Qualcomm QCS6490,resnext50_c64_w1_0
-Image Classification,Single-Stream,79.62,8.255986829,Qualcomm QCS6490,resnext50_c32_w1_0
-Image Classification,Single-Stream,79.06,4.363367704,Qualcomm QCS6490,resnext50_c16_w1_0
+Image Classification,Single-Stream,77.03,6.554461431,Qualcomm QCS6490,resnext50_c8_w1_0
+Image Classification,Single-Stream,78.85,14.848656,Qualcomm QCS6490,resnext50_c64_w1_0
+Image Classification,Single-Stream,79.75,9.509084242,Qualcomm QCS6490,resnext50_c32_w1_0
+Image Classification,Single-Stream,79.2,7.243070967,Qualcomm QCS6490,resnext50_c16_w1_0
 Image Classification,Single-Stream,78.72,5.464103843,NVIDIA Jetson Orin Nano,resnext50_c64_w1_0
 Image Classification,Single-Stream,79.55,3.820811627,NVIDIA Jetson Orin Nano,resnext50_c32_w1_0
 Image Classification,Single-Stream,79.06,2.904309785,NVIDIA Jetson Orin Nano,resnext50_c16_w1_0

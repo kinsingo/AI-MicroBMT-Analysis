@@ -1,12 +1,12 @@
 Population,BoundsPolicy,Profile,Weights,Winner,Score,Status
-common,common,Accuracy-first,16/90|12/90|24/90|12/90|16/90|10/90,Mobilint-ARIES,0.755832228989641,scored
-common,common,Latency-first,16/90|24/90|12/90|12/90|16/90|10/90,Apple M4 ANE (INT8),0.7455203015480223,scored
-common,common,Throughput-first,16/90|12/90|12/90|24/90|16/90|10/90,Mobilint-ARIES,0.7443790820628735,scored
-common,common,Concurrency-first,20/90|8/90|8/90|20/90|24/90|10/90,Mobilint-ARIES,0.7441124889824113,scored
-conditional,common,Accuracy-first,16/90|12/90|24/90|12/90|16/90|10/90,Mobilint-ARIES,0.7410194024993635,scored
-conditional,common,Latency-first,16/90|24/90|12/90|12/90|16/90|10/90,Apple M4 ANE (INT8),0.7201199186101669,scored
-conditional,common,Throughput-first,16/90|12/90|12/90|24/90|16/90|10/90,Mobilint-ARIES,0.7320480190353215,scored
-conditional,common,Concurrency-first,20/90|8/90|8/90|20/90|24/90|10/90,Mobilint-ARIES,0.7353677162129643,scored
+common,common,Accuracy-first,16/90|12/90|24/90|12/90|16/90|10/90,Mobilint-ARIES,0.753531019693219,scored
+common,common,Latency-first,16/90|24/90|12/90|12/90|16/90|10/90,Apple M4 ANE (INT8),0.7575247904041849,scored
+common,common,Throughput-first,16/90|12/90|12/90|24/90|16/90|10/90,Apple M4 ANE (INT8),0.7504818256698756,scored
+common,common,Concurrency-first,20/90|8/90|8/90|20/90|24/90|10/90,Mobilint-ARIES,0.7414005244368276,scored
+conditional,common,Accuracy-first,16/90|12/90|24/90|12/90|16/90|10/90,Mobilint-ARIES,0.7421725273058927,scored
+conditional,common,Latency-first,16/90|24/90|12/90|12/90|16/90|10/90,Apple M4 ANE (INT8),0.7217780409030397,scored
+conditional,common,Throughput-first,16/90|12/90|12/90|24/90|16/90|10/90,Mobilint-ARIES,0.7332011438418506,scored
+conditional,common,Concurrency-first,20/90|8/90|8/90|20/90|24/90|10/90,Mobilint-ARIES,0.7365208410194933,scored
 conditional,conditional,Accuracy-first,16/90|12/90|24/90|12/90|16/90|10/90,Mobilint-ARIES,0.7207750008820663,scored
 conditional,conditional,Latency-first,16/90|24/90|12/90|12/90|16/90|10/90,Apple M4 ANE (INT8),0.6959356372436782,scored
 conditional,conditional,Throughput-first,16/90|12/90|12/90|24/90|16/90|10/90,Mobilint-ARIES,0.695420525396577,scored
